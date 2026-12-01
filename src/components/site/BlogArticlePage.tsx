@@ -213,7 +213,7 @@ export function BlogArticlePage({ slug }: { slug: string }) {
           </section>
         )}
 
-        <section className="bg-black py-20 text-white md:py-24">
+        <section data-nav-tone="dark" className="bg-black py-20 text-white md:py-24">
           <div className="mx-auto flex max-w-[92rem] flex-col gap-7 px-5 sm:px-6 md:flex-row md:items-end md:justify-between">
             <Reveal>
               <BlurText

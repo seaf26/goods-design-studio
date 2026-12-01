@@ -257,7 +257,7 @@ export function BlogPage() {
           </div>
         </section>
 
-        <section className="bg-black py-20 text-white md:py-24">
+        <section data-nav-tone="dark" className="bg-black py-20 text-white md:py-24">
           <div className="mx-auto grid max-w-[92rem] gap-8 px-5 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
             <Reveal>
               <BlurText

@@ -450,15 +450,30 @@ function PreferenceControls({
   );
 }
 
+/* Sections that stay dark in both themes. The nav switches to light text over them. */
+const NAV_DARK_SECTION_SELECTOR = '.section-night, [data-nav-tone="dark"]';
+/* Vertical midpoint of the nav row, used to probe which section sits under it. */
+const NAV_PROBE_Y = 36;
+
+function isNavOverDarkSection() {
+  const sections = document.querySelectorAll<HTMLElement>(NAV_DARK_SECTION_SELECTOR);
+  for (const section of sections) {
+    const rect = section.getBoundingClientRect();
+    if (rect.top <= NAV_PROBE_Y && rect.bottom > NAV_PROBE_Y) return true;
+  }
+  return false;
+}
+
 export function Nav({ surface = "dark" }: { surface?: "dark" | "light" }) {
   const { locale, t } = useI18n();
   const navItems = NAV_ITEMS.map((item) => ({ ...item, href: localizedPath(item.href, locale) }));
   const { resolvedTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
+  const [overDark, setOverDark] = useState(surface === "dark");
   const [open, setOpen] = useState(false);
   const lightSurface = surface === "light";
   const darkSurface = surface === "dark";
-  const elevated = scrolled || lightSurface;
+  const elevated = (scrolled || lightSurface) && !overDark;
   const forceDarkText = elevated && lightSurface && resolvedTheme !== "dark";
   const needsDarkModeContrast = darkSurface && resolvedTheme === "dark";
 
@@ -469,12 +484,15 @@ export function Nav({ surface = "dark" }: { surface?: "dark" | "light" }) {
       raf = window.requestAnimationFrame(() => {
         raf = 0;
         setScrolled(window.scrollY > 8);
+        setOverDark(isNavOverDarkSection());
       });
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
     return () => {
       window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
       if (raf) window.cancelAnimationFrame(raf);
     };
   }, []);

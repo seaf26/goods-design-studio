@@ -131,7 +131,7 @@ export function SolutionPage({ market }: { market: SolutionMarket }) {
           </div>
         </section>
 
-        <section className="bg-black px-5 py-20 text-white sm:px-6 md:py-24">
+        <section data-nav-tone="dark" className="bg-black px-5 py-20 text-white sm:px-6 md:py-24">
           <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <div>
               <h2 className="max-w-3xl font-display text-[clamp(2rem,4vw,4rem)] font-semibold leading-tight tracking-[-0.04em]">
