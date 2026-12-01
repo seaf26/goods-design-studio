@@ -3,17 +3,10 @@ import { readFileSync, writeFileSync } from "node:fs";
 const SITE_URL = "https://traffodata.com";
 const LASTMOD = "2026-06-29";
 const CONTENT_LASTMOD = "2026-09-26";
-const UPDATED_WORK_LASTMOD = "2026-09-24";
 const SOLUTION_LASTMOD = "2026-09-26";
-const UPDATED_WORK_SLUGS = new Set([
-  "forsa-logistics-website",
-  "gameing",
-  "hunter",
-  "nourtha-tech",
-  "out-seller-landing-page",
-  "taggz-ai-event-photography-platform",
-  "taggz-event-photography-website",
-]);
+// Home gained the telecom services; every case study got new titles and related links.
+const HOME_LASTMOD = "2026-12-02";
+const WORK_LASTMOD = "2026-12-02";
 const WORK_SOURCE_FILES = [
   "src/components/site/workData.ts",
   "src/components/site/behanceWorkData.generated.ts",
@@ -68,27 +61,31 @@ const paths = [
     .map((slug) => `/blog/${slug}`),
 ];
 
-const localizedPaths = paths.map((path) => (path === "/" ? "/ar/" : `/ar${path}`));
+const toArabicPath = (path) => (path === "/" ? "/ar/" : `/ar${path}`);
+const localizedPaths = paths.map(toArabicPath);
 const sitemapPaths = [...paths, ...localizedPaths];
 
+function lastmodFor(englishPath) {
+  if (englishPath.startsWith("/solutions/")) return SOLUTION_LASTMOD;
+  if (englishPath === "/blog" || englishPath.startsWith("/blog/")) return CONTENT_LASTMOD;
+  if (englishPath === "/") return HOME_LASTMOD;
+  if (englishPath === "/work" || englishPath.startsWith("/work/")) return WORK_LASTMOD;
+  return LASTMOD;
+}
+
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${sitemapPaths
   .map((path) => {
     const englishPath = path === "/ar/" ? "/" : path.replace(/^\/ar(?=\/|$)/, "");
+    const arabicPath = toArabicPath(englishPath);
 
     return `  <url>
     <loc>${SITE_URL}${path}</loc>
-    <lastmod>${
-      englishPath.startsWith("/solutions/")
-        ? SOLUTION_LASTMOD
-        : englishPath === "/blog" || englishPath.startsWith("/blog/")
-          ? CONTENT_LASTMOD
-          : englishPath.startsWith("/work/") &&
-              UPDATED_WORK_SLUGS.has(englishPath.slice("/work/".length))
-            ? UPDATED_WORK_LASTMOD
-            : LASTMOD
-    }</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="${SITE_URL}${englishPath}"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="${SITE_URL}${arabicPath}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}${englishPath}"/>
+    <lastmod>${lastmodFor(englishPath)}</lastmod>
     <changefreq>${englishPath === "/" ? "weekly" : "monthly"}</changefreq>
     <priority>${englishPath === "/" ? "1.0" : englishPath === "/work" ? "0.8" : "0.6"}</priority>
   </url>`;

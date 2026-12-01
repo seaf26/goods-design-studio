@@ -1,721 +1,1081 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://traffodata.com/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/contact"/>
     <lastmod>2026-06-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/solutions/egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/solutions/egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/solutions/egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/solutions/egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/solutions/gcc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/solutions/gcc"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/solutions/gcc"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/solutions/gcc"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/alnasser-ecommerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/alnasser-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/alnasser-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/alnasser-ecommerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/ar-dish-visuals</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/ar-dish-visuals"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/ar-dish-visuals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/ar-dish-visuals"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-baqa-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-baqa-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-baqa-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-baqa-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-e-commerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-e-commerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-e-coomerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-e-coomerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-e-coomerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-e-coomerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-financial-dashboard</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-financial-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-financial-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-financial-dashboard"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-i-grill</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-i-grill"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-i-grill"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-i-grill"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-inovent</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-inovent"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-inovent"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-inovent"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-logistic-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-logistic-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-logistic-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-logistic-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-max-hub-e-commerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-max-hub-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-max-hub-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-max-hub-e-commerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-naqlty-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-naqlty-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-naqlty-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-naqlty-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-sync-gym-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-sync-gym-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-sync-gym-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-sync-gym-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-tawsila-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-tawsila-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-tawsila-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-tawsila-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/behance-test-system</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-test-system"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-test-system"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-test-system"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/cslf</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/cslf"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/cslf"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/cslf"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/dental-osrais</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/dental-osrais"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/dental-osrais"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/dental-osrais"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/e-commerce-gamel</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/e-commerce-gamel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/e-commerce-gamel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/e-commerce-gamel"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/edu-chain</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/edu-chain"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/edu-chain"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/edu-chain"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/elnasser-backend-dashboard</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/elnasser-backend-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/elnasser-backend-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/elnasser-backend-dashboard"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/fanzvar</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/fanzvar"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/fanzvar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/fanzvar"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/forsa-logistics-website</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/forsa-logistics-website"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/forsa-logistics-website"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/forsa-logistics-website"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/gameing</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/gameing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/gameing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/gameing"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/halaa-bazaar</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/halaa-bazaar"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/halaa-bazaar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/halaa-bazaar"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/hunter</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/hunter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/hunter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/hunter"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/igc-influencer-ugc-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/igc-influencer-ugc-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/igc-influencer-ugc-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/igc-influencer-ugc-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/inom-techs</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/inom-techs"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/inom-techs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/inom-techs"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/inomhub</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/inomhub"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/inomhub"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/inomhub"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/inovent</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/inovent"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/inovent"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/inovent"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/jawad-horse-riding-booking-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/jawad-horse-riding-booking-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/jawad-horse-riding-booking-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/jawad-horse-riding-booking-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/kemedar-real-estate-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/kemedar-real-estate-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/kemedar-real-estate-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/kemedar-real-estate-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/kenz</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/kenz"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/kenz"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/kenz"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/kids</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/kids"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/kids"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/medad-alqemam</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/medad-alqemam"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/medad-alqemam"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/medad-alqemam"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/nourtha-tech</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/nourtha-tech"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/nourtha-tech"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/nourtha-tech"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/nourtha-tech-v2</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/nourtha-tech-v2"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/nourtha-tech-v2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/nourtha-tech-v2"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/out-seller</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/out-seller"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/out-seller"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/out-seller"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/out-seller-2</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/out-seller-2"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/out-seller-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/out-seller-2"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/out-seller-landing-page</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/out-seller-landing-page"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/out-seller-landing-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/out-seller-landing-page"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/polrais-marine</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/polrais-marine"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/polrais-marine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/polrais-marine"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/printout-laravel-rest-api</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/printout-laravel-rest-api"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/printout-laravel-rest-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/printout-laravel-rest-api"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/shopwise</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/shopwise"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/shopwise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/shopwise"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/spiro</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/spiro"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/spiro"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/spiro"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/taggz-ai-event-photography-platform</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/taggz-ai-event-photography-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/taggz-ai-event-photography-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/taggz-ai-event-photography-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/taggz-event-photography-website</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/taggz-event-photography-website"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/taggz-event-photography-website"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/taggz-event-photography-website"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/work/wikifood-commerce-delivery-backend</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/wikifood-commerce-delivery-backend"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/wikifood-commerce-delivery-backend"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/wikifood-commerce-delivery-backend"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/custom-business-software-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-business-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-business-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-business-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-software-vs-off-the-shelf-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/digital-storefront-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/digital-storefront-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/digital-storefront-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/digital-storefront-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/ecommerce-software-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/ecommerce-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/ecommerce-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/ecommerce-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/egypt-gulf-software-integrations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/egypt-gulf-software-integrations"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/egypt-gulf-software-integrations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/egypt-gulf-software-integrations"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/laravel-rest-api-business-systems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/laravel-rest-api-business-systems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/laravel-rest-api-business-systems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/laravel-rest-api-business-systems"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/post-launch-software-support-ownership</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/post-launch-software-support-ownership"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/post-launch-software-support-ownership"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/post-launch-software-support-ownership"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/software-project-timeline-3-15-weeks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/software-project-timeline-3-15-weeks"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/software-project-timeline-3-15-weeks"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/software-project-timeline-3-15-weeks"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/blog/warehouse-management-software-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/warehouse-management-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/warehouse-management-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/warehouse-management-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/contact"/>
     <lastmod>2026-06-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/solutions/egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/solutions/egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/solutions/egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/solutions/egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/solutions/gcc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/solutions/gcc"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/solutions/gcc"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/solutions/gcc"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/alnasser-ecommerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/alnasser-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/alnasser-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/alnasser-ecommerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/ar-dish-visuals</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/ar-dish-visuals"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/ar-dish-visuals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/ar-dish-visuals"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-baqa-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-baqa-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-baqa-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-baqa-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-e-commerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-e-commerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-e-coomerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-e-coomerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-e-coomerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-e-coomerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-financial-dashboard</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-financial-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-financial-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-financial-dashboard"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-i-grill</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-i-grill"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-i-grill"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-i-grill"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-inovent</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-inovent"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-inovent"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-inovent"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-logistic-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-logistic-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-logistic-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-logistic-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-max-hub-e-commerce</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-max-hub-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-max-hub-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-max-hub-e-commerce"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-naqlty-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-naqlty-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-naqlty-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-naqlty-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-sync-gym-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-sync-gym-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-sync-gym-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-sync-gym-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-tawsila-app</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-tawsila-app"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-tawsila-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-tawsila-app"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/behance-test-system</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/behance-test-system"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/behance-test-system"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/behance-test-system"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/cslf</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/cslf"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/cslf"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/cslf"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/dental-osrais</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/dental-osrais"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/dental-osrais"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/dental-osrais"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/e-commerce-gamel</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/e-commerce-gamel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/e-commerce-gamel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/e-commerce-gamel"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/edu-chain</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/edu-chain"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/edu-chain"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/edu-chain"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/elnasser-backend-dashboard</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/elnasser-backend-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/elnasser-backend-dashboard"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/elnasser-backend-dashboard"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/fanzvar</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/fanzvar"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/fanzvar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/fanzvar"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/forsa-logistics-website</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/forsa-logistics-website"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/forsa-logistics-website"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/forsa-logistics-website"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/gameing</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/gameing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/gameing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/gameing"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/halaa-bazaar</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/halaa-bazaar"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/halaa-bazaar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/halaa-bazaar"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/hunter</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/hunter"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/hunter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/hunter"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/igc-influencer-ugc-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/igc-influencer-ugc-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/igc-influencer-ugc-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/igc-influencer-ugc-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/inom-techs</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/inom-techs"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/inom-techs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/inom-techs"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/inomhub</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/inomhub"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/inomhub"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/inomhub"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/inovent</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/inovent"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/inovent"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/inovent"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/jawad-horse-riding-booking-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/jawad-horse-riding-booking-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/jawad-horse-riding-booking-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/jawad-horse-riding-booking-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/kemedar-real-estate-platform</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/kemedar-real-estate-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/kemedar-real-estate-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/kemedar-real-estate-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/kenz</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/kenz"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/kenz"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/kenz"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/kids</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/kids"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/kids"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/kids"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/medad-alqemam</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/medad-alqemam"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/medad-alqemam"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/medad-alqemam"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/nourtha-tech</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/nourtha-tech"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/nourtha-tech"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/nourtha-tech"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/nourtha-tech-v2</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/nourtha-tech-v2"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/nourtha-tech-v2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/nourtha-tech-v2"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/out-seller</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/out-seller"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/out-seller"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/out-seller"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/out-seller-2</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/out-seller-2"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/out-seller-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/out-seller-2"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/out-seller-landing-page</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/out-seller-landing-page"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/out-seller-landing-page"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/out-seller-landing-page"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/polrais-marine</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/polrais-marine"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/polrais-marine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/polrais-marine"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/printout-laravel-rest-api</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/printout-laravel-rest-api"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/printout-laravel-rest-api"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/printout-laravel-rest-api"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/shopwise</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/shopwise"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/shopwise"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/shopwise"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/spiro</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/spiro"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/spiro"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/spiro"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/taggz-ai-event-photography-platform</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/taggz-ai-event-photography-platform"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/taggz-ai-event-photography-platform"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/taggz-ai-event-photography-platform"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/taggz-event-photography-website</loc>
-    <lastmod>2026-09-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/taggz-event-photography-website"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/taggz-event-photography-website"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/taggz-event-photography-website"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/work/wikifood-commerce-delivery-backend</loc>
-    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/work/wikifood-commerce-delivery-backend"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/work/wikifood-commerce-delivery-backend"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/work/wikifood-commerce-delivery-backend"/>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/custom-business-software-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-business-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-business-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-business-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/custom-software-vs-off-the-shelf-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-software-vs-off-the-shelf-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/digital-storefront-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/digital-storefront-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/digital-storefront-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/digital-storefront-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/ecommerce-software-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/ecommerce-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/ecommerce-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/ecommerce-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/egypt-gulf-software-integrations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/egypt-gulf-software-integrations"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/egypt-gulf-software-integrations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/egypt-gulf-software-integrations"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/laravel-rest-api-business-systems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/laravel-rest-api-business-systems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/laravel-rest-api-business-systems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/laravel-rest-api-business-systems"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/post-launch-software-support-ownership</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/post-launch-software-support-ownership"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/post-launch-software-support-ownership"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/post-launch-software-support-ownership"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/software-project-timeline-3-15-weeks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/software-project-timeline-3-15-weeks"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/software-project-timeline-3-15-weeks"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/software-project-timeline-3-15-weeks"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://traffodata.com/ar/blog/warehouse-management-software-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/warehouse-management-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/warehouse-management-software-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/warehouse-management-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

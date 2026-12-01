@@ -5,6 +5,8 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { build } from "esbuild";
 
+// Forward slashes keep the generated import paths valid on Windows too.
+const root = process.cwd().replaceAll("\\", "/");
 const tempDir = await mkdtemp(join(tmpdir(), "traffodata-seo-"));
 const entry = join(tempDir, "entry.ts");
 const outfile = join(tempDir, "seo.mjs");
@@ -22,8 +24,8 @@ try {
       localizedPath,
       webPageJsonLd,
       workSeo
-    } from "${process.cwd()}/src/components/site/seo.ts";
-    export { localeFromPathname } from "${process.cwd()}/src/lib/i18n.tsx";\n`,
+    } from "${root}/src/components/site/seo.ts";
+    export { localeFromPathname } from "${root}/src/lib/i18n.tsx";\n`,
   );
 
   await build({

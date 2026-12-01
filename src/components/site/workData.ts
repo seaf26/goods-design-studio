@@ -3014,3 +3014,20 @@ export const workItems: WorkItem[] = allProjectInputs.map((project) => {
 export function getWorkItem(slug: string) {
   return workItems.find((item) => item.slug === slug);
 }
+
+/**
+ * Related projects for a detail page. Walks forward from the current project
+ * (same category first) so internal links are spread across every case study
+ * instead of all pages pointing at the same first few.
+ */
+export function getRelatedWorkItems(slug: string, count = 3): WorkItem[] {
+  const index = workItems.findIndex((item) => item.slug === slug);
+  if (index === -1) return workItems.slice(0, count);
+
+  const current = workItems[index];
+  const rotated = [...workItems.slice(index + 1), ...workItems.slice(0, index)];
+  const sameCategory = rotated.filter((item) => item.category === current.category);
+  const otherCategories = rotated.filter((item) => item.category !== current.category);
+
+  return [...sameCategory, ...otherCategories].slice(0, count);
+}

@@ -179,6 +179,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "seo.project.description":
       "Project details for selected operational software work by TRAFFODATA.",
     "seo.project.imageAltSuffix": "project preview",
+    "seo.project.caseStudy": "case study",
     "home.hero.eyebrow": "TRAFFODATA Enterprise OS",
     "home.hero.title": "Operational software for businesses that have outgrown disconnected tools.",
     "home.hero.titleLine1": "Operational software",
@@ -1220,6 +1221,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "seo.project.title": "مشروع - برمجيات TRAFFODATA",
     "seo.project.description": "تفاصيل مشروع مختار من أعمال TRAFFODATA التشغيلية.",
     "seo.project.imageAltSuffix": "معاينة المشروع",
+    "seo.project.caseStudy": "دراسة حالة",
     "home.hero.eyebrow": "نظام تشغيل المؤسسات من TRAFFODATA",
     "home.hero.title": "برمجيات تشغيلية للشركات التي تجاوزت الأدوات المنفصلة.",
     "home.hero.titleLine1": "برمجيات تشغيلية",

@@ -5,6 +5,8 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { build } from "esbuild";
 
+// Forward slashes keep the generated import paths valid on Windows too.
+const root = process.cwd().replaceAll("\\", "/");
 const tempDir = await mkdtemp(join(tmpdir(), "traffodata-ai-referral-"));
 
 try {
@@ -12,7 +14,7 @@ try {
   const outfile = join(tempDir, "analytics.mjs");
   await writeFile(
     entry,
-    `export { classifyAiSource, resolveAiAttribution } from "${process.cwd()}/src/lib/siteAnalytics.ts";\n`,
+    `export { classifyAiSource, resolveAiAttribution } from "${root}/src/lib/siteAnalytics.ts";\n`,
   );
   await build({
     entryPoints: [entry],

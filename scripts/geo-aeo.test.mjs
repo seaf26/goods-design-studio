@@ -17,6 +17,8 @@ const indexedSlugs = [
   "egypt-gulf-software-integrations",
 ];
 
+// Forward slashes keep the generated import paths valid on Windows too.
+const root = process.cwd().replaceAll("\\", "/");
 const tempDir = await mkdtemp(join(tmpdir(), "traffodata-geo-aeo-"));
 
 try {
@@ -24,8 +26,8 @@ try {
   const outfile = join(tempDir, "bundle.mjs");
   await writeFile(
     entry,
-    `export { blogArticles } from "${process.cwd()}/src/components/site/blogData.ts";
-     export * from "${process.cwd()}/src/components/site/seo.ts";\n`,
+    `export { blogArticles } from "${root}/src/components/site/blogData.ts";
+     export * from "${root}/src/components/site/seo.ts";\n`,
   );
   await build({
     entryPoints: [entry],

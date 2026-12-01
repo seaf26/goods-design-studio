@@ -503,7 +503,15 @@ export function projectSeo(project?: WorkItem | null, locale: Locale = DEFAULT_L
     project.summary || project.description,
     locale,
   );
-  const title = `${projectTitle} - TRAFFODATA Software`;
+  const projectType = seoCopyWithFallback(`work.item.${project.slug}.type`, project.type, locale);
+  const caseStudyLabel = seoCopy("seo.project.caseStudy", locale);
+  // Arabic reads "case study <type>"; English reads "<type> case study".
+  const descriptor =
+    locale === "ar" ? `${caseStudyLabel} ${projectType}` : `${projectType} ${caseStudyLabel}`;
+  const descriptiveTitle = `${projectTitle} - ${descriptor} | TRAFFODATA`;
+  // Fall back to the short form when the descriptive title would be truncated in results.
+  const title =
+    descriptiveTitle.length <= 70 ? descriptiveTitle : `${projectTitle} - TRAFFODATA Software`;
   const image = project.thumbnail || project.images[0] || BRAND_ASSETS.og;
   const path = `/work/${project.slug}`;
 
@@ -559,7 +567,7 @@ function creativeWorkJsonLd(
     description: projectDescription,
     image: assetUrl(image),
     url: absoluteUrl(localizedPath(path, locale)),
-    keywords: [...project.modules, ...project.stack].join(", "),
+    keywords: Array.from(new Set([...project.modules, ...project.stack])).join(", "),
     creator: {
       "@type": "Organization",
       name: "TRAFFODATA",

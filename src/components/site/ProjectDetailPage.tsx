@@ -7,7 +7,7 @@ import { ProjectGallery, ProjectHeroBanner } from "./ProjectMedia";
 import { WorkVisual } from "./WorkPage";
 import { useI18n } from "@/lib/i18n";
 import { localizedPath } from "@/components/site/seo";
-import { getWorkItem, workItems, type WorkItem } from "./workData";
+import { getRelatedWorkItems, getWorkItem, type WorkItem } from "./workData";
 
 function StatPill({ label, value }: { label: string; value: string }) {
   return (
@@ -125,10 +125,7 @@ export function ProjectDetailPage({ slug }: { slug: string }) {
   }
 
   const Icon = project.icon;
-  const related = localizeWorkItems(
-    workItems.filter((item) => item.slug !== project.slug).slice(0, 3),
-    tWithFallback,
-  );
+  const related = localizeWorkItems(getRelatedWorkItems(project.slug), tWithFallback);
   const eyebrow = project.client === project.title ? project.type : project.client;
 
   return (
