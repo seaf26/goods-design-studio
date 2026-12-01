@@ -9,31 +9,26 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as WorkRouteImport } from './routes/work'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as BlogRouteImport } from './routes/blog'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as WorkRouteImport } from './routes/work'
 import { Route as ArIndexRouteImport } from './routes/ar/index'
-import { Route as WorkSlugRouteImport } from './routes/work_.$slug'
-import { Route as SolutionsGccRouteImport } from './routes/solutions/gcc'
-import { Route as SolutionsEgyptRouteImport } from './routes/solutions/egypt'
-import { Route as BlogSlugRouteImport } from './routes/blog_.$slug'
-import { Route as ArWorkRouteImport } from './routes/ar/work'
-import { Route as ArContactRouteImport } from './routes/ar/contact'
 import { Route as ArBlogRouteImport } from './routes/ar/blog'
-import { Route as ArWorkSlugRouteImport } from './routes/ar/work_.$slug'
-import { Route as ArSolutionsGccRouteImport } from './routes/ar/solutions/gcc'
-import { Route as ArSolutionsEgyptRouteImport } from './routes/ar/solutions/egypt'
+import { Route as ArContactRouteImport } from './routes/ar/contact'
+import { Route as ArWorkRouteImport } from './routes/ar/work'
+import { Route as BlogSlugRouteImport } from './routes/blog_.$slug'
+import { Route as SolutionsEgyptRouteImport } from './routes/solutions/egypt'
+import { Route as SolutionsGccRouteImport } from './routes/solutions/gcc'
+import { Route as WorkSlugRouteImport } from './routes/work_.$slug'
 import { Route as ArBlogSlugRouteImport } from './routes/ar/blog_.$slug'
+import { Route as ArSolutionsEgyptRouteImport } from './routes/ar/solutions/egypt'
+import { Route as ArSolutionsGccRouteImport } from './routes/ar/solutions/gcc'
+import { Route as ArWorkSlugRouteImport } from './routes/ar/work_.$slug'
 
-const WorkRoute = WorkRouteImport.update({
-  id: '/work',
-  path: '/work',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRoute = BlogRouteImport.update({
@@ -41,9 +36,14 @@ const BlogRoute = BlogRouteImport.update({
   path: '/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkRoute = WorkRouteImport.update({
+  id: '/work',
+  path: '/work',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArIndexRoute = ArIndexRouteImport.update({
@@ -51,29 +51,9 @@ const ArIndexRoute = ArIndexRouteImport.update({
   path: '/ar/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WorkSlugRoute = WorkSlugRouteImport.update({
-  id: '/work_/$slug',
-  path: '/work/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SolutionsGccRoute = SolutionsGccRouteImport.update({
-  id: '/solutions/gcc',
-  path: '/solutions/gcc',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SolutionsEgyptRoute = SolutionsEgyptRouteImport.update({
-  id: '/solutions/egypt',
-  path: '/solutions/egypt',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BlogSlugRoute = BlogSlugRouteImport.update({
-  id: '/blog_/$slug',
-  path: '/blog/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ArWorkRoute = ArWorkRouteImport.update({
-  id: '/ar/work',
-  path: '/ar/work',
+const ArBlogRoute = ArBlogRouteImport.update({
+  id: '/ar/blog',
+  path: '/ar/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArContactRoute = ArContactRouteImport.update({
@@ -81,19 +61,34 @@ const ArContactRoute = ArContactRouteImport.update({
   path: '/ar/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ArBlogRoute = ArBlogRouteImport.update({
-  id: '/ar/blog',
-  path: '/ar/blog',
+const ArWorkRoute = ArWorkRouteImport.update({
+  id: '/ar/work',
+  path: '/ar/work',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ArWorkSlugRoute = ArWorkSlugRouteImport.update({
-  id: '/ar/work_/$slug',
-  path: '/ar/work/$slug',
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog_/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ArSolutionsGccRoute = ArSolutionsGccRouteImport.update({
-  id: '/ar/solutions/gcc',
-  path: '/ar/solutions/gcc',
+const SolutionsEgyptRoute = SolutionsEgyptRouteImport.update({
+  id: '/solutions/egypt',
+  path: '/solutions/egypt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolutionsGccRoute = SolutionsGccRouteImport.update({
+  id: '/solutions/gcc',
+  path: '/solutions/gcc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkSlugRoute = WorkSlugRouteImport.update({
+  id: '/work_/$slug',
+  path: '/work/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArBlogSlugRoute = ArBlogSlugRouteImport.update({
+  id: '/ar/blog_/$slug',
+  path: '/ar/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArSolutionsEgyptRoute = ArSolutionsEgyptRouteImport.update({
@@ -101,9 +96,14 @@ const ArSolutionsEgyptRoute = ArSolutionsEgyptRouteImport.update({
   path: '/ar/solutions/egypt',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ArBlogSlugRoute = ArBlogSlugRouteImport.update({
-  id: '/ar/blog_/$slug',
-  path: '/ar/blog/$slug',
+const ArSolutionsGccRoute = ArSolutionsGccRouteImport.update({
+  id: '/ar/solutions/gcc',
+  path: '/ar/solutions/gcc',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArWorkSlugRoute = ArWorkSlugRouteImport.update({
+  id: '/ar/work_/$slug',
+  path: '/ar/work/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -240,18 +240,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/work': {
-      id: '/work'
-      path: '/work'
-      fullPath: '/work'
-      preLoaderRoute: typeof WorkRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -261,11 +254,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work': {
+      id: '/work'
+      path: '/work'
+      fullPath: '/work'
+      preLoaderRoute: typeof WorkRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ar/': {
@@ -275,39 +275,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/work_/$slug': {
-      id: '/work_/$slug'
-      path: '/work/$slug'
-      fullPath: '/work/$slug'
-      preLoaderRoute: typeof WorkSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/solutions/gcc': {
-      id: '/solutions/gcc'
-      path: '/solutions/gcc'
-      fullPath: '/solutions/gcc'
-      preLoaderRoute: typeof SolutionsGccRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/solutions/egypt': {
-      id: '/solutions/egypt'
-      path: '/solutions/egypt'
-      fullPath: '/solutions/egypt'
-      preLoaderRoute: typeof SolutionsEgyptRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/blog_/$slug': {
-      id: '/blog_/$slug'
-      path: '/blog/$slug'
-      fullPath: '/blog/$slug'
-      preLoaderRoute: typeof BlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ar/work': {
-      id: '/ar/work'
-      path: '/ar/work'
-      fullPath: '/ar/work'
-      preLoaderRoute: typeof ArWorkRouteImport
+    '/ar/blog': {
+      id: '/ar/blog'
+      path: '/ar/blog'
+      fullPath: '/ar/blog'
+      preLoaderRoute: typeof ArBlogRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ar/contact': {
@@ -317,25 +289,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ar/blog': {
-      id: '/ar/blog'
-      path: '/ar/blog'
-      fullPath: '/ar/blog'
-      preLoaderRoute: typeof ArBlogRouteImport
+    '/ar/work': {
+      id: '/ar/work'
+      path: '/ar/work'
+      fullPath: '/ar/work'
+      preLoaderRoute: typeof ArWorkRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ar/work_/$slug': {
-      id: '/ar/work_/$slug'
-      path: '/ar/work/$slug'
-      fullPath: '/ar/work/$slug'
-      preLoaderRoute: typeof ArWorkSlugRouteImport
+    '/blog_/$slug': {
+      id: '/blog_/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ar/solutions/gcc': {
-      id: '/ar/solutions/gcc'
-      path: '/ar/solutions/gcc'
-      fullPath: '/ar/solutions/gcc'
-      preLoaderRoute: typeof ArSolutionsGccRouteImport
+    '/solutions/egypt': {
+      id: '/solutions/egypt'
+      path: '/solutions/egypt'
+      fullPath: '/solutions/egypt'
+      preLoaderRoute: typeof SolutionsEgyptRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solutions/gcc': {
+      id: '/solutions/gcc'
+      path: '/solutions/gcc'
+      fullPath: '/solutions/gcc'
+      preLoaderRoute: typeof SolutionsGccRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work_/$slug': {
+      id: '/work_/$slug'
+      path: '/work/$slug'
+      fullPath: '/work/$slug'
+      preLoaderRoute: typeof WorkSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/blog_/$slug': {
+      id: '/ar/blog_/$slug'
+      path: '/ar/blog/$slug'
+      fullPath: '/ar/blog/$slug'
+      preLoaderRoute: typeof ArBlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ar/solutions/egypt': {
@@ -345,11 +338,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArSolutionsEgyptRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ar/blog_/$slug': {
-      id: '/ar/blog_/$slug'
-      path: '/ar/blog/$slug'
-      fullPath: '/ar/blog/$slug'
-      preLoaderRoute: typeof ArBlogSlugRouteImport
+    '/ar/solutions/gcc': {
+      id: '/ar/solutions/gcc'
+      path: '/ar/solutions/gcc'
+      fullPath: '/ar/solutions/gcc'
+      preLoaderRoute: typeof ArSolutionsGccRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ar/work_/$slug': {
+      id: '/ar/work_/$slug'
+      path: '/ar/work/$slug'
+      fullPath: '/ar/work/$slug'
+      preLoaderRoute: typeof ArWorkSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
