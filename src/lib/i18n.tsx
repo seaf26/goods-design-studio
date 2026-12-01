@@ -206,7 +206,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "home.about.copy2":
       "Our strongest fit is with commerce, logistics, retail, service and growth companies that need custom software built around how their teams actually operate.",
     "home.services.eyebrow": "What we build",
-    "home.services.title1": "Eight disciplines.",
+    "home.services.title1": "Sixteen disciplines.",
     "home.services.title2": "One operating system.",
     "home.services.copy":
       "Every module is engineered to stand alone and compose seamlessly, so you adopt only what you need, when you need it.",
@@ -233,6 +233,30 @@ export const translations: Record<Locale, Record<string, string>> = {
     "home.services.integration.title": "System Integration",
     "home.services.integration.text":
       "Bespoke modules and integrations for companies outgrowing disconnected tools.",
+    "home.services.telephony.title": "IP-PBX & VoIP Systems",
+    "home.services.telephony.text":
+      "Cisco and Asterisk phone systems designed and deployed for small businesses through enterprises, with landlines and branches unified on one platform.",
+    "home.services.callCenter.title": "Call Center Solutions",
+    "home.services.callCenter.text":
+      "Queues, smart call distribution, IVR, call recording, live wallboards and per-agent reports.",
+    "home.services.webCalling.title": "Web Calling & QR",
+    "home.services.webCalling.text":
+      "A branded link or QR code lets customers call free from their phone, no credit needed, straight into your call center.",
+    "home.services.liveChat.title": "Live Chat",
+    "home.services.liveChat.text":
+      "Live chat on the same link, distributed to your team in turn, with after-hours messages, a supervisor dashboard and reports.",
+    "home.services.telephonyCrm.title": "CRM Integrated with Telephony",
+    "home.services.telephonyCrm.text":
+      "Customer details appear on the agent's screen the moment a call arrives, with full interaction history and follow-up.",
+    "home.services.apps.title": "Mobile & Desktop Apps",
+    "home.services.apps.text":
+      "Custom software and apps built around each client's needs and usable from anywhere.",
+    "home.services.connectivity.title": "Secure Remote Connectivity",
+    "home.services.connectivity.text":
+      "Fully encrypted connectivity between branches and remote staff, with no extra servers.",
+    "home.services.meetingRooms.title": "Meeting Rooms & Video Conferencing",
+    "home.services.meetingRooms.text":
+      "Meeting rooms and video conferencing systems designed, installed and commissioned with your team.",
     "home.platform.eyebrow": "TRAFFODATA Operating Systems",
     "home.platform.title1": "One platform.",
     "home.platform.title2": "Every workflow.",
@@ -1223,7 +1247,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "home.about.copy2":
       "أفضل توافق لنا مع شركات التجارة واللوجستيات والتجزئة والخدمات والنمو التي تحتاج برمجيات مخصصة مبنية حول طريقة عمل فرقها فعلا.",
     "home.services.eyebrow": "ما نبنيه",
-    "home.services.title1": "ثمانية تخصصات.",
+    "home.services.title1": "ستة عشر تخصصا.",
     "home.services.title2": "نظام تشغيل واحد.",
     "home.services.copy":
       "كل وحدة مصممة لتعمل وحدها وتتصل بسلاسة، لتتبنى ما تحتاجه فقط وفي الوقت المناسب.",
@@ -1244,6 +1268,29 @@ export const translations: Record<Locale, Record<string, string>> = {
     "home.services.ai.text": "مساعدون تشغيليون وذكاء تدفقات عمل وأتمتة عبر أنظمة الأعمال.",
     "home.services.integration.title": "تكامل الأنظمة",
     "home.services.integration.text": "وحدات وتكاملات مخصصة للشركات التي تجاوزت الأدوات المنفصلة.",
+    "home.services.telephony.title": "سنترالات IP-PBX و VoIP",
+    "home.services.telephony.text":
+      "تصميم وتركيب سنترالات Cisco و Asterisk للشركات الصغيرة والمؤسسات، مع ربط الخطوط الأرضية والفروع على نظام واحد.",
+    "home.services.callCenter.title": "أنظمة الكول سنتر",
+    "home.services.callCenter.text":
+      "طوابير انتظار وتوزيع ذكي للمكالمات و IVR وتسجيل للمكالمات وشاشات متابعة مباشرة وتقارير لكل موظف.",
+    "home.services.webCalling.title": "الاتصال من الويب و QR",
+    "home.services.webCalling.text":
+      "رابط أو رمز QR باسم شركتك يتيح للعميل الاتصال مجانا من هاتفه دون رصيد، وتدخل المكالمة مباشرة إلى الكول سنتر.",
+    "home.services.liveChat.title": "الشات المباشر",
+    "home.services.liveChat.text":
+      "محادثة مباشرة على الرابط نفسه توزع على فريقك بالدور، مع رسائل خارج أوقات العمل ولوحة للمشرف وتقارير.",
+    "home.services.telephonyCrm.title": "CRM مرتبط بالسنترال",
+    "home.services.telephonyCrm.text":
+      "تظهر بيانات العميل للموظف فور وصول المكالمة، مع سجل التعاملات والمتابعة.",
+    "home.services.apps.title": "تطبيقات الموبايل والكمبيوتر",
+    "home.services.apps.text": "برامج وتطبيقات مخصصة لاحتياج كل عميل وتعمل من أي مكان.",
+    "home.services.connectivity.title": "ربط الفروع والعمل عن بعد",
+    "home.services.connectivity.text":
+      "اتصال مشفر بالكامل بين الفروع والموظفين عن بعد، دون خوادم إضافية.",
+    "home.services.meetingRooms.title": "غرف الاجتماعات والفيديو كونفرنس",
+    "home.services.meetingRooms.text":
+      "تجهيز وتركيب غرف الاجتماعات وأنظمة الفيديو كونفرنس وتشغيلها مع فريقك.",
     "home.platform.eyebrow": "أنظمة تشغيل TRAFFODATA",
     "home.platform.title1": "منصة واحدة.",
     "home.platform.title2": "كل تدفق عمل.",

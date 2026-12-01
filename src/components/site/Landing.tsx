@@ -52,6 +52,13 @@ import {
   Moon,
   Monitor,
   Languages,
+  Headset,
+  QrCode,
+  MessagesSquare,
+  Contact,
+  MonitorSmartphone,
+  Network,
+  Video,
   type LucideIcon,
 } from "lucide-react";
 import { BlurText } from "./BlurText";
@@ -1022,6 +1029,46 @@ const services = [
     titleKey: "home.services.integration.title",
     textKey: "home.services.integration.text",
   },
+  {
+    i: PhoneCall,
+    titleKey: "home.services.telephony.title",
+    textKey: "home.services.telephony.text",
+  },
+  {
+    i: Headset,
+    titleKey: "home.services.callCenter.title",
+    textKey: "home.services.callCenter.text",
+  },
+  {
+    i: QrCode,
+    titleKey: "home.services.webCalling.title",
+    textKey: "home.services.webCalling.text",
+  },
+  {
+    i: MessagesSquare,
+    titleKey: "home.services.liveChat.title",
+    textKey: "home.services.liveChat.text",
+  },
+  {
+    i: Contact,
+    titleKey: "home.services.telephonyCrm.title",
+    textKey: "home.services.telephonyCrm.text",
+  },
+  {
+    i: MonitorSmartphone,
+    titleKey: "home.services.apps.title",
+    textKey: "home.services.apps.text",
+  },
+  {
+    i: Network,
+    titleKey: "home.services.connectivity.title",
+    textKey: "home.services.connectivity.text",
+  },
+  {
+    i: Video,
+    titleKey: "home.services.meetingRooms.title",
+    textKey: "home.services.meetingRooms.text",
+  },
 ];
 
 function Services() {
@@ -1055,7 +1102,9 @@ function Services() {
                 onClick={() => setOpen(isOpen ? null : i)}
                 className="group flex w-full items-center gap-6 py-6 text-left transition-[background-color] duration-200 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-white/[0.025]"
               >
-                <span className="w-12 text-[12px] tabular-nums text-white/65">0{i + 1}</span>
+                <span className="w-12 text-[12px] tabular-nums text-white/65">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/8 ring-1 ring-white/12 transition group-hover:bg-primary/20 group-hover:text-[#dbe1ff] group-hover:ring-primary/35">
                   <s.i className="h-4 w-4" />
                 </span>
