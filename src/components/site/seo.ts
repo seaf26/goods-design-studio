@@ -5,6 +5,7 @@ export { localizedPath } from "@/lib/i18n";
 import type { WorkItem } from "./workData";
 import type { BlogArticle } from "./blogData";
 import { solutionPages, type SolutionMarket } from "./solutionData";
+import { homeFaqItems } from "./faqData";
 import type {
   DetailedHTMLProps,
   LinkHTMLAttributes,
@@ -283,8 +284,25 @@ export function homeSeo(locale: Locale = DEFAULT_LOCALE) {
         path: "/",
         locale,
       }),
+      homeFaqJsonLd(locale),
     ],
   });
+}
+
+function homeFaqJsonLd(locale: Locale = DEFAULT_LOCALE): JsonLd {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    inLanguage: locale,
+    mainEntity: homeFaqItems.map((item) => ({
+      "@type": "Question",
+      name: seoCopy(item.questionKey, locale),
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: seoCopy(item.answerKey, locale),
+      },
+    })),
+  };
 }
 
 function workCollectionJsonLd(items: WorkItem[], locale: Locale = DEFAULT_LOCALE): JsonLd {

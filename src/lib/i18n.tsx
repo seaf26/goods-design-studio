@@ -623,6 +623,31 @@ export const translations: Record<Locale, Record<string, string>> = {
     "home.cta.badge.scope": "ERP, POS, inventory, warehouse",
     "home.cta.badge.review": "Fast technical review",
     "home.cta.badge.next": "Clear next step",
+    "home.faq.eyebrow": "FAQ",
+    "home.faq.title1": "Questions,",
+    "home.faq.title2": "answered.",
+    "home.faq.copy": "What teams usually ask before the first call.",
+    "home.faq.build.q": "What does TRAFFODATA build?",
+    "home.faq.build.a":
+      "Custom operational software: the backend, dashboards, mobile apps and automations that run a business. That covers inventory, warehouse, point of sale, accounting, CRM and AI automation, plus business telephony such as IP-PBX, call center and live chat.",
+    "home.faq.fit.q": "Which businesses are the best fit?",
+    "home.faq.fit.a":
+      "Commerce, logistics, retail, service and growth companies that have outgrown spreadsheets and disconnected tools, and need software built around how their teams actually operate.",
+    "home.faq.process.q": "How does a project run?",
+    "home.faq.process.a":
+      "In five stages: discovery, strategy, design, development and deployment. We map your operations first, define the modules and rollout path, then build in agile cycles with weekly demos. Deployment includes migration and training, and we stay with you as the business evolves.",
+    "home.faq.integration.q": "Can you work with the systems we already use?",
+    "home.faq.integration.a":
+      "Yes. System integration is one of our core services: we build bespoke modules and integrations for companies outgrowing disconnected tools, so a new system connects to what you already run.",
+    "home.faq.markets.q": "Do you work with companies outside Egypt?",
+    "home.faq.markets.a":
+      "Yes. TRAFFODATA builds and supports software for businesses in Egypt, the Gulf and international markets.",
+    "home.faq.stack.q": "What technology do you build with?",
+    "home.faq.stack.a":
+      "Laravel, PHP and Node.js on the backend; React, Next.js and Flutter for web and mobile; MySQL, PostgreSQL and Redis for data; Docker and AWS for infrastructure.",
+    "home.faq.start.q": "How do we get started?",
+    "home.faq.start.a":
+      "Book a 30-minute call with our team and we will show you the platform mapped to your operations. You can also email info@traffodata.com.",
     "home.footer.pages": "Pages",
     "home.footer.products": "Products",
     "home.footer.company": "Company",
@@ -1655,6 +1680,31 @@ export const translations: Record<Locale, Record<string, string>> = {
     "home.cta.badge.scope": "ERP، نقاط بيع، مخزون، مستودعات",
     "home.cta.badge.review": "مراجعة تقنية سريعة",
     "home.cta.badge.next": "خطوة تالية واضحة",
+    "home.faq.eyebrow": "الأسئلة الشائعة",
+    "home.faq.title1": "أسئلة،",
+    "home.faq.title2": "وإجاباتها.",
+    "home.faq.copy": "ما تسأله الفرق عادة قبل المكالمة الأولى.",
+    "home.faq.build.q": "ماذا تبني TRAFFODATA؟",
+    "home.faq.build.a":
+      "برمجيات تشغيلية مخصصة: الخلفيات ولوحات التحكم وتطبيقات الموبايل والأتمتة التي يعمل بها النشاط. يشمل ذلك المخزون والمستودعات ونقاط البيع والمحاسبة و CRM والأتمتة بالذكاء الاصطناعي، إضافة إلى أنظمة الاتصالات مثل سنترالات IP-PBX والكول سنتر والشات المباشر.",
+    "home.faq.fit.q": "ما الشركات الأنسب للعمل معنا؟",
+    "home.faq.fit.a":
+      "شركات التجارة واللوجستيات والتجزئة والخدمات والنمو التي تجاوزت الجداول والأدوات المنفصلة، وتحتاج برمجيات مبنية حول طريقة عمل فرقها فعلا.",
+    "home.faq.process.q": "كيف يسير المشروع؟",
+    "home.faq.process.a":
+      "على خمس مراحل: الاكتشاف والاستراتيجية والتصميم والتطوير والإطلاق. نرسم عملياتك أولا، ثم نحدد الوحدات ومسار الإطلاق، ثم نبني بدورات مرنة مع عروض أسبوعية. يشمل الإطلاق نقل البيانات والتدريب، ونبقى معك بينما يتطور العمل.",
+    "home.faq.integration.q": "هل يمكنكم العمل مع الأنظمة التي نستخدمها حاليا؟",
+    "home.faq.integration.a":
+      "نعم. تكامل الأنظمة من خدماتنا الأساسية: نبني وحدات وتكاملات مخصصة للشركات التي تجاوزت الأدوات المنفصلة، ليرتبط النظام الجديد بما تعمل به بالفعل.",
+    "home.faq.markets.q": "هل تعملون مع شركات خارج مصر؟",
+    "home.faq.markets.a":
+      "نعم. تبني TRAFFODATA وتدعم برمجيات للشركات في مصر والخليج والأسواق الدولية.",
+    "home.faq.stack.q": "ما التقنيات التي تبنون بها؟",
+    "home.faq.stack.a":
+      "Laravel و PHP و Node.js للخلفية، و React و Next.js و Flutter للويب والموبايل، و MySQL و PostgreSQL و Redis للبيانات، و Docker و AWS للبنية التحتية.",
+    "home.faq.start.q": "كيف نبدأ؟",
+    "home.faq.start.a":
+      "احجز مكالمة 30 دقيقة مع فريقنا وسنريك المنصة بعد ربطها بعملياتك. يمكنك أيضا مراسلتنا على info@traffodata.com.",
     "home.footer.pages": "الصفحات",
     "home.footer.products": "المنتجات",
     "home.footer.company": "الشركة",

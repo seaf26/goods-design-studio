@@ -63,6 +63,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { BlurText } from "./BlurText";
+import { homeFaqItems } from "./faqData";
 import { getHeroLiquidSettings, resolveHeroQuality, type HeroQuality } from "./heroPerformance";
 import { trackSiteEvent } from "@/lib/siteAnalytics";
 import { localeLabels, useI18n } from "@/lib/i18n";
@@ -316,11 +317,13 @@ const NAV_ITEMS = [
 
 const BRAND_NAME = "TRAFFODATA";
 const BRAND_EMAIL = "info@traffodata.com";
-const BRAND_LOGO_SRC = "/brand/traffodata-logo-96.png";
+/* Tightly cropped mark: the square logo files are about half empty
+   padding, which made the mark render at roughly half its box. */
+const BRAND_LOGO_SRC = "/brand/traffodata-mark-trim.png";
 
 function BrandMark({ size = "sm", framed = true }: { size?: "sm" | "md"; framed?: boolean }) {
-  const boxSize = size === "md" ? "h-11 w-11 rounded-xl" : "h-8 w-8 rounded-lg";
-  const imageSize = size === "md" ? "h-9 w-9" : "h-6 w-6";
+  const boxSize = !framed ? "" : size === "md" ? "h-11 w-11 rounded-xl" : "h-8 w-8 rounded-lg";
+  const imageSize = !framed ? "h-8 w-auto" : size === "md" ? "h-7 w-auto" : "h-5 w-auto";
 
   return (
     <span
@@ -334,7 +337,7 @@ function BrandMark({ size = "sm", framed = true }: { size?: "sm" | "md"; framed?
         src={BRAND_LOGO_SRC}
         alt=""
         aria-hidden="true"
-        width="96"
+        width="80"
         height="96"
         decoding="async"
         className={`${imageSize} object-contain`}
@@ -355,13 +358,17 @@ function GoodsNavLogo({
   return (
     <a
       href={localizedPath("/", locale)}
-      className="flex items-center gap-2"
+      className="flex items-center gap-2.5"
       aria-label={t("brand.home")}
     >
       <BrandMark framed={false} />
       <span
-        className={`text-[15px] font-semibold tracking-[-0.01em] ${
-          inverted ? "text-white" : forceDarkText ? "text-[#03040a] dark:text-white" : "text-[var(--ink)]"
+        className={`text-[15px] font-semibold tracking-[-0.01em] md:text-[17px] ${
+          inverted
+            ? "text-white"
+            : forceDarkText
+              ? "text-[#03040a] dark:text-white"
+              : "text-[var(--ink)]"
         }`}
       >
         {t("brand.name")}{" "}
@@ -896,6 +903,54 @@ function Hero() {
 /* Trust + Metrics                                                     */
 /* ------------------------------------------------------------------ */
 
+/* Logos of shipped projects, in public/work-images/client-logos. Width and
+   height are the display size in px; `dark` marks logos that have a separate
+   file for the dark theme (name-dark.webp). */
+const clientLogos = [
+  { name: "WikiFood", file: "wikifood", width: 58, height: 46, dark: true },
+  { name: "Printout", file: "printout", width: 65, height: 42, dark: true },
+  { name: "Taggz", file: "taggz", width: 99, height: 27, dark: true },
+  { name: "JAWAD", file: "jawad", width: 52, height: 52, dark: false },
+  { name: "Al Nasser", file: "alnasser", width: 58, height: 46, dark: false },
+  { name: "Inovent", file: "inovent", width: 61, height: 44, dark: true },
+  { name: "I Grill", file: "igrill", width: 98, height: 27, dark: true },
+  { name: "Polaris Marine", file: "polaris", width: 51, height: 52, dark: true },
+];
+
+const marqueeLogos = [...clientLogos, ...clientLogos, ...clientLogos, ...clientLogos];
+
+function ClientLogo({
+  logo,
+  duplicate,
+}: {
+  logo: (typeof clientLogos)[number];
+  duplicate: boolean;
+}) {
+  const base = `/work-images/client-logos/${logo.file}`;
+  const imageProps = {
+    alt: "",
+    width: logo.width,
+    height: logo.height,
+    loading: "lazy" as const,
+    decoding: "async" as const,
+    draggable: false,
+  };
+  return (
+    <span
+      role={duplicate ? undefined : "img"}
+      aria-label={duplicate ? undefined : logo.name}
+      aria-hidden={duplicate || undefined}
+      title={logo.name}
+      className="me-14 flex h-[52px] shrink-0 items-center opacity-75 transition-opacity duration-200 hover:opacity-100"
+    >
+      <img {...imageProps} src={`${base}.webp`} className={logo.dark ? "dark:hidden" : undefined} />
+      {logo.dark ? (
+        <img {...imageProps} src={`${base}-dark.webp`} className="hidden dark:block" />
+      ) : null}
+    </span>
+  );
+}
+
 function Trust() {
   const { t } = useI18n();
   const proof = [
@@ -908,16 +963,6 @@ function Trust() {
       l: t("home.trust.proof.platforms.text"),
     },
     { v: t("home.trust.proof.ai.title"), l: t("home.trust.proof.ai.text") },
-  ];
-  const systems = [
-    "WikiFood",
-    "Printout",
-    "Taggz",
-    "JAWAD",
-    "Al Nasser",
-    "Inovent",
-    "I Grill",
-    "Polaris Marine",
   ];
   return (
     <section id="trust" className="hairline-t hairline-b bg-[var(--surface)]">
@@ -946,17 +991,22 @@ function Trust() {
             ))}
           </div>
         </div>
-        <div className="relative overflow-hidden">
+        <div dir="ltr" className="relative overflow-hidden">
           <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-24 bg-gradient-to-r from-[var(--surface)] to-transparent" />
           <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-[var(--surface)] to-transparent" />
-          <div className="flex w-max gap-12 animate-marquee">
-            {[...systems, ...systems].map((l, i) => (
-              <span
-                key={i}
-                className="font-display text-2xl font-semibold tracking-tight text-[var(--muted-foreground)] hover:text-[var(--ink)] transition"
-              >
-                {l}
-              </span>
+          {/* The marquee slides by -50%, so the strip is the logo set four
+              times over: the two halves are identical (seamless loop) and
+              the visible half is always wider than the container. Copies
+              after the first are hidden from assistive tech. Spacing is a
+              trailing margin (not gap) so both halves are exactly equal.
+              dir="ltr" on the wrapper keeps the strip anchored left on
+              Arabic pages, where it would otherwise slide out of view. */}
+          <div
+            className="flex w-max items-center animate-marquee"
+            style={{ animationDuration: "80s" }}
+          >
+            {marqueeLogos.map((logo, i) => (
+              <ClientLogo key={i} logo={logo} duplicate={i >= clientLogos.length} />
             ))}
           </div>
         </div>
@@ -2364,6 +2414,77 @@ function Testimonials() {
 /* CTA                                                                 */
 /* ------------------------------------------------------------------ */
 
+function FAQ() {
+  const { t } = useI18n();
+  const [open, setOpen] = useState<string | null>(homeFaqItems[0].id);
+  return (
+    <section id="faq" className="hairline-t py-28 md:py-40">
+      <div className="mx-auto grid max-w-7xl grid-cols-12 gap-x-6 gap-y-12 px-6">
+        <div className="col-span-12 lg:col-span-4">
+          <Eyebrow>{t("home.faq.eyebrow")}</Eyebrow>
+          <h2 className="mt-4 font-display text-[clamp(2.2rem,5vw,4.5rem)] font-bold leading-[0.95] tracking-[-0.04em]">
+            <BlurText as="span" text={t("home.faq.title1")} className="block" />
+            <BlurText
+              as="span"
+              text={t("home.faq.title2")}
+              delay={0.08}
+              className="block text-[var(--muted-foreground)]"
+            />
+          </h2>
+          <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-[var(--muted-foreground)]">
+            {t("home.faq.copy")}
+          </p>
+        </div>
+        <div className="col-span-12 lg:col-span-8">
+          <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+            {homeFaqItems.map((item) => {
+              const isOpen = open === item.id;
+              return (
+                <div key={item.id}>
+                  <h3>
+                    <button
+                      type="button"
+                      id={`faq-${item.id}-question`}
+                      aria-expanded={isOpen}
+                      aria-controls={`faq-${item.id}-answer`}
+                      onClick={() => setOpen(isOpen ? null : item.id)}
+                      className="group flex w-full items-center justify-between gap-6 py-6 text-start"
+                    >
+                      <span className="font-display text-xl font-semibold tracking-tight md:text-2xl">
+                        {t(item.questionKey)}
+                      </span>
+                      <span
+                        className={`grid h-9 w-9 shrink-0 place-items-center rounded-full ring-hairline transition-[transform,color] duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:text-primary ${isOpen ? "rotate-45 text-primary" : "text-[var(--muted-foreground)]"}`}
+                      >
+                        <Plus className="h-4 w-4" />
+                      </span>
+                    </button>
+                  </h3>
+                  {/* Answers stay in the DOM when collapsed (crawlers read
+                      them); the grid row animates between 0fr and 1fr. */}
+                  <div
+                    id={`faq-${item.id}-answer`}
+                    role="region"
+                    aria-labelledby={`faq-${item.id}-question`}
+                    aria-hidden={!isOpen}
+                    className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] motion-reduce:transition-none ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="max-w-2xl pb-7 text-[15px] leading-relaxed text-[var(--muted-foreground)]">
+                        {t(item.answerKey)}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CTA() {
   const { t } = useI18n();
 
@@ -2621,6 +2742,7 @@ export function GoodsLanding() {
         <Tech />
         <Process />
         <Testimonials />
+        <FAQ />
         <CTA />
       </main>
       <Footer />
