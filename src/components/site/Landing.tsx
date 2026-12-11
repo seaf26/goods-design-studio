@@ -4,6 +4,7 @@ import {
   useEffect,
   useRef,
   useState,
+  useSyncExternalStore,
   type MouseEvent,
   type PointerEvent,
   type ReactNode,
@@ -360,7 +361,7 @@ function GoodsNavLogo({
       <BrandMark framed={false} />
       <span
         className={`text-[15px] font-semibold tracking-[-0.01em] ${
-          inverted ? "text-white" : forceDarkText ? "text-[#03040a]" : "text-[var(--ink)]"
+          inverted ? "text-white" : forceDarkText ? "text-[#03040a] dark:text-white" : "text-[var(--ink)]"
         }`}
       >
         {t("brand.name")}{" "}
@@ -369,7 +370,7 @@ function GoodsNavLogo({
             inverted
               ? "text-white/62"
               : forceDarkText
-                ? "text-[#626678]"
+                ? "text-[#626678] dark:text-white/62"
                 : "text-[var(--muted-foreground)]"
           }`}
         >
@@ -377,6 +378,17 @@ function GoodsNavLogo({
         </span>
       </span>
     </a>
+  );
+}
+
+const subscribeToNothing = () => () => {};
+
+/* False on the server and during hydration, true afterwards. */
+function useHydrated() {
+  return useSyncExternalStore(
+    subscribeToNothing,
+    () => true,
+    () => false,
   );
 }
 
@@ -389,6 +401,10 @@ function PreferenceControls({
 }) {
   const { locale, t, toggleLocale } = useI18n();
   const { themeMode, setThemeMode } = useTheme();
+  // The stored theme is only known in the browser, so render the server default until hydrated;
+  // otherwise the highlighted option stays stuck on whatever the server rendered.
+  const hydrated = useHydrated();
+  const activeThemeMode: ThemeMode = hydrated ? themeMode : "system";
   const nextLocale = locale === "en" ? "ar" : "en";
   const themeOptions: { mode: ThemeMode; label: string; icon: LucideIcon }[] = [
     { mode: "system", label: t("theme.system"), icon: Monitor },
@@ -405,7 +421,7 @@ function PreferenceControls({
         onClick={toggleLocale}
         className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-xs font-semibold transition duration-200 active:scale-[0.97] ${
           forceDarkText
-            ? "text-[#303342] hover:bg-black/[0.05] hover:text-[#03040a]"
+            ? "text-[#303342] hover:bg-black/[0.05] hover:text-[#03040a] dark:text-white/82 dark:hover:bg-white/10 dark:hover:text-white"
             : elevated
               ? "text-[var(--ink)] hover:bg-[var(--surface)]"
               : "text-white/82 hover:bg-white/10 hover:text-white"
@@ -416,13 +432,17 @@ function PreferenceControls({
       </button>
       <div
         className={`flex rounded-full p-1 ${
-          forceDarkText ? "bg-[#eef1fb]" : elevated ? "bg-[var(--surface)]" : "bg-white/[0.06]"
+          forceDarkText
+            ? "bg-[#eef1fb] dark:bg-white/[0.06]"
+            : elevated
+              ? "bg-[var(--surface)]"
+              : "bg-white/[0.06]"
         }`}
         aria-label={t("theme.label")}
       >
         {themeOptions.map((option) => {
           const Icon = option.icon;
-          const selected = themeMode === option.mode;
+          const selected = activeThemeMode === option.mode;
           return (
             <button
               key={option.mode}
@@ -435,7 +455,7 @@ function PreferenceControls({
                 selected
                   ? "bg-primary text-white"
                   : forceDarkText
-                    ? "text-[#626678] hover:text-[#03040a]"
+                    ? "text-[#626678] hover:text-[#03040a] dark:text-white/70 dark:hover:text-white"
                     : elevated
                       ? "text-[var(--muted-foreground)] hover:text-[var(--ink)]"
                       : "text-white/70 hover:text-white"
@@ -467,15 +487,15 @@ function isNavOverDarkSection() {
 export function Nav({ surface = "dark" }: { surface?: "dark" | "light" }) {
   const { locale, t } = useI18n();
   const navItems = NAV_ITEMS.map((item) => ({ ...item, href: localizedPath(item.href, locale) }));
-  const { resolvedTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
   const [overDark, setOverDark] = useState(surface === "dark");
   const [open, setOpen] = useState(false);
   const lightSurface = surface === "light";
   const darkSurface = surface === "dark";
   const elevated = (scrolled || lightSurface) && !overDark;
-  const forceDarkText = elevated && lightSurface && resolvedTheme !== "dark";
-  const needsDarkModeContrast = darkSurface && resolvedTheme === "dark";
+  // Theme-dependent colors use CSS `dark:` variants, not the JS-resolved theme: the server
+  // cannot know the visitor's theme, and class names that differ on hydration are never patched.
+  const forceDarkText = elevated && lightSurface;
 
   useEffect(() => {
     let raf = 0;
@@ -515,8 +535,8 @@ export function Nav({ surface = "dark" }: { surface?: "dark" | "light" }) {
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.9, ease, delay: 0.1 }}
       className={`fixed inset-x-0 top-0 z-50 py-2 transition-[background,padding] duration-200 ${
-        needsDarkModeContrast
-          ? "bg-[linear-gradient(to_bottom,rgba(3,4,10,0.58),rgba(51,61,167,0.16)_48%,rgba(3,4,10,0))]"
+        darkSurface
+          ? "dark:bg-[linear-gradient(to_bottom,rgba(3,4,10,0.58),rgba(51,61,167,0.16)_48%,rgba(3,4,10,0))]"
           : ""
       }`}
     >
@@ -538,7 +558,7 @@ export function Nav({ surface = "dark" }: { surface?: "dark" | "light" }) {
               onClick={(event) => handleNavClick(event, item.href, "nav")}
               className={`relative rounded-full px-4 py-2 text-sm transition-colors duration-200 ${
                 forceDarkText
-                  ? "text-[#303342] hover:bg-black/[0.05] hover:text-[#03040a]"
+                  ? "text-[#303342] hover:bg-black/[0.05] hover:text-[#03040a] dark:text-white/82 dark:hover:bg-white/10 dark:hover:text-white"
                   : elevated
                     ? "text-[var(--ink)]/80 hover:bg-[var(--surface)] hover:text-[var(--ink)]"
                     : "text-white/82 hover:bg-white/10 hover:text-white"
@@ -573,7 +593,7 @@ export function Nav({ surface = "dark" }: { surface?: "dark" | "light" }) {
             onClick={() => setOpen((value) => !value)}
             className={`grid h-11 w-11 place-items-center rounded-full transition duration-200 hover:text-primary active:scale-[0.97] lg:hidden ${
               forceDarkText
-                ? "bg-black/[0.04] text-[#03040a]"
+                ? "bg-black/[0.04] text-[#03040a] dark:bg-white/[0.06] dark:text-white"
                 : elevated
                   ? "bg-[var(--surface)] text-[var(--ink)]"
                   : "bg-white/[0.06] text-white"
