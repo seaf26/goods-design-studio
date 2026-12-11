@@ -151,7 +151,7 @@ export function ProjectDetailPage({ slug }: { slug: string }) {
                   <BlurText
                     as="h1"
                     text={project.headline}
-                    className="mt-5 max-w-5xl font-display text-[clamp(2.9rem,6.2vw,5.9rem)] font-bold leading-[0.93] tracking-[-0.04em] text-balance"
+                    className="mt-5 max-w-5xl font-display text-[clamp(2.9rem,6.2vw,5.9rem)] font-bold leading-[0.93] tracking-[-0.04em] text-balance rtl:leading-[1.45] rtl:tracking-normal"
                   />
                 </div>
                 <div className="lg:pb-2">

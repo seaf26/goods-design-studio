@@ -15,6 +15,11 @@ const indexedSlugs = [
   "software-project-timeline-3-15-weeks",
   "post-launch-software-support-ownership",
   "egypt-gulf-software-integrations",
+  "ecommerce-website-design-egypt",
+  "ip-pbx-voip-phone-system-egypt",
+  "call-center-software-egypt",
+  "crm-telephony-integration",
+  "pos-inventory-system-egypt",
 ];
 
 // Forward slashes keep the generated import paths valid on Windows too.

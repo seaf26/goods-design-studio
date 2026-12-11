@@ -746,6 +746,208 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.accounting": "Accounting",
     "blog.article.topic.pos": "POS",
     "blog.article.topic.automation": "Automation",
+    "blog.article.topic.telephony": "Telephony",
+    "blog.article.ecommerce-website-design-egypt.title":
+      "E-commerce website design in Egypt: plan the operation before the pages",
+    "blog.article.ecommerce-website-design-egypt.deck":
+      "What to decide before designing an online store in Egypt: catalog, payments and cash on delivery, delivery partners, Arabic and English content, and the back office that fulfils every order.",
+    "blog.article.ecommerce-website-design-egypt.topic": "ERP",
+    "blog.article.ecommerce-website-design-egypt.readTime": "8 min read",
+    "blog.article.ecommerce-website-design-egypt.publishedAt": "December 2026",
+    "blog.article.ecommerce-website-design-egypt.audience":
+      "Founders, e-commerce and marketing leads",
+    "blog.article.ecommerce-website-design-egypt.question":
+      "Can every order the website accepts be fulfilled, paid, and reconciled?",
+    "blog.article.ecommerce-website-design-egypt.signal.0.label": "Channel",
+    "blog.article.ecommerce-website-design-egypt.signal.0.value": "Mobile first",
+    "blog.article.ecommerce-website-design-egypt.signal.1.label": "Payment",
+    "blog.article.ecommerce-website-design-egypt.signal.1.value": "Card and COD",
+    "blog.article.ecommerce-website-design-egypt.signal.2.label": "Outcome",
+    "blog.article.ecommerce-website-design-egypt.signal.2.value": "Fulfilled orders",
+    "blog.article.ecommerce-website-design-egypt.section.start-with-order.title":
+      "Start with the order, not the homepage",
+    "blog.article.ecommerce-website-design-egypt.section.start-with-order.text":
+      "A beautiful storefront that accepts orders the business cannot fulfil creates refunds, angry calls, and lost trust. Before any page is designed, write down what happens to one order: where the stock is reserved, how payment is confirmed, who packs it, which courier collects it, and when finance counts it as revenue. Every page of the website should serve that flow, from the product page that shows real availability to the confirmation message that sets an honest delivery date.",
+    "blog.article.ecommerce-website-design-egypt.section.mobile-arabic.title":
+      "Design for mobile and for two languages",
+    "blog.article.ecommerce-website-design-egypt.section.mobile-arabic.text":
+      "Most shoppers in Egypt browse and buy on their phones, so the checkout must be quick on a small screen and a slow connection. Plan Arabic and English from the start rather than translating at the end: right-to-left layouts, product names, sizes, and search all behave differently in Arabic. Keep forms short, remember returning customers, and make address entry forgiving, because delivery addresses in Egypt often rely on landmarks as much as street names.",
+    "blog.article.ecommerce-website-design-egypt.section.payments-cod.title":
+      "Plan payments and cash on delivery together",
+    "blog.article.ecommerce-website-design-egypt.section.payments-cod.text":
+      "Cards, wallets, instalment providers, and cash on delivery each confirm payment at a different moment. Cash on delivery is still a major share of orders for many Egyptian stores, so the system must track an order as unpaid until the courier settles the cash, and reconcile courier remittances against delivered orders. Decide which payment methods you will offer, how failed and partial payments are handled, and who reviews the reconciliation each day.",
+    "blog.article.ecommerce-website-design-egypt.section.delivery-returns.title":
+      "Connect delivery and returns before launch",
+    "blog.article.ecommerce-website-design-egypt.section.delivery-returns.text":
+      "Delivery is where most e-commerce promises are kept or broken. Integrate with your courier partners so shipments are created from the order, tracking flows back to the customer, and failed deliveries return to a clear status instead of disappearing. Define the returns policy in the system too: who approves a return, whether stock goes back to sale, and how the refund is paid when the original payment was cash.",
+    "blog.article.ecommerce-website-design-egypt.section.back-office.title":
+      "Give the team a back office, not just a storefront",
+    "blog.article.ecommerce-website-design-egypt.section.back-office.text":
+      "The people who run the store need screens built for their work: an order queue with clear statuses, stock adjustments with reasons, customer history, and reports finance can trust. Many stores in Egypt launch with a storefront template and then manage operations in spreadsheets and chat groups. A connected back office is what lets the business grow without adding a person for every hundred orders.",
+    "blog.article.ecommerce-website-design-egypt.section.launch-measure.title":
+      "Launch with measurement in place",
+    "blog.article.ecommerce-website-design-egypt.section.launch-measure.text":
+      "Set up analytics, search console, and order reporting before launch so you can see where shoppers drop off and which products and channels make money. Track delivery success, return rate, and cash collection alongside conversion rate, because a sale that is returned or never paid is not a sale. Then improve the site in small releases based on what the numbers and the operations team tell you.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.title":
+      "IP-PBX and VoIP phone systems for businesses in Egypt: a practical guide",
+    "blog.article.ip-pbx-voip-phone-system-egypt.deck":
+      "How to plan a business phone system on an IP-PBX: extensions, branches, call routing, recording, and the link to your CRM and the rest of the operation.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.topic": "Telephony",
+    "blog.article.ip-pbx-voip-phone-system-egypt.readTime": "7 min read",
+    "blog.article.ip-pbx-voip-phone-system-egypt.publishedAt": "December 2026",
+    "blog.article.ip-pbx-voip-phone-system-egypt.audience": "IT managers, operations, founders",
+    "blog.article.ip-pbx-voip-phone-system-egypt.question":
+      "Does every call reach the right person, and is there a record of what happened?",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.0.label": "Scope",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.0.value": "Extensions and queues",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.1.label": "Link",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.1.value": "CRM",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.2.label": "Outcome",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.2.value": "Answered calls",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.what-it-is.title":
+      "What an IP-PBX actually replaces",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.what-it-is.text":
+      "A traditional office switchboard ties every extension to a physical line and a box in a cupboard. An IP-PBX does the same job in software: extensions, transfers, ring groups, voicemail, call queues, an automated attendant, and recording, all running over the company network. Staff can use desk phones, softphones on their computers, or mobile apps with the same extension, and adding a new employee becomes a configuration change rather than a cabling job.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.map-call-flows.title":
+      "Map call flows before choosing hardware",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.map-call-flows.text":
+      "Start with how calls should move, not with phone models. List the numbers customers call, what they should hear first, which team answers which request, what happens after hours, and when a call is escalated. A simple diagram of these flows makes it clear how many queues, ring groups, and menu options you need, and it prevents the most common complaint about new phone systems: callers bouncing between departments.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.branches-remote.title":
+      "Branches and remote staff",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.branches-remote.text":
+      "One of the strongest reasons to move to an IP-PBX is connecting branches and people outside the office. Calls between branches become free internal extensions, a receptionist in one office can transfer to a specialist in another, and remote staff keep their extension on a laptop or phone. Plan the network carefully: voice needs stable bandwidth and quality-of-service settings, and branch links should be secured rather than exposed directly to the internet.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.trunks-compliance.title":
+      "Lines, trunks, and licensed providers",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.trunks-compliance.text":
+      "The IP-PBX still needs a way to reach the public phone network. That is usually a SIP trunk or gateway lines from a telecom operator. In Egypt, take outside lines from a licensed provider and confirm what number types, call volumes, and international calling the contract allows. Keep your existing published numbers where possible, so customers do not have to learn a new one.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.recording-reporting.title":
+      "Recording, reporting, and quality",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.recording-reporting.text":
+      "Call recording, missed-call reports, and queue statistics turn the phone system into a management tool. Decide which calls are recorded, who can listen to them, and how long recordings are kept, and tell callers when calls are recorded. Daily reports on missed calls and waiting times are often the first time a business sees how many customers could not reach it.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.connect-crm.title":
+      "Connect it to the rest of the business",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.connect-crm.text":
+      "The full value appears when the phone system talks to your other systems. With CRM integration, the caller's record opens when the phone rings and the call is logged automatically. With your order or support system, agents can see open orders or tickets while they speak. Plan these integrations from the start, even if they are delivered in a second phase.",
+    "blog.article.call-center-software-egypt.title":
+      "Call center software in Egypt: what to check before you choose",
+    "blog.article.call-center-software-egypt.deck":
+      "The features that matter for inbound and outbound teams: queues and IVR, agent screens with customer history, recording, supervisor reporting, and integration with your CRM and orders.",
+    "blog.article.call-center-software-egypt.topic": "Telephony",
+    "blog.article.call-center-software-egypt.readTime": "7 min read",
+    "blog.article.call-center-software-egypt.publishedAt": "December 2026",
+    "blog.article.call-center-software-egypt.audience":
+      "Customer service, sales and operations leads",
+    "blog.article.call-center-software-egypt.question":
+      "When a customer calls, does the agent already know who they are and what they need?",
+    "blog.article.call-center-software-egypt.signal.0.label": "Queue",
+    "blog.article.call-center-software-egypt.signal.0.value": "IVR routing",
+    "blog.article.call-center-software-egypt.signal.1.label": "Agent",
+    "blog.article.call-center-software-egypt.signal.1.value": "Customer context",
+    "blog.article.call-center-software-egypt.signal.2.label": "Outcome",
+    "blog.article.call-center-software-egypt.signal.2.value": "Resolved calls",
+    "blog.article.call-center-software-egypt.section.inbound-outbound.title":
+      "Inbound, outbound, or both",
+    "blog.article.call-center-software-egypt.section.inbound-outbound.text":
+      "Inbound teams answer customers who call in: support, orders, complaints, bookings. Outbound teams call customers: sales, collections, delivery confirmation, follow-up. The software needs are different. Inbound depends on queues, routing, and waiting-time control; outbound depends on call lists, dialing modes, and outcome tracking. Be clear about which work your team does today and expects to do next year before comparing products.",
+    "blog.article.call-center-software-egypt.section.ivr-queues.title":
+      "IVR and queues customers can get through",
+    "blog.article.call-center-software-egypt.section.ivr-queues.text":
+      "An IVR menu should get the caller to the right team in as few steps as possible, in Arabic and English where needed. Keep menus short, offer a way to reach a person, and route known customers directly when their number is recognized. Queue settings such as music, position announcements, callbacks, and overflow to another team decide how many callers give up before anyone answers.",
+    "blog.article.call-center-software-egypt.section.agent-screen.title":
+      "The agent screen is the product",
+    "blog.article.call-center-software-egypt.section.agent-screen.text":
+      "Agents spend their whole shift in one screen, so it decides speed and quality more than any other feature. When a call arrives, the agent should see who is calling, their recent orders or tickets, and previous conversations, without searching. After the call, a short wrap-up with an outcome and any follow-up task should be quick to complete, so records stay accurate even on a busy day.",
+    "blog.article.call-center-software-egypt.section.supervision.title": "Supervision and quality",
+    "blog.article.call-center-software-egypt.section.supervision.text":
+      "Supervisors need a live view of waiting calls, available agents, and long calls, plus daily and weekly reports on answer rate, waiting time, and outcomes. Call recording and listening or whispering to calls support training and quality review. Agree on a few measures that reflect good service for your business, rather than tracking every number the software can produce.",
+    "blog.article.call-center-software-egypt.section.channels.title":
+      "Calls are one channel among several",
+    "blog.article.call-center-software-egypt.section.channels.text":
+      "Customers also reach businesses through live chat on the website, WhatsApp, and web calling from a page or QR code. If each channel lives in a separate tool, the same customer's story is split across them. Look for software, or an integration plan, that brings these conversations into one customer history the team can see.",
+    "blog.article.call-center-software-egypt.section.pilot.title": "Pilot with one team first",
+    "blog.article.call-center-software-egypt.section.pilot.text":
+      "Roll out with a single team and a defined set of call types, measure the results against the old way of working for a few weeks, then expand. A pilot exposes routing mistakes, missing integrations, and training needs while they are cheap to fix, and it gives the rest of the organization a working example rather than a promise.",
+    "blog.article.crm-telephony-integration.title":
+      "CRM integrated with telephony: what should happen on every call",
+    "blog.article.crm-telephony-integration.deck":
+      "How connecting your phone system to your CRM gives agents caller context, logs every call automatically, and turns conversations into follow-up work the team can track.",
+    "blog.article.crm-telephony-integration.topic": "Telephony",
+    "blog.article.crm-telephony-integration.readTime": "6 min read",
+    "blog.article.crm-telephony-integration.publishedAt": "December 2026",
+    "blog.article.crm-telephony-integration.audience": "Sales, support and operations",
+    "blog.article.crm-telephony-integration.question":
+      "Is every customer conversation recorded where the team will look for it?",
+    "blog.article.crm-telephony-integration.signal.0.label": "Trigger",
+    "blog.article.crm-telephony-integration.signal.0.value": "Incoming call",
+    "blog.article.crm-telephony-integration.signal.1.label": "Record",
+    "blog.article.crm-telephony-integration.signal.1.value": "Customer file",
+    "blog.article.crm-telephony-integration.signal.2.label": "Outcome",
+    "blog.article.crm-telephony-integration.signal.2.value": "Owned follow-up",
+    "blog.article.crm-telephony-integration.section.screen-pop.title":
+      "Know who is calling before you answer",
+    "blog.article.crm-telephony-integration.section.screen-pop.text":
+      "When the phone system and CRM are connected, an incoming number is matched to a customer record and that record opens on the agent's screen as the phone rings. The agent can greet the customer by name and see their open orders, previous complaints, or the salesperson who owns the account. For unknown numbers, the agent can create a new lead in one step instead of writing details on paper.",
+    "blog.article.crm-telephony-integration.section.auto-logging.title":
+      "Log every call without asking agents to",
+    "blog.article.crm-telephony-integration.section.auto-logging.text":
+      "Manual call logging is the first thing to slip on a busy day. With integration, every inbound and outbound call is attached to the customer automatically, with the time, duration, agent, and recording link. Managers get a complete history, and anyone who picks up the account later can see what was said and promised.",
+    "blog.article.crm-telephony-integration.section.click-to-call.title":
+      "Click-to-call and outbound campaigns",
+    "blog.article.crm-telephony-integration.section.click-to-call.text":
+      "Click-to-call lets sales and support staff dial a customer directly from the CRM, which removes misdialed numbers and records the call against the right record. For outbound work such as renewals, collections, or delivery confirmation, the CRM can hold the call list and the phone system can work through it, with each outcome saved as the agent finishes.",
+    "blog.article.crm-telephony-integration.section.outcomes.title":
+      "Turn call outcomes into owned work",
+    "blog.article.crm-telephony-integration.section.outcomes.text":
+      "A conversation often ends with a promise: send a quotation, check a delivery, call back tomorrow. Define a short list of call outcomes and the follow-up each one creates, with an owner and a due date. This is what turns a phone system from a cost into a pipeline the team can manage, because nothing agreed on a call depends on someone's memory.",
+    "blog.article.crm-telephony-integration.section.reporting.title":
+      "Report on conversations, not just call counts",
+    "blog.article.crm-telephony-integration.section.reporting.text":
+      "Call counts and durations show activity, but combined with CRM data they show results: which campaigns lead to sales, which customers call repeatedly about the same problem, and how quickly follow-ups are completed. These reports help managers decide where to add staff, which processes cause repeat calls, and which accounts need attention.",
+    "blog.article.crm-telephony-integration.section.rollout.title":
+      "Roll out by team and by workflow",
+    "blog.article.crm-telephony-integration.section.rollout.text":
+      "Integrate one team and one or two workflows first, for example inbound support calls or outbound sales follow-ups. Confirm that numbers match records correctly, that call outcomes are being used, and that reports reflect reality, then extend to other teams. Clean customer phone numbers in the CRM before launch, since matching depends on them.",
+    "blog.article.pos-inventory-system-egypt.title":
+      "POS and inventory in one system: why retailers in Egypt connect them",
+    "blog.article.pos-inventory-system-egypt.deck":
+      "What a connected point of sale and inventory system should handle across branches: live stock, transfers, returns, cashier controls, and Egyptian e-invoice and e-receipt requirements.",
+    "blog.article.pos-inventory-system-egypt.topic": "POS",
+    "blog.article.pos-inventory-system-egypt.readTime": "7 min read",
+    "blog.article.pos-inventory-system-egypt.publishedAt": "December 2026",
+    "blog.article.pos-inventory-system-egypt.audience":
+      "Retail owners, branch and finance managers",
+    "blog.article.pos-inventory-system-egypt.question":
+      "Does every sale update the same stock record the warehouse and finance team use?",
+    "blog.article.pos-inventory-system-egypt.signal.0.label": "Scope",
+    "blog.article.pos-inventory-system-egypt.signal.0.value": "Multi-branch",
+    "blog.article.pos-inventory-system-egypt.signal.1.label": "Record",
+    "blog.article.pos-inventory-system-egypt.signal.1.value": "One stock ledger",
+    "blog.article.pos-inventory-system-egypt.signal.2.label": "Outcome",
+    "blog.article.pos-inventory-system-egypt.signal.2.value": "Reconciled days",
+    "blog.article.pos-inventory-system-egypt.section.one-stock-record.title":
+      "One stock record across every branch",
+    "blog.article.pos-inventory-system-egypt.section.one-stock-record.text":
+      "When the point of sale and inventory are separate, each branch keeps its own version of the truth and the head office learns about shortages late. A connected system updates stock the moment an item is sold, returned, received, or transferred, so managers can see what is available in every branch and the online store from one screen. That single record is the base for reordering, transfers, and honest availability for customers.",
+    "blog.article.pos-inventory-system-egypt.section.offline-speed.title":
+      "Speed and offline operation at the counter",
+    "blog.article.pos-inventory-system-egypt.section.offline-speed.text":
+      "Cashiers need a screen that is fast with a barcode scanner and keyboard, handles busy hours, and keeps selling if the internet connection drops. Check how the system queues sales while offline and how it syncs them later without creating duplicate or missing stock movements. Test it at a real counter with real products before deciding.",
+    "blog.article.pos-inventory-system-egypt.section.returns-exchanges.title":
+      "Returns, exchanges and discounts with controls",
+    "blog.article.pos-inventory-system-egypt.section.returns-exchanges.text":
+      "Returns, exchanges, and manual discounts are where retail losses hide. Give each a clear rule in the system: who can approve it, whether a receipt is required, and where the returned item goes. Cashier permissions, shift opening and closing, and reports on voids and discounts by cashier protect the business without slowing honest staff down.",
+    "blog.article.pos-inventory-system-egypt.section.transfers-reorder.title":
+      "Transfers and reordering",
+    "blog.article.pos-inventory-system-egypt.section.transfers-reorder.text":
+      "With live stock across branches, the system can suggest transfers from a branch with surplus to one that is running out, and create purchase orders when total stock falls below a reorder point. Track transfers as a sent and received pair, so items in transit are never counted twice or lost between locations.",
+    "blog.article.pos-inventory-system-egypt.section.tax-reconciliation.title":
+      "Tax documents and end-of-day reconciliation",
+    "blog.article.pos-inventory-system-egypt.section.tax-reconciliation.text":
+      "Many businesses in Egypt must issue e-invoices or e-receipts through the Egyptian Tax Authority's systems, so check which applies to you and that the POS can issue and submit them. At the end of each day, the system should reconcile cash, card, and wallet payments against sales for every till and branch, and make differences visible to finance rather than hiding them in a spreadsheet.",
+    "blog.article.pos-inventory-system-egypt.section.online-channel.title":
+      "Bring the online store into the same system",
+    "blog.article.pos-inventory-system-egypt.section.online-channel.text":
+      "Retailers who also sell online need the website to draw from the same stock as the branches, or they will sell items they no longer have. Treat the online store as another branch in the system, with its own orders and fulfilment flow but the same products, prices, and stock record, so the business can offer click-and-collect and branch delivery with confidence.",
     "blog.article.back": "Back to the journal",
     "blog.article.operatingQuestion": "The operating question",
     "blog.article.signals": "Signals to watch",
@@ -2204,6 +2406,205 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.accounting": "المحاسبة",
     "blog.article.topic.pos": "نقاط البيع",
     "blog.article.topic.automation": "الأتمتة",
+    "blog.article.topic.telephony": "الاتصالات",
+    "blog.article.ecommerce-website-design-egypt.title":
+      "تصميم مواقع التجارة الإلكترونية في مصر: خطط للعمليات قبل الصفحات",
+    "blog.article.ecommerce-website-design-egypt.deck":
+      "ما يجب أن تقرره قبل تصميم متجر إلكتروني في مصر: الكتالوج، والدفع والدفع عند الاستلام، وشركات الشحن، والمحتوى بالعربية والإنجليزية، ونظام الإدارة الذي ينفذ كل طلب.",
+    "blog.article.ecommerce-website-design-egypt.topic": "ERP",
+    "blog.article.ecommerce-website-design-egypt.readTime": "قراءة 8 دقائق",
+    "blog.article.ecommerce-website-design-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.ecommerce-website-design-egypt.audience":
+      "المؤسسون ومسؤولو التجارة الإلكترونية والتسويق",
+    "blog.article.ecommerce-website-design-egypt.question":
+      "هل يمكن تنفيذ كل طلب يقبله الموقع وتحصيل قيمته ومطابقته؟",
+    "blog.article.ecommerce-website-design-egypt.signal.0.label": "القناة",
+    "blog.article.ecommerce-website-design-egypt.signal.0.value": "الموبايل أولا",
+    "blog.article.ecommerce-website-design-egypt.signal.1.label": "الدفع",
+    "blog.article.ecommerce-website-design-egypt.signal.1.value": "بطاقة ودفع عند الاستلام",
+    "blog.article.ecommerce-website-design-egypt.signal.2.label": "النتيجة",
+    "blog.article.ecommerce-website-design-egypt.signal.2.value": "طلبات منفذة",
+    "blog.article.ecommerce-website-design-egypt.section.start-with-order.title":
+      "ابدأ بالطلب لا بالصفحة الرئيسية",
+    "blog.article.ecommerce-website-design-egypt.section.start-with-order.text":
+      "المتجر الجميل الذي يقبل طلبات لا تستطيع الشركة تنفيذها يصنع مرتجعات ومكالمات غاضبة وفقدانا للثقة. قبل تصميم أي صفحة، اكتب ما يحدث لطلب واحد: أين يحجز المخزون، وكيف يتأكد الدفع، ومن يجهز الطلب، وأي شركة شحن تستلمه، ومتى تحتسبه الإدارة المالية إيرادا. يجب أن تخدم كل صفحة هذا التدفق، من صفحة المنتج التي تعرض التوفر الحقيقي إلى رسالة التأكيد التي تحدد موعد توصيل صادقا.",
+    "blog.article.ecommerce-website-design-egypt.section.mobile-arabic.title":
+      "صمم للموبايل وللغتين",
+    "blog.article.ecommerce-website-design-egypt.section.mobile-arabic.text":
+      "يتصفح أغلب المشترين في مصر ويشترون من هواتفهم، لذلك يجب أن تكون عملية الدفع سريعة على شاشة صغيرة واتصال بطيء. خطط للعربية والإنجليزية من البداية بدلا من الترجمة في النهاية: فاتجاه الصفحة من اليمين إلى اليسار وأسماء المنتجات والمقاسات والبحث كلها تعمل بشكل مختلف بالعربية. اجعل النماذج قصيرة، وتذكر العملاء العائدين، واجعل إدخال العنوان مرنا لأن عناوين التوصيل في مصر تعتمد على العلامات المميزة بقدر اعتمادها على أسماء الشوارع.",
+    "blog.article.ecommerce-website-design-egypt.section.payments-cod.title":
+      "خطط للدفع الإلكتروني والدفع عند الاستلام معا",
+    "blog.article.ecommerce-website-design-egypt.section.payments-cod.text":
+      "تؤكد البطاقات والمحافظ الإلكترونية وشركات التقسيط والدفع عند الاستلام عملية الدفع في لحظات مختلفة. وما زال الدفع عند الاستلام نسبة كبيرة من طلبات كثير من المتاجر المصرية، لذلك يجب أن يتابع النظام الطلب كغير مدفوع حتى يورد المندوب المبلغ، وأن يطابق توريدات شركات الشحن مع الطلبات المسلمة. حدد وسائل الدفع التي ستقدمها، وكيف تعالج المدفوعات الفاشلة والجزئية، ومن يراجع المطابقة كل يوم.",
+    "blog.article.ecommerce-website-design-egypt.section.delivery-returns.title":
+      "اربط الشحن والمرتجعات قبل الإطلاق",
+    "blog.article.ecommerce-website-design-egypt.section.delivery-returns.text":
+      "التوصيل هو المكان الذي تتحقق فيه وعود التجارة الإلكترونية أو تنهار. اربط النظام بشركات الشحن بحيث تنشأ الشحنة من الطلب، ويصل التتبع إلى العميل، وتعود عمليات التوصيل الفاشلة إلى حالة واضحة بدلا من أن تختفي. حدد سياسة المرتجعات داخل النظام أيضا: من يوافق على المرتجع، وهل يعود المنتج إلى البيع، وكيف يرد المبلغ إذا كان الدفع الأصلي نقدا.",
+    "blog.article.ecommerce-website-design-egypt.section.back-office.title":
+      "امنح الفريق نظام إدارة لا واجهة متجر فقط",
+    "blog.article.ecommerce-website-design-egypt.section.back-office.text":
+      "يحتاج من يديرون المتجر إلى شاشات مصممة لعملهم: قائمة طلبات بحالات واضحة، وتسويات مخزون بأسبابها، وسجل للعميل، وتقارير تثق بها الإدارة المالية. تطلق متاجر كثيرة في مصر بقالب جاهز ثم تدير العمليات في جداول ومجموعات محادثة. ونظام الإدارة المترابط هو ما يسمح للشركة بالنمو دون إضافة موظف لكل مئة طلب.",
+    "blog.article.ecommerce-website-design-egypt.section.launch-measure.title":
+      "أطلق الموقع والقياس جاهز",
+    "blog.article.ecommerce-website-design-egypt.section.launch-measure.text":
+      "جهز التحليلات وأدوات محركات البحث وتقارير الطلبات قبل الإطلاق حتى ترى أين يتوقف المشترون وأي المنتجات والقنوات تحقق ربحا. تابع نسبة نجاح التوصيل ونسبة المرتجعات والتحصيل النقدي إلى جانب معدل التحويل، لأن البيع الذي يرتجع أو لا يحصل ليس بيعا. ثم طور الموقع بإصدارات صغيرة بناء على ما تقوله الأرقام وفريق التشغيل.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.title":
+      "سنترالات IP-PBX وأنظمة VoIP للشركات في مصر: دليل عملي",
+    "blog.article.ip-pbx-voip-phone-system-egypt.deck":
+      "كيف تخطط لنظام اتصالات للشركة على سنترال IP-PBX: التحويلات الداخلية والفروع وتوجيه المكالمات والتسجيل والربط مع CRM وبقية العمليات.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.topic": "الاتصالات",
+    "blog.article.ip-pbx-voip-phone-system-egypt.readTime": "قراءة 7 دقائق",
+    "blog.article.ip-pbx-voip-phone-system-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.ip-pbx-voip-phone-system-egypt.audience":
+      "مديرو تقنية المعلومات والعمليات والمؤسسون",
+    "blog.article.ip-pbx-voip-phone-system-egypt.question":
+      "هل تصل كل مكالمة إلى الشخص الصحيح، وهل يوجد سجل لما حدث؟",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.0.label": "النطاق",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.0.value": "تحويلات وقوائم انتظار",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.1.label": "الربط",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.1.value": "CRM",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.2.label": "النتيجة",
+    "blog.article.ip-pbx-voip-phone-system-egypt.signal.2.value": "مكالمات مجابة",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.what-it-is.title":
+      "ما الذي يحل محله سنترال IP-PBX فعلا",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.what-it-is.text":
+      "يربط السنترال التقليدي كل تحويلة بخط فعلي وجهاز في غرفة. أما سنترال IP-PBX فيؤدي المهمة نفسها برمجيا: التحويلات الداخلية، ونقل المكالمات، ومجموعات الرنين، والبريد الصوتي، وقوائم الانتظار، والرد الآلي، والتسجيل، وكلها تعمل على شبكة الشركة. يمكن للموظفين استخدام هواتف مكتبية أو برامج اتصال على الكمبيوتر أو تطبيقات موبايل بالتحويلة نفسها، وتصبح إضافة موظف جديد تعديلا في الإعدادات لا أعمال تمديد كابلات.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.map-call-flows.title":
+      "ارسم مسارات المكالمات قبل اختيار الأجهزة",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.map-call-flows.text":
+      "ابدأ بطريقة انتقال المكالمات لا بموديلات الهواتف. اكتب الأرقام التي يتصل بها العملاء، وما يسمعونه أولا، وأي فريق يرد على أي طلب، وما يحدث بعد ساعات العمل، ومتى تصعد المكالمة. يوضح رسم بسيط لهذه المسارات عدد قوائم الانتظار ومجموعات الرنين وخيارات القائمة التي تحتاجها، ويمنع الشكوى الأكثر شيوعا من أنظمة الاتصالات الجديدة: تنقل المتصل بين الأقسام دون حل.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.branches-remote.title":
+      "الفروع والعاملون عن بعد",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.branches-remote.text":
+      "من أقوى أسباب الانتقال إلى IP-PBX ربط الفروع والعاملين خارج المكتب. تصبح المكالمات بين الفروع تحويلات داخلية مجانية، ويستطيع موظف الاستقبال في فرع تحويل المكالمة إلى متخصص في فرع آخر، ويحتفظ العاملون عن بعد بتحويلاتهم على الكمبيوتر أو الموبايل. خطط للشبكة بعناية: فالصوت يحتاج سرعة مستقرة وإعدادات جودة خدمة، ويجب تأمين روابط الفروع بدلا من كشفها مباشرة على الإنترنت.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.trunks-compliance.title":
+      "الخطوط وخطوط SIP والمزودون المرخصون",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.trunks-compliance.text":
+      "يحتاج سنترال IP-PBX إلى وسيلة للوصول إلى شبكة الهاتف العامة، وعادة ما تكون خط SIP أو خطوطا عبر بوابة من شركة اتصالات. في مصر، احصل على الخطوط الخارجية من مزود مرخص وتأكد من أنواع الأرقام وحجم المكالمات والاتصال الدولي الذي يسمح به العقد. واحتفظ بأرقامك المعروفة كلما أمكن حتى لا يضطر العملاء إلى حفظ رقم جديد.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.recording-reporting.title":
+      "التسجيل والتقارير والجودة",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.recording-reporting.text":
+      "تحول تسجيلات المكالمات وتقارير المكالمات الفائتة وإحصاءات قوائم الانتظار نظام الاتصالات إلى أداة إدارة. حدد أي المكالمات تسجل، ومن يستطيع الاستماع إليها، ومدة الاحتفاظ بها، وأبلغ المتصلين أن المكالمات مسجلة. وغالبا ما تكون التقارير اليومية عن المكالمات الفائتة وأوقات الانتظار أول مرة ترى فيها الشركة عدد العملاء الذين لم يستطيعوا الوصول إليها.",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.connect-crm.title":
+      "اربطه ببقية أنظمة الشركة",
+    "blog.article.ip-pbx-voip-phone-system-egypt.section.connect-crm.text":
+      "تظهر القيمة الكاملة عندما يتواصل نظام الاتصالات مع أنظمتك الأخرى. مع ربط CRM يفتح ملف المتصل عند رنين الهاتف وتسجل المكالمة تلقائيا. ومع نظام الطلبات أو الدعم يرى الموظف الطلبات أو التذاكر المفتوحة أثناء المكالمة. خطط لهذه التكاملات من البداية حتى لو نفذت في مرحلة ثانية.",
+    "blog.article.call-center-software-egypt.title":
+      "أنظمة الكول سنتر في مصر: ما يجب التحقق منه قبل الاختيار",
+    "blog.article.call-center-software-egypt.deck":
+      "الخصائص المهمة لفرق المكالمات الواردة والصادرة: قوائم الانتظار والرد الآلي، وشاشة الموظف بسجل العميل، والتسجيل، وتقارير المشرفين، والربط مع CRM والطلبات.",
+    "blog.article.call-center-software-egypt.topic": "الاتصالات",
+    "blog.article.call-center-software-egypt.readTime": "قراءة 7 دقائق",
+    "blog.article.call-center-software-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.call-center-software-egypt.audience": "مسؤولو خدمة العملاء والمبيعات والعمليات",
+    "blog.article.call-center-software-egypt.question":
+      "عندما يتصل العميل، هل يعرف الموظف من هو وما يحتاجه قبل أن يتكلم؟",
+    "blog.article.call-center-software-egypt.signal.0.label": "الانتظار",
+    "blog.article.call-center-software-egypt.signal.0.value": "توجيه بالرد الآلي",
+    "blog.article.call-center-software-egypt.signal.1.label": "الموظف",
+    "blog.article.call-center-software-egypt.signal.1.value": "سياق العميل",
+    "blog.article.call-center-software-egypt.signal.2.label": "النتيجة",
+    "blog.article.call-center-software-egypt.signal.2.value": "مكالمات محلولة",
+    "blog.article.call-center-software-egypt.section.inbound-outbound.title":
+      "مكالمات واردة أم صادرة أم كلاهما",
+    "blog.article.call-center-software-egypt.section.inbound-outbound.text":
+      "ترد فرق المكالمات الواردة على العملاء المتصلين: الدعم والطلبات والشكاوى والحجوزات. وتتصل فرق المكالمات الصادرة بالعملاء: المبيعات والتحصيل وتأكيد التوصيل والمتابعة. واحتياجات النظام مختلفة: فالمكالمات الواردة تعتمد على قوائم الانتظار والتوجيه والتحكم في وقت الانتظار، والصادرة تعتمد على قوائم الاتصال وأنماط الطلب ومتابعة النتائج. كن واضحا بشأن العمل الذي يؤديه فريقك اليوم وما تتوقعه العام المقبل قبل مقارنة المنتجات.",
+    "blog.article.call-center-software-egypt.section.ivr-queues.title":
+      "رد آلي وقوائم انتظار يمر منها العملاء",
+    "blog.article.call-center-software-egypt.section.ivr-queues.text":
+      "يجب أن يوصل الرد الآلي المتصل إلى الفريق الصحيح في أقل عدد من الخطوات، بالعربية والإنجليزية عند الحاجة. اجعل القوائم قصيرة، ووفر طريقة للوصول إلى موظف، ووجه العملاء المعروفين مباشرة عند التعرف على أرقامهم. وإعدادات الانتظار مثل الموسيقى وإعلان الترتيب وطلب معاودة الاتصال والتحويل إلى فريق آخر عند الازدحام هي التي تحدد عدد المتصلين الذين يغلقون الخط قبل أن يرد أحد.",
+    "blog.article.call-center-software-egypt.section.agent-screen.title": "شاشة الموظف هي المنتج",
+    "blog.article.call-center-software-egypt.section.agent-screen.text":
+      "يقضي الموظفون ورديتهم كلها أمام شاشة واحدة، لذلك تحدد السرعة والجودة أكثر من أي خاصية أخرى. عند وصول المكالمة يجب أن يرى الموظف هوية المتصل وطلباته أو تذاكره الأخيرة ومحادثاته السابقة دون بحث. وبعد المكالمة يجب أن يكون إنهاؤها بنتيجة ومهمة متابعة أمرا سريعا، حتى تبقى السجلات دقيقة في أكثر الأيام ازدحاما.",
+    "blog.article.call-center-software-egypt.section.supervision.title": "الإشراف والجودة",
+    "blog.article.call-center-software-egypt.section.supervision.text":
+      "يحتاج المشرفون إلى عرض مباشر للمكالمات المنتظرة والموظفين المتاحين والمكالمات الطويلة، إلى جانب تقارير يومية وأسبوعية عن نسبة الرد ووقت الانتظار والنتائج. ويدعم تسجيل المكالمات والاستماع إليها أو توجيه الموظف أثناءها التدريب ومراجعة الجودة. اتفقوا على مقاييس قليلة تعبر عن الخدمة الجيدة في نشاطكم بدلا من متابعة كل رقم يستطيع النظام إنتاجه.",
+    "blog.article.call-center-software-egypt.section.channels.title":
+      "المكالمات قناة واحدة من عدة قنوات",
+    "blog.article.call-center-software-egypt.section.channels.text":
+      "يصل العملاء إلى الشركات أيضا عبر الشات المباشر على الموقع وواتساب والاتصال من صفحة ويب أو رمز QR. وإذا كانت كل قناة في أداة منفصلة تتوزع قصة العميل الواحد بينها. ابحث عن نظام، أو خطة تكامل، تجمع هذه المحادثات في سجل عميل واحد يراه الفريق.",
+    "blog.article.call-center-software-egypt.section.pilot.title": "ابدأ بتجربة مع فريق واحد",
+    "blog.article.call-center-software-egypt.section.pilot.text":
+      "ابدأ التشغيل مع فريق واحد ومجموعة محددة من أنواع المكالمات، وقارن النتائج بطريقة العمل القديمة لبضعة أسابيع، ثم توسع. تكشف التجربة أخطاء التوجيه والتكاملات الناقصة واحتياجات التدريب بينما يكون إصلاحها رخيصا، وتمنح بقية المؤسسة نموذجا يعمل فعلا لا وعدا.",
+    "blog.article.crm-telephony-integration.title":
+      "CRM مرتبط بالسنترال: ما الذي يجب أن يحدث في كل مكالمة",
+    "blog.article.crm-telephony-integration.deck":
+      "كيف يمنح ربط نظام الاتصالات بنظام CRM الموظفين سياق المتصل، ويسجل كل مكالمة تلقائيا، ويحول المحادثات إلى مهام متابعة يستطيع الفريق تتبعها.",
+    "blog.article.crm-telephony-integration.topic": "الاتصالات",
+    "blog.article.crm-telephony-integration.readTime": "قراءة 6 دقائق",
+    "blog.article.crm-telephony-integration.publishedAt": "ديسمبر 2026",
+    "blog.article.crm-telephony-integration.audience": "المبيعات والدعم والعمليات",
+    "blog.article.crm-telephony-integration.question":
+      "هل تسجل كل محادثة مع العميل في المكان الذي سيبحث فيه الفريق؟",
+    "blog.article.crm-telephony-integration.signal.0.label": "المحفز",
+    "blog.article.crm-telephony-integration.signal.0.value": "مكالمة واردة",
+    "blog.article.crm-telephony-integration.signal.1.label": "السجل",
+    "blog.article.crm-telephony-integration.signal.1.value": "ملف العميل",
+    "blog.article.crm-telephony-integration.signal.2.label": "النتيجة",
+    "blog.article.crm-telephony-integration.signal.2.value": "متابعة لها مسؤول",
+    "blog.article.crm-telephony-integration.section.screen-pop.title": "اعرف من يتصل قبل أن ترد",
+    "blog.article.crm-telephony-integration.section.screen-pop.text":
+      "عندما يرتبط نظام الاتصالات بنظام CRM، يطابق الرقم الوارد مع ملف العميل ويفتح الملف على شاشة الموظف أثناء الرنين. يستطيع الموظف تحية العميل باسمه ورؤية طلباته المفتوحة وشكاواه السابقة ومسؤول المبيعات عن حسابه. وللأرقام غير المعروفة يمكنه إنشاء عميل محتمل جديد بخطوة واحدة بدلا من كتابة البيانات على ورقة.",
+    "blog.article.crm-telephony-integration.section.auto-logging.title":
+      "سجل كل مكالمة دون أن تطلب ذلك من الموظفين",
+    "blog.article.crm-telephony-integration.section.auto-logging.text":
+      "التسجيل اليدوي للمكالمات هو أول ما يهمل في الأيام المزدحمة. ومع الربط ترتبط كل مكالمة واردة وصادرة بالعميل تلقائيا مع الوقت والمدة والموظف ورابط التسجيل. يحصل المديرون على سجل كامل، ويرى أي شخص يتسلم الحساب لاحقا ما قيل وما وعد به.",
+    "blog.article.crm-telephony-integration.section.click-to-call.title":
+      "الاتصال بنقرة والحملات الصادرة",
+    "blog.article.crm-telephony-integration.section.click-to-call.text":
+      "يتيح الاتصال بنقرة لموظفي المبيعات والدعم الاتصال بالعميل مباشرة من CRM، فتختفي أخطاء طلب الأرقام وتسجل المكالمة على الملف الصحيح. وفي العمل الصادر مثل التجديدات والتحصيل وتأكيد التوصيل، يحتفظ CRM بقائمة الاتصال ويمر عليها نظام الاتصالات، وتحفظ نتيجة كل مكالمة عند انتهاء الموظف منها.",
+    "blog.article.crm-telephony-integration.section.outcomes.title":
+      "حول نتائج المكالمات إلى مهام لها مسؤول",
+    "blog.article.crm-telephony-integration.section.outcomes.text":
+      "كثيرا ما تنتهي المحادثة بوعد: إرسال عرض سعر، أو مراجعة توصيل، أو معاودة الاتصال غدا. حدد قائمة قصيرة من نتائج المكالمات والمتابعة التي تنشئها كل نتيجة، مع مسؤول وموعد. هذا ما يحول نظام الاتصالات من تكلفة إلى مسار عمل يديره الفريق، لأن ما يتفق عليه في المكالمة لا يعتمد على ذاكرة أحد.",
+    "blog.article.crm-telephony-integration.section.reporting.title":
+      "قس المحادثات لا عدد المكالمات فقط",
+    "blog.article.crm-telephony-integration.section.reporting.text":
+      "يعرض عدد المكالمات ومدتها النشاط، لكن مع بيانات CRM يعرض النتائج: أي الحملات تؤدي إلى مبيعات، وأي العملاء يتصلون مرارا بالمشكلة نفسها، ومدى سرعة إنجاز المتابعات. تساعد هذه التقارير المديرين على تحديد أين يضيفون موظفين، وأي العمليات تسبب تكرار المكالمات، وأي الحسابات تحتاج اهتماما.",
+    "blog.article.crm-telephony-integration.section.rollout.title": "طبقه حسب الفريق ومسار العمل",
+    "blog.article.crm-telephony-integration.section.rollout.text":
+      "اربط فريقا واحدا ومسار عمل أو اثنين أولا، مثل مكالمات الدعم الواردة أو متابعات المبيعات الصادرة. تأكد أن الأرقام تطابق الملفات بشكل صحيح، وأن نتائج المكالمات تستخدم، وأن التقارير تعكس الواقع، ثم توسع إلى فرق أخرى. ونظف أرقام هواتف العملاء في CRM قبل الإطلاق لأن المطابقة تعتمد عليها.",
+    "blog.article.pos-inventory-system-egypt.title":
+      "نقاط البيع والمخزون في نظام واحد: لماذا يربطهما تجار التجزئة في مصر",
+    "blog.article.pos-inventory-system-egypt.deck":
+      "ما يجب أن يتعامل معه نظام نقاط بيع ومخزون مترابط عبر الفروع: المخزون اللحظي والتحويلات والمرتجعات وصلاحيات الكاشير ومتطلبات الفاتورة والإيصال الإلكتروني في مصر.",
+    "blog.article.pos-inventory-system-egypt.topic": "نقاط البيع",
+    "blog.article.pos-inventory-system-egypt.readTime": "قراءة 7 دقائق",
+    "blog.article.pos-inventory-system-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.pos-inventory-system-egypt.audience":
+      "أصحاب متاجر التجزئة ومديرو الفروع والمالية",
+    "blog.article.pos-inventory-system-egypt.question":
+      "هل تحدث كل عملية بيع سجل المخزون نفسه الذي يستخدمه المستودع والإدارة المالية؟",
+    "blog.article.pos-inventory-system-egypt.signal.0.label": "النطاق",
+    "blog.article.pos-inventory-system-egypt.signal.0.value": "فروع متعددة",
+    "blog.article.pos-inventory-system-egypt.signal.1.label": "السجل",
+    "blog.article.pos-inventory-system-egypt.signal.1.value": "دفتر مخزون واحد",
+    "blog.article.pos-inventory-system-egypt.signal.2.label": "النتيجة",
+    "blog.article.pos-inventory-system-egypt.signal.2.value": "أيام مطابقة",
+    "blog.article.pos-inventory-system-egypt.section.one-stock-record.title":
+      "سجل مخزون واحد لكل الفروع",
+    "blog.article.pos-inventory-system-egypt.section.one-stock-record.text":
+      "عندما تنفصل نقاط البيع عن المخزون يحتفظ كل فرع بنسخته من الحقيقة وتعرف الإدارة بالنقص متأخرة. أما النظام المترابط فيحدث المخزون لحظة بيع الصنف أو إرجاعه أو استلامه أو تحويله، فيرى المديرون المتاح في كل فرع وفي المتجر الإلكتروني من شاشة واحدة. وهذا السجل الواحد هو أساس إعادة الطلب والتحويلات وعرض توفر صادق للعملاء.",
+    "blog.article.pos-inventory-system-egypt.section.offline-speed.title":
+      "السرعة والعمل دون إنترنت عند الكاشير",
+    "blog.article.pos-inventory-system-egypt.section.offline-speed.text":
+      "يحتاج الكاشير إلى شاشة سريعة مع قارئ الباركود ولوحة المفاتيح، تتحمل ساعات الذروة، وتستمر في البيع إذا انقطع الإنترنت. تحقق من طريقة حفظ النظام للمبيعات دون اتصال ومزامنتها لاحقا دون تكرار حركات المخزون أو فقدها. واختبره عند كاشير حقيقي بمنتجات حقيقية قبل القرار.",
+    "blog.article.pos-inventory-system-egypt.section.returns-exchanges.title":
+      "المرتجعات والاستبدال والخصومات بضوابط",
+    "blog.article.pos-inventory-system-egypt.section.returns-exchanges.text":
+      "المرتجعات والاستبدال والخصومات اليدوية هي المكان الذي تختبئ فيه خسائر التجزئة. ضع لكل منها قاعدة واضحة في النظام: من يوافق عليها، وهل يلزم الإيصال، وأين يذهب الصنف المرتجع. وتحمي صلاحيات الكاشير وفتح الوردية وإغلاقها وتقارير الإلغاءات والخصومات لكل كاشير الشركة دون إبطاء الموظفين الأمناء.",
+    "blog.article.pos-inventory-system-egypt.section.transfers-reorder.title":
+      "التحويلات وإعادة الطلب",
+    "blog.article.pos-inventory-system-egypt.section.transfers-reorder.text":
+      "مع المخزون اللحظي عبر الفروع يستطيع النظام اقتراح تحويلات من فرع لديه فائض إلى فرع يوشك على النفاد، وإنشاء أوامر شراء عندما ينخفض إجمالي المخزون عن حد إعادة الطلب. تابع التحويل كعمليتي إرسال واستلام، حتى لا تحسب الأصناف في الطريق مرتين أو تضيع بين المواقع.",
+    "blog.article.pos-inventory-system-egypt.section.tax-reconciliation.title":
+      "المستندات الضريبية ومطابقة نهاية اليوم",
+    "blog.article.pos-inventory-system-egypt.section.tax-reconciliation.text":
+      "تلتزم شركات كثيرة في مصر بإصدار الفاتورة الإلكترونية أو الإيصال الإلكتروني عبر منظومات مصلحة الضرائب المصرية، لذلك تحقق مما ينطبق عليك ومن قدرة نظام نقاط البيع على إصدارها وإرسالها. وفي نهاية كل يوم يجب أن يطابق النظام المدفوعات النقدية والبطاقات والمحافظ مع المبيعات لكل خزينة وفرع، وأن يظهر الفروق للإدارة المالية بدلا من إخفائها في جدول.",
+    "blog.article.pos-inventory-system-egypt.section.online-channel.title":
+      "أدخل المتجر الإلكتروني في النظام نفسه",
+    "blog.article.pos-inventory-system-egypt.section.online-channel.text":
+      "يحتاج تجار التجزئة الذين يبيعون إلكترونيا أيضا إلى أن يسحب الموقع من مخزون الفروع نفسه، وإلا باعوا أصنافا لم تعد لديهم. تعامل مع المتجر الإلكتروني كفرع آخر في النظام، له طلباته ومسار تنفيذه لكن بالمنتجات والأسعار وسجل المخزون نفسه، حتى تقدم الشركة الشراء أونلاين والاستلام من الفرع والتوصيل من الفروع بثقة.",
     "blog.article.back": "العودة إلى المجلة",
     "blog.article.operatingQuestion": "سؤال التشغيل",
     "blog.article.signals": "إشارات يجب مراقبتها",

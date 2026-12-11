@@ -1,7 +1,18 @@
 import type { LucideIcon } from "lucide-react";
-import { Boxes, Calculator, LineChart, PackageCheck, ScanBarcode, Truck } from "lucide-react";
+import {
+  Boxes,
+  Calculator,
+  Headset,
+  LineChart,
+  PackageCheck,
+  PhoneCall,
+  ScanBarcode,
+  ShoppingCart,
+  Truck,
+} from "lucide-react";
 
-export type BlogTopic = "ERP" | "Inventory" | "Warehouse" | "Accounting" | "POS" | "Automation";
+export type BlogTopic =
+  "ERP" | "Inventory" | "Warehouse" | "Accounting" | "POS" | "Automation" | "Telephony";
 
 export type BlogArticle = {
   slug: string;
@@ -23,6 +34,189 @@ export type BlogArticle = {
 };
 
 export const blogArticles: BlogArticle[] = [
+  {
+    slug: "ecommerce-website-design-egypt",
+    title: "E-commerce website design in Egypt: plan the operation before the pages",
+    deck: "What to decide before designing an online store in Egypt: catalog, payments and cash on delivery, delivery partners, Arabic and English content, and the back office that fulfils every order.",
+    topic: "ERP",
+    readTime: "8 min read",
+    publishedAt: "December 2026",
+    audience: "Founders, e-commerce and marketing leads",
+    operatingQuestion: "Can every order the website accepts be fulfilled, paid, and reconciled?",
+    directAnswer: {
+      en: "Design an e-commerce website in Egypt around the order, not the homepage. Decide how the catalog, stock, payment methods including cash on delivery, delivery partners, returns, and Arabic and English content will work first, then design pages that make that flow fast on mobile.",
+      ar: "صمم موقع التجارة الإلكترونية في مصر حول الطلب لا حول الصفحة الرئيسية. حدد أولا كيف يعمل الكتالوج والمخزون ووسائل الدفع ومنها الدفع عند الاستلام وشركات الشحن والمرتجعات والمحتوى بالعربية والإنجليزية، ثم صمم صفحات تجعل هذا التدفق سريعا على الموبايل.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Al Nasser e-commerce case study",
+          ar: "دراسة حالة متجر النصر الإلكتروني",
+        },
+        href: "/work/alnasser-ecommerce",
+      },
+      {
+        label: {
+          en: "WikiFood commerce and delivery backend",
+          ar: "خلفية التجارة والتوصيل لويكي فود",
+        },
+        href: "/work/wikifood-commerce-delivery-backend",
+      },
+    ],
+    visual: "operations-board",
+    icon: ShoppingCart,
+    detailSections: [
+      "start-with-order",
+      "mobile-arabic",
+      "payments-cod",
+      "delivery-returns",
+      "back-office",
+      "launch-measure",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Channel", value: "Mobile first" },
+      { label: "Payment", value: "Card and COD" },
+      { label: "Outcome", value: "Fulfilled orders" },
+    ],
+  },
+  {
+    slug: "ip-pbx-voip-phone-system-egypt",
+    title: "IP-PBX and VoIP phone systems for businesses in Egypt: a practical guide",
+    deck: "How to plan a business phone system on an IP-PBX: extensions, branches, call routing, recording, and the link to your CRM and the rest of the operation.",
+    topic: "Telephony",
+    readTime: "7 min read",
+    publishedAt: "December 2026",
+    audience: "IT managers, operations, founders",
+    operatingQuestion:
+      "Does every call reach the right person, and is there a record of what happened?",
+    directAnswer: {
+      en: "An IP-PBX runs your company's extensions, call routing, queues, and recording over your network instead of separate phone lines. Plan it around how calls should flow between branches and teams, confirm your SIP trunk comes from a licensed provider, and decide early which calls must be logged in your CRM.",
+      ar: "يدير سنترال IP-PBX التحويلات الداخلية وتوجيه المكالمات وقوائم الانتظار والتسجيل على شبكة الشركة بدلا من خطوط هاتف منفصلة. خطط له حول طريقة انتقال المكالمات بين الفروع والفرق، وتأكد أن خط SIP من مزود مرخص، وحدد مبكرا أي المكالمات يجب تسجيلها في نظام CRM.",
+    },
+    visual: "operations-board",
+    icon: PhoneCall,
+    detailSections: [
+      "what-it-is",
+      "map-call-flows",
+      "branches-remote",
+      "trunks-compliance",
+      "recording-reporting",
+      "connect-crm",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Scope", value: "Extensions and queues" },
+      { label: "Link", value: "CRM" },
+      { label: "Outcome", value: "Answered calls" },
+    ],
+  },
+  {
+    slug: "call-center-software-egypt",
+    title: "Call center software in Egypt: what to check before you choose",
+    deck: "The features that matter for inbound and outbound teams: queues and IVR, agent screens with customer history, recording, supervisor reporting, and integration with your CRM and orders.",
+    topic: "Telephony",
+    readTime: "7 min read",
+    publishedAt: "December 2026",
+    audience: "Customer service, sales and operations leads",
+    operatingQuestion:
+      "When a customer calls, does the agent already know who they are and what they need?",
+    directAnswer: {
+      en: "Choose call center software by testing a real call end to end: the IVR and queue, the agent screen with customer and order history, the wrap-up and follow-up task, and the supervisor's live and daily reports. Integration with your CRM and order system matters more than a long feature list.",
+      ar: "اختر نظام الكول سنتر باختبار مكالمة حقيقية من البداية إلى النهاية: الرد الآلي وقائمة الانتظار، وشاشة الموظف بسجل العميل وطلباته، وإنهاء المكالمة ومهمة المتابعة، وتقارير المشرف المباشرة واليومية. الربط مع CRM ونظام الطلبات أهم من قائمة طويلة من الخصائص.",
+    },
+    visual: "inventory-exceptions",
+    icon: Headset,
+    detailSections: [
+      "inbound-outbound",
+      "ivr-queues",
+      "agent-screen",
+      "supervision",
+      "channels",
+      "pilot",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Queue", value: "IVR routing" },
+      { label: "Agent", value: "Customer context" },
+      { label: "Outcome", value: "Resolved calls" },
+    ],
+  },
+  {
+    slug: "crm-telephony-integration",
+    title: "CRM integrated with telephony: what should happen on every call",
+    deck: "How connecting your phone system to your CRM gives agents caller context, logs every call automatically, and turns conversations into follow-up work the team can track.",
+    topic: "Telephony",
+    readTime: "6 min read",
+    publishedAt: "December 2026",
+    audience: "Sales, support and operations",
+    operatingQuestion: "Is every customer conversation recorded where the team will look for it?",
+    directAnswer: {
+      en: "A telephony-integrated CRM identifies the caller from their number, opens their record for the agent, logs the call with its recording and outcome automatically, and creates follow-up tasks. Start by defining which call outcomes need a next action and who owns it.",
+      ar: "يتعرف نظام CRM المرتبط بالسنترال على المتصل من رقمه، ويفتح ملفه للموظف، ويسجل المكالمة بتسجيلها ونتيجتها تلقائيا، وينشئ مهام المتابعة. ابدأ بتحديد نتائج المكالمات التي تحتاج إلى إجراء تال ومن المسؤول عنه.",
+    },
+    visual: "finance-close",
+    icon: PhoneCall,
+    detailSections: [
+      "screen-pop",
+      "auto-logging",
+      "click-to-call",
+      "outcomes",
+      "reporting",
+      "rollout",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Trigger", value: "Incoming call" },
+      { label: "Record", value: "Customer file" },
+      { label: "Outcome", value: "Owned follow-up" },
+    ],
+  },
+  {
+    slug: "pos-inventory-system-egypt",
+    title: "POS and inventory in one system: why retailers in Egypt connect them",
+    deck: "What a connected point of sale and inventory system should handle across branches: live stock, transfers, returns, cashier controls, and Egyptian e-invoice and e-receipt requirements.",
+    topic: "POS",
+    readTime: "7 min read",
+    publishedAt: "December 2026",
+    audience: "Retail owners, branch and finance managers",
+    operatingQuestion:
+      "Does every sale update the same stock record the warehouse and finance team use?",
+    directAnswer: {
+      en: "Connect POS and inventory so every sale, return, and transfer updates one stock record across branches and the online store. Check cashier permissions, offline operation, end-of-day reconciliation, and whether the business must issue Egyptian Tax Authority e-invoices or e-receipts before choosing a system.",
+      ar: "اربط نقاط البيع بالمخزون بحيث تحدث كل عملية بيع ومرتجع وتحويل سجل مخزون واحدا عبر الفروع والمتجر الإلكتروني. تحقق من صلاحيات الكاشير والعمل دون إنترنت ومطابقة نهاية اليوم، ومن التزام الشركة بإصدار الفاتورة أو الإيصال الإلكتروني عبر منظومة مصلحة الضرائب المصرية قبل اختيار النظام.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Elnasser backend and logistics case study",
+          ar: "دراسة حالة نظام الناصر الخلفي واللوجستي",
+        },
+        href: "/work/elnasser-backend-dashboard",
+      },
+    ],
+    visual: "inventory-exceptions",
+    icon: ScanBarcode,
+    detailSections: [
+      "one-stock-record",
+      "offline-speed",
+      "returns-exchanges",
+      "transfers-reorder",
+      "tax-reconciliation",
+      "online-channel",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Scope", value: "Multi-branch" },
+      { label: "Record", value: "One stock ledger" },
+      { label: "Outcome", value: "Reconciled days" },
+    ],
+  },
   {
     slug: "warehouse-management-software-egypt",
     title: "Warehouse software in Egypt: how to choose a system operators will use",
@@ -424,6 +618,7 @@ export const blogTopics: BlogTopic[] = [
   "Accounting",
   "POS",
   "Automation",
+  "Telephony",
 ];
 
 export function getBlogArticle(slug: string) {

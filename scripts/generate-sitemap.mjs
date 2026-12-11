@@ -7,6 +7,15 @@ const SOLUTION_LASTMOD = "2026-09-26";
 // Home gained the telecom services; every case study got new titles and related links.
 const HOME_LASTMOD = "2026-12-02";
 const WORK_LASTMOD = "2026-12-02";
+// Guides published after the September batch, with their own dates.
+const GUIDE_LASTMOD = {
+  "ecommerce-website-design-egypt": "2026-12-12",
+  "ip-pbx-voip-phone-system-egypt": "2026-12-12",
+  "call-center-software-egypt": "2026-12-12",
+  "crm-telephony-integration": "2026-12-12",
+  "pos-inventory-system-egypt": "2026-12-12",
+};
+const BLOG_INDEX_LASTMOD = "2026-12-12";
 const WORK_SOURCE_FILES = [
   "src/components/site/workData.ts",
   "src/components/site/behanceWorkData.generated.ts",
@@ -55,6 +64,11 @@ const paths = [
         "software-project-timeline-3-15-weeks",
         "post-launch-software-support-ownership",
         "egypt-gulf-software-integrations",
+        "ecommerce-website-design-egypt",
+        "ip-pbx-voip-phone-system-egypt",
+        "call-center-software-egypt",
+        "crm-telephony-integration",
+        "pos-inventory-system-egypt",
       ].includes(slug),
     )
     .sort()
@@ -67,7 +81,10 @@ const sitemapPaths = [...paths, ...localizedPaths];
 
 function lastmodFor(englishPath) {
   if (englishPath.startsWith("/solutions/")) return SOLUTION_LASTMOD;
-  if (englishPath === "/blog" || englishPath.startsWith("/blog/")) return CONTENT_LASTMOD;
+  if (englishPath === "/blog") return BLOG_INDEX_LASTMOD;
+  if (englishPath.startsWith("/blog/")) {
+    return GUIDE_LASTMOD[englishPath.slice("/blog/".length)] ?? CONTENT_LASTMOD;
+  }
   if (englishPath === "/") return HOME_LASTMOD;
   if (englishPath === "/work" || englishPath.startsWith("/work/")) return WORK_LASTMOD;
   return LASTMOD;

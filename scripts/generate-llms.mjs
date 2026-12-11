@@ -16,6 +16,11 @@ const INDEXED_GUIDES = [
   "software-project-timeline-3-15-weeks",
   "post-launch-software-support-ownership",
   "egypt-gulf-software-integrations",
+  "ecommerce-website-design-egypt",
+  "ip-pbx-voip-phone-system-egypt",
+  "call-center-software-egypt",
+  "crm-telephony-integration",
+  "pos-inventory-system-egypt",
 ];
 
 const unescape = (value) => value.replace(/\\"/g, '"').replace(/\s+/g, " ").trim();
