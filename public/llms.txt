@@ -1,0 +1,87 @@
+# TRAFFODATA
+
+> TRAFFODATA is a software company that builds and supports custom operational software for businesses in Egypt, the Gulf, and international markets that have outgrown spreadsheets and disconnected tools: backends, dashboards, mobile apps, automations, and business telephony.
+
+The site is available in English and Arabic; every English URL below has an Arabic version under `/ar` (for example `/ar/solutions/egypt`).
+
+## Services
+
+- Operational platforms, inventory management, warehouse management, point of sale, accounting systems, CRM
+- AI automation and system integration with the tools a business already runs
+- Mobile and desktop apps (Flutter, React, Next.js)
+- Business telephony: IP-PBX and VoIP, call center solutions, web calling and QR, live chat, CRM integrated with telephony, secure remote connectivity, meeting rooms and video conferencing
+
+## Who it is for
+
+- Commerce, logistics, retail, service and growth companies that need software built around how their teams actually operate
+- Markets: Egypt, the Gulf (GCC, including Saudi Arabia and the UAE), and international clients
+
+## How projects run
+
+Five stages: discovery, strategy, design, development (agile cycles with weekly demos), and deployment (migration, training, and long-term support).
+
+## Technology
+
+Laravel, PHP and Node.js on the backend; React, Next.js and Flutter for web and mobile; MySQL, PostgreSQL and Redis for data; Docker and AWS for infrastructure.
+
+## Key pages
+
+- [Home](https://traffodata.com/): services, process, FAQ
+- [Custom business software in Egypt](https://traffodata.com/solutions/egypt)
+- [Custom operational software for GCC businesses](https://traffodata.com/solutions/gcc)
+- [Case studies](https://traffodata.com/work): shipped systems with stack and outcomes
+- [Guides](https://traffodata.com/blog)
+- [Contact](https://traffodata.com/contact): book a 30-minute call, or email info@traffodata.com
+
+## Guides
+
+- [Warehouse software in Egypt: how to choose a system operators will use](https://traffodata.com/blog/warehouse-management-software-egypt): Choose warehouse software by testing the real receiving, picking, returns, and stock-adjustment flows with your operators. Require one traceable stock record across sales and dispatch, then validate barcode and integration needs before buying or building.
+- [Digital storefronts in Egypt need an operating system behind them](https://traffodata.com/blog/digital-storefront-egypt): A storefront should create an order in the system that owns stock, payment state, fulfillment, and customer history. When these records are separate, the website can accept an order that the operation cannot reliably fulfill.
+- [Ecommerce software in Egypt: connect the storefront to the work behind it](https://traffodata.com/blog/ecommerce-software-egypt): For an Egypt ecommerce operation, evaluate software as one order flow: catalog, payment or cash on delivery, stock reservation, fulfillment, delivery, returns, and reconciliation. Connect those states before optimizing the storefront alone.
+- [Laravel REST APIs for business systems: what to connect first](https://traffodata.com/blog/laravel-rest-api-business-systems): Start a Laravel business API with the records and events that other systems must trust: orders, stock changes, payments, and user permissions. Give each integration a clear owner, validation rules, and a safe way to retry failed events.
+- [Custom business software in Egypt: when the workflow is the product](https://traffodata.com/blog/custom-business-software-egypt): Custom software is justified when a repeated business workflow cannot be handled reliably by existing tools and the cost of workarounds is clear. Map users, decisions, exceptions, integrations, and ownership before defining the first release.
+- [Custom software vs off-the-shelf in Egypt: a practical decision guide](https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt): Buy an existing product when its standard workflow fits and ongoing configuration is manageable. Build when the business depends on a distinctive process, integrations, or ownership requirements that create persistent workarounds in off-the-shelf tools.
+- [Why custom software projects take 3 to 15 weeks](https://traffodata.com/blog/software-project-timeline-3-15-weeks): A small, bounded workflow can reach a usable first release in a few weeks, while multi-role systems and external integrations need more time. Estimate after mapping decisions, data migration, approvals, testing, and launch responsibilities; do not treat 3–15 weeks as a guarantee.
+- [Post-launch software support: who owns the system after release?](https://traffodata.com/blog/post-launch-software-support-ownership): Before launch, name who owns the code, hosting, credentials, monitoring, incident response, and next changes. A useful handover includes documentation, access, known limitations, and a support path the operating team can actually use.
+- [Software integrations for Egypt and the Gulf: design for the real handoffs](https://traffodata.com/blog/egypt-gulf-software-integrations): Design Egypt and GCC integrations country by country. Map payment, delivery, language, and tax-document handoffs first; then verify the applicable e-invoicing interfaces against each authority's current guidance before committing to an implementation.
+
+## Case studies
+
+- [WikiFood Multi-Vendor Commerce Backend](https://traffodata.com/work/wikifood-commerce-delivery-backend)
+- [Printout Backend | Laravel REST API](https://traffodata.com/work/printout-laravel-rest-api)
+- [Forsa Logistics Website](https://traffodata.com/work/forsa-logistics-website)
+- [Taggz AI Event Photography Platform](https://traffodata.com/work/taggz-ai-event-photography-platform)
+- [Taggz Event Photography Website](https://traffodata.com/work/taggz-event-photography-website)
+- [JAWAD Horse Riding Booking Platform](https://traffodata.com/work/jawad-horse-riding-booking-platform)
+- [Elnasser Backend & Logistics Engine](https://traffodata.com/work/elnasser-backend-dashboard)
+- [Al Nasser E-Commerce Landing Page](https://traffodata.com/work/alnasser-ecommerce)
+- [IGC (Influencer & UGC Campaign Platform)](https://traffodata.com/work/igc-influencer-ugc-platform)
+- [Medad Al Qemam Contracting](https://traffodata.com/work/medad-alqemam)
+- [AR Dish & 3D Model Visualizer](https://traffodata.com/work/ar-dish-visuals)
+- [Kemedar - Real Estate Platform](https://traffodata.com/work/kemedar-real-estate-platform)
+- [3Dentix](https://traffodata.com/work/dental-osrais)
+- [polaris-marines](https://traffodata.com/work/polrais-marine)
+- [Nourtha-Tech V2](https://traffodata.com/work/nourtha-tech-v2)
+- [Nourtha-Tech](https://traffodata.com/work/nourtha-tech)
+- [Fanzvar](https://traffodata.com/work/fanzvar)
+- [Inomhub](https://traffodata.com/work/inomhub)
+- [Kenz Contractor and Consultant Management](https://traffodata.com/work/kenz)
+- [Conflict Solution](https://traffodata.com/work/cslf)
+- [Inovent](https://traffodata.com/work/inovent)
+- [Out Seller landing page](https://traffodata.com/work/out-seller-landing-page)
+- [Inom Techs](https://traffodata.com/work/inom-techs)
+- [Seller-tech](https://traffodata.com/work/out-seller)
+- [Edu Chain](https://traffodata.com/work/edu-chain)
+- [Out Seller](https://traffodata.com/work/out-seller-2)
+- [Hunter](https://traffodata.com/work/hunter)
+- [Online Games site](https://traffodata.com/work/gameing)
+- [Spiro Spates](https://traffodata.com/work/spiro)
+- [Halaa-Bazaar](https://traffodata.com/work/halaa-bazaar)
+- [ShopWise](https://traffodata.com/work/shopwise)
+- [E-commerce Laravel](https://traffodata.com/work/e-commerce-gamel)
+- [our kids](https://traffodata.com/work/kids)
+
+## Contact
+
+- Email: info@traffodata.com
+- Website: https://traffodata.com

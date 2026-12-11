@@ -174,6 +174,31 @@ export function organizationJsonLd(locale: Locale = DEFAULT_LOCALE): JsonLd {
     logo: assetUrl(BRAND_ASSETS.mark),
     description: seoCopy("seo.organization.description", locale),
     sameAs: [SITE_URL],
+    email: "info@traffodata.com",
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: "info@traffodata.com",
+      url: absoluteUrl(localizedPath("/contact", locale)),
+      availableLanguage: ["en", "ar"],
+    },
+    areaServed: [
+      { "@type": "Country", name: "Egypt" },
+      { "@type": "Place", name: "Gulf Cooperation Council" },
+    ],
+    knowsAbout: [
+      "Custom operational software",
+      "Inventory management",
+      "Warehouse management",
+      "Point of sale",
+      "Accounting systems",
+      "CRM",
+      "AI automation",
+      "System integration",
+      "Mobile app development",
+      "IP-PBX and VoIP",
+      "Call center solutions",
+    ],
   };
 }
 

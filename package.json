@@ -13,6 +13,7 @@
     "test:email": "node scripts/email-template.test.mjs",
     "test:seo": "node scripts/seo-structured-data.test.mjs",
     "sitemap": "node scripts/generate-sitemap.mjs",
+    "llms": "node scripts/generate-llms.mjs",
     "verify:cairo-og": "node scripts/verify-cairo-og.mjs",
     "scrape:behance": "node scripts/scrape-behance.mjs",
     "lint": "eslint .",
