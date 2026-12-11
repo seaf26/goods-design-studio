@@ -20,6 +20,21 @@ const indexedSlugs = [
   "call-center-software-egypt",
   "crm-telephony-integration",
   "pos-inventory-system-egypt",
+  "multi-vendor-delivery-platform-wikifood",
+  "online-printing-delivery-platform-printout",
+  "ai-event-photography-platform-taggz",
+  "horse-riding-booking-app-egypt-jawad",
+  "ecommerce-logistics-backend-elnasser",
+  "retail-brand-storefront-alnasser",
+  "ugc-influencer-marketplace-igc",
+  "contracting-company-website-saudi-medad-alqemam",
+  "web-ar-3d-menu-viewer-dsm-ar",
+  "real-estate-platform-legacy-refactor-kemedar",
+  "sports-fan-community-platform-fanzvar",
+  "contractor-consultant-management-system-kenz",
+  "elearning-platform-zoom-integration-edu-chain",
+  "saudi-logistics-website-forsa",
+  "multi-business-group-website-inomhub",
 ];
 
 // Forward slashes keep the generated import paths valid on Windows too.

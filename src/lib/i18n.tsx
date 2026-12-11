@@ -747,6 +747,506 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.pos": "POS",
     "blog.article.topic.automation": "Automation",
     "blog.article.topic.telephony": "Telephony",
+    "blog.article.topic.projects": "Project stories",
+    "blog.article.multi-vendor-delivery-platform-wikifood.title":
+      "Building a multi-vendor commerce and delivery backend: the WikiFood story",
+    "blog.article.multi-vendor-delivery-platform-wikifood.deck":
+      "How one Laravel backend runs a multi-vendor web store and three mobile apps for vendors, customers, and delivery teams across food, grocery, pharmacy, and parcels.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.topic": "Project stories",
+    "blog.article.multi-vendor-delivery-platform-wikifood.readTime": "5 min read",
+    "blog.article.multi-vendor-delivery-platform-wikifood.publishedAt": "December 2026",
+    "blog.article.multi-vendor-delivery-platform-wikifood.audience":
+      "Marketplace founders, operations and product teams",
+    "blog.article.multi-vendor-delivery-platform-wikifood.question":
+      "How do you keep orders, stock, vendors, and drivers consistent across four apps?",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.0.label": "Apps",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.0.value": "Web and 3 mobile",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.1.label": "Core",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.1.value": "Laravel 10 API",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.2.label": "Scope",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.2.value": "Orders to payouts",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.the-platform.title":
+      "One platform for many kinds of orders",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.the-platform.text":
+      "WikiFood is a multi-vendor commerce and delivery platform for food, grocery, pharmacy, e-commerce, and parcel operations. Customers order from a web store or the customer app, vendors manage their catalog and orders in a vendor app, and drivers handle deliveries in a delivery app. All of it depends on one backend that keeps the records consistent.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.orders-and-stock.title":
+      "Orders, sub-orders, and stock that stay in step",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.orders-and-stock.text":
+      "A single customer order can involve several vendors, so we built parent and sub-order tracking with accurate parent totals, cancellation APIs that restore stock, and stock-safe order placement. Admin and vendor POS flows support item-level discounts, purchase-price validation, and tax recalculation, so in-store and online sales follow the same rules.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.catalog-and-imports.title":
+      "Catalog tools that handle real volume",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.catalog-and-imports.text":
+      "Vendors bring large catalogs, so we built Excel and partner import tools with column mapping, editable previews, create-or-update detection, stock unit conversion, and warehouse-aware validation. Catalog management covers variations, add-ons, suppliers, units, brands, galleries, bulk actions, and product approval before items go live.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.payments-and-growth.title":
+      "Payments, promotions, and payouts",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.payments-and-growth.text":
+      "The platform integrates a wide set of payment gateways, including Stripe, PayPal, Paymob, and Paytabs, alongside wallets, loyalty points, and vendor disbursements. Promotion tools cover campaigns, flash sales, cashback, coupons, banners, and paid placement for stores, categories, and items. Role and module permissions, activity logs, and tax reports keep the operation controlled as it grows.",
+    "blog.article.online-printing-delivery-platform-printout.title":
+      "An online printing and delivery platform: how we built the Printout backend",
+    "blog.article.online-printing-delivery-platform-printout.deck":
+      "Custom print ordering with live pricing, PDF validation, Paymob payments, vendor production, and delivery tracking, all served by one Laravel REST API.",
+    "blog.article.online-printing-delivery-platform-printout.topic": "Project stories",
+    "blog.article.online-printing-delivery-platform-printout.readTime": "5 min read",
+    "blog.article.online-printing-delivery-platform-printout.publishedAt": "December 2026",
+    "blog.article.online-printing-delivery-platform-printout.audience":
+      "Founders of on-demand service platforms, product and engineering leads",
+    "blog.article.online-printing-delivery-platform-printout.question":
+      "How do you price and produce a custom print order that a customer uploads from their phone?",
+    "blog.article.online-printing-delivery-platform-printout.signal.0.label": "Users",
+    "blog.article.online-printing-delivery-platform-printout.signal.0.value": "4 app modules",
+    "blog.article.online-printing-delivery-platform-printout.signal.1.label": "Pricing",
+    "blog.article.online-printing-delivery-platform-printout.signal.1.value": "Dynamic per job",
+    "blog.article.online-printing-delivery-platform-printout.signal.2.label": "Outcome",
+    "blog.article.online-printing-delivery-platform-printout.signal.2.value": "Tracked delivery",
+    "blog.article.online-printing-delivery-platform-printout.section.the-platform.title":
+      "Four users, one order",
+    "blog.article.online-printing-delivery-platform-printout.section.the-platform.text":
+      "Printout is an online printing and delivery platform. A customer uploads a document or design, a vendor prints it, and a driver delivers it, while admins watch the whole operation. We built the REST APIs for the client app, admin dashboard, vendor portal, and delivery app, with separate authentication for each role, OTP verification, social login, and push notification tokens.",
+    "blog.article.online-printing-delivery-platform-printout.section.pricing-and-files.title":
+      "Pricing custom jobs and handling uploaded files",
+    "blog.article.online-printing-delivery-platform-printout.section.pricing-and-files.text":
+      "Print orders are rarely standard. The backend prices documents, banners, PDFs, and images by paper type, size, quantity, page count, selected page ranges, banner dimensions, and materials. Uploaded PDFs are validated with page-count and file-size limits and converted to previews in a memory-safe way, and files can also come from Google Drive links. Guests can check out without an account.",
+    "blog.article.online-printing-delivery-platform-printout.section.payments-and-lifecycle.title":
+      "Payments and the order lifecycle",
+    "blog.article.online-printing-delivery-platform-printout.section.payments-and-lifecycle.text":
+      "Payments run through Paymob payment intentions, with cash and deposit options, coupons, and accurate totals. Each order moves through creation, vendor assignment, production updates, delivery assignment, and customer review, so everyone can see where a job is and who owns the next step.",
+    "blog.article.online-printing-delivery-platform-printout.section.delivery-and-reporting.title":
+      "Delivery operations and reporting",
+    "blog.article.online-printing-delivery-platform-printout.section.delivery-and-reporting.text":
+      "Drivers accept orders, update their location, confirm arrival, and report unreachable customers, and the system calculates their wallet balances. Real-time chat, Firebase notifications, loyalty points, referrals, and vouchers support customers, while admin reports cover production, revenue, cost, profit margin, and delivery timing. Unit tests cover the PDF validation and upload limits that the business depends on.",
+    "blog.article.ai-event-photography-platform-taggz.title":
+      "AI face matching for event photos: building the Taggz platform",
+    "blog.article.ai-event-photography-platform-taggz.deck":
+      "A Laravel API, a Next.js dashboard, and an App Store app that let attendees find every event photo they appear in, with large-scale uploads, subscriptions, and moderation.",
+    "blog.article.ai-event-photography-platform-taggz.topic": "Project stories",
+    "blog.article.ai-event-photography-platform-taggz.readTime": "5 min read",
+    "blog.article.ai-event-photography-platform-taggz.publishedAt": "December 2026",
+    "blog.article.ai-event-photography-platform-taggz.audience":
+      "Product founders, event and photography businesses",
+    "blog.article.ai-event-photography-platform-taggz.question":
+      "How do thousands of event photos reach the right attendees automatically?",
+    "blog.article.ai-event-photography-platform-taggz.signal.0.label": "Core",
+    "blog.article.ai-event-photography-platform-taggz.signal.0.value": "AI face matching",
+    "blog.article.ai-event-photography-platform-taggz.signal.1.label": "Uploads",
+    "blog.article.ai-event-photography-platform-taggz.signal.1.value": "Resumable, at scale",
+    "blog.article.ai-event-photography-platform-taggz.signal.2.label": "Apps",
+    "blog.article.ai-event-photography-platform-taggz.signal.2.value": "API, dashboard, iOS",
+    "blog.article.ai-event-photography-platform-taggz.section.the-product.title": "What Taggz does",
+    "blog.article.ai-event-photography-platform-taggz.section.the-product.text":
+      "Taggz is an AI-powered event photography and photo-sharing platform. Hosts create public or private events, invite co-hosts and moderators, and let attendees join by QR code or event code. Attendees enroll their face once, and the platform matches them to the photos they appear in, including photos uploaded before they joined.",
+    "blog.article.ai-event-photography-platform-taggz.section.uploads-at-scale.title":
+      "Uploads built for event volume",
+    "blog.article.ai-event-photography-platform-taggz.section.uploads-at-scale.text":
+      "An event can produce thousands of photos at once, so the backend supports direct, batch, multipart, ZIP, and resumable tus uploads to S3-compatible storage, with folders, favorites, share links, reports, and download tracking. The dashboard shows upload progress, retries failed files, and gives moderators approval and rejection queues.",
+    "blog.article.ai-event-photography-platform-taggz.section.roles-and-billing.title":
+      "Roles, packages, and billing",
+    "blog.article.ai-event-photography-platform-taggz.section.roles-and-billing.text":
+      "Event ownership, hosts, co-hosts, moderators, invitations, ownership transfer, and attendee check-in are all modeled as roles with permissions. Monetization covers event packages, subscription tiers, upgrade requests, recurring billing, download entitlements, Stripe and Paymob payments with webhooks, receipts, refunds, and billing history.",
+    "blog.article.ai-event-photography-platform-taggz.section.dashboard-and-ops.title":
+      "A dashboard for hosts and admins",
+    "blog.article.ai-event-photography-platform-taggz.section.dashboard-and-ops.text":
+      "The Next.js dashboard, protected by NextAuth and role guards, covers event creation through completion, photo management with a lightbox, member management, pricing rules, revenue and event analytics, audit logs, and payment transactions. Admins can ban users, flag and archive events, and receive Telegram notifications, and the backend ships with Docker deployment files and automated feature tests.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.title":
+      "A booking marketplace app for horse riding in Egypt: the JAWAD story",
+    "blog.article.horse-riding-booking-app-egypt-jawad.deck":
+      "A bilingual React Native app for iOS and Android that connects riders with stables, horses, events, riding schools, and photographers, with role-based tools for each business.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.topic": "Project stories",
+    "blog.article.horse-riding-booking-app-egypt-jawad.readTime": "5 min read",
+    "blog.article.horse-riding-booking-app-egypt-jawad.publishedAt": "December 2026",
+    "blog.article.horse-riding-booking-app-egypt-jawad.audience":
+      "Marketplace founders, tourism and leisure businesses",
+    "blog.article.horse-riding-booking-app-egypt-jawad.question":
+      "How do you let riders book stables, events, and photographers in one checkout?",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.0.label": "Platforms",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.0.value": "iOS and Android",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.1.label": "Roles",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.1.value": "4 user types",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.2.label": "Language",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.2.value": "Arabic and English",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.the-marketplace.title":
+      "A marketplace for the whole riding experience",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.the-marketplace.text":
+      "JAWAD brings the pieces of a horse riding outing into one app: stables and their horses, events, riding schools, and photographers who capture the session. Riders can browse as guests, save favorite horses, and book any of these through the same flow, then find everything again in their booking history.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.booking-and-checkout.title":
+      "Booking and checkout",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.booking-and-checkout.text":
+      "Bookings for horses, events, and photo sessions share a cart, coupons, a step-by-step checkout, and online payment through a payment page inside the app. Riders can check a booking's status and request refunds, and deep links take them straight to a booking or a horse's details from a notification or message.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.business-tools.title":
+      "Tools for stables, schools, and photographers",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.business-tools.text":
+      "The app supports four roles, clients, stable owners, photographers, and schools, each with its own navigation and dashboard. Businesses complete their profiles, add and edit horses and services, upload images, manage bookings, and control their visibility, so the marketplace stays current without manual work from an admin team.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.bilingual-native.title":
+      "Bilingual and ready for the stores",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.bilingual-native.text":
+      "The app is fully bilingual in Arabic and English with right-to-left layouts and switching languages inside the app. Sign-in includes OTP, Apple, and Google options, and Firebase handles push notifications. We prepared native builds for both stores, including deep links, URL schemes, and the App Store review journey.",
+    "blog.article.ecommerce-logistics-backend-elnasser.title":
+      "An e-commerce and logistics backend for a retail group: the Elnasser engine",
+    "blog.article.ecommerce-logistics-backend-elnasser.deck":
+      "How a Laravel backend serves a storefront and three mobile apps with unlimited category depth, a delivery fee engine, driver payroll, loyalty tiers, and phone OTP sign-in.",
+    "blog.article.ecommerce-logistics-backend-elnasser.topic": "Project stories",
+    "blog.article.ecommerce-logistics-backend-elnasser.readTime": "5 min read",
+    "blog.article.ecommerce-logistics-backend-elnasser.publishedAt": "December 2026",
+    "blog.article.ecommerce-logistics-backend-elnasser.audience":
+      "Retail and logistics leaders, CTOs",
+    "blog.article.ecommerce-logistics-backend-elnasser.question":
+      "What does a retail backend need when delivery, loyalty, and a deep catalog all run together?",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.0.label": "Apps",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.0.value": "Web and 3 mobile",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.1.label": "Logistics",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.1.value": "Fees and payroll",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.2.label": "Catalog",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.2.value": "Unlimited depth",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.the-system.title":
+      "One backend behind four storefronts",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.the-system.text":
+      "Elnasser's backend powers an e-commerce website and three distinct mobile apps for users, vendors, and delivery. The API layer separates clients through strict headers, uses bearer tokens with OTP, and exports Postman collections automatically through custom commands, so every app team works against a documented contract.",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.catalog-depth.title":
+      "A catalog with no depth limit",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.catalog-depth.text":
+      "Retail catalogs outgrow two levels of categories quickly. We replaced fixed nested loops with infinite-depth traversal using recursive SQL queries, cached the tree with version-based invalidation, and returned nested JSON to the apps at controlled depths. Admin-defined category groups drive storefront carousels, and bulk deletes of whole category trees run safely in background queues.",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.delivery-engine.title":
+      "Delivery fees and driver payroll",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.delivery-engine.text":
+      "The delivery fee API estimates cost from distance, volumetric weight, and vehicle type before checkout. Internal drivers earn a monthly salary plus task commissions while freelancers earn dynamic commissions, and dedicated reports show delivery and payment performance. We also fixed order visibility for deliveries that do not need a vehicle.",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.loyalty-and-ops.title":
+      "Loyalty, checkout, and operations",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.loyalty-and-ops.text":
+      "Customers move through Bronze, Silver, and Gold tiers, and a checkout summary engine previews coupons and loyalty points live, validated by PHPUnit tests. Phone sign-in uses a three-state OTP flow that never issues tokens early. On the operations side, we tuned Nginx for large uploads and built a streaming deployment method to move 1.2 GB of product images to the servers reliably.",
+    "blog.article.retail-brand-storefront-alnasser.title":
+      "A fast bilingual storefront for a retail brand with 52 branches: Al Nasser",
+    "blog.article.retail-brand-storefront-alnasser.deck":
+      "How we built Al Nasser's React storefront for Egypt and Kuwait with Arabic and English, WebGL visuals, and a perfect Lighthouse performance and SEO score.",
+    "blog.article.retail-brand-storefront-alnasser.topic": "Project stories",
+    "blog.article.retail-brand-storefront-alnasser.readTime": "5 min read",
+    "blog.article.retail-brand-storefront-alnasser.publishedAt": "December 2026",
+    "blog.article.retail-brand-storefront-alnasser.audience":
+      "Retail and marketing leaders, brand owners",
+    "blog.article.retail-brand-storefront-alnasser.question":
+      "Can a brand site be visually rich and still load instantly on a phone?",
+    "blog.article.retail-brand-storefront-alnasser.signal.0.label": "Reach",
+    "blog.article.retail-brand-storefront-alnasser.signal.0.value": "52+ branches",
+    "blog.article.retail-brand-storefront-alnasser.signal.1.label": "Score",
+    "blog.article.retail-brand-storefront-alnasser.signal.1.value": "Lighthouse 100",
+    "blog.article.retail-brand-storefront-alnasser.signal.2.label": "Language",
+    "blog.article.retail-brand-storefront-alnasser.signal.2.value": "Arabic and English",
+    "blog.article.retail-brand-storefront-alnasser.section.the-brand.title":
+      "A storefront for a large regional brand",
+    "blog.article.retail-brand-storefront-alnasser.section.the-brand.text":
+      "Al Nasser is a retail brand with more than 52 branches in Egypt and Kuwait and over two million followers across platforms. Its new site had to tell the brand story and convert visitors, and it is the first phase of a larger ecosystem that will add a full e-commerce module, a management dashboard, and mobile apps.",
+    "blog.article.retail-brand-storefront-alnasser.section.performance-first.title":
+      "Performance as a requirement",
+    "blog.article.retail-brand-storefront-alnasser.section.performance-first.text":
+      "We built the front end from scratch with React 18, TypeScript, and Vite, and treated speed as a feature. Below-the-fold sections load through code splitting and Suspense, components avoid unnecessary re-rendering, and assets are optimized. We chose the lightweight AOS library for scroll animations instead of a heavier animation framework to protect the bundle size and frame rate.",
+    "blog.article.retail-brand-storefront-alnasser.section.visuals-without-cost.title":
+      "Rich visuals without slowing the page",
+    "blog.article.retail-brand-storefront-alnasser.section.visuals-without-cost.text":
+      "A custom Three.js background gives the site depth, but its WebGL context loads only after the main content, so the largest content paints quickly. A small theme hook follows the visitor's system light or dark preference, and the result scores 100 for performance and SEO in Google Lighthouse.",
+    "blog.article.retail-brand-storefront-alnasser.section.bilingual-gcc.title":
+      "Built for Arabic and English audiences",
+    "blog.article.retail-brand-storefront-alnasser.section.bilingual-gcc.text":
+      "The site is fully localized in Arabic and English with right-to-left layouts, which matters for a brand serving both Egypt and Kuwait. This foundation means the coming e-commerce and app phases can reuse the same design system, content, and language support.",
+    "blog.article.ugc-influencer-marketplace-igc.title":
+      "A two-sided marketplace for brands and UGC creators: building IGC",
+    "blog.article.ugc-influencer-marketplace-igc.deck":
+      "How IGC connects brands with influencers and UGC creators through dual onboarding, a searchable marketplace, real-time messaging, secure checkout, and ROI analytics.",
+    "blog.article.ugc-influencer-marketplace-igc.topic": "Project stories",
+    "blog.article.ugc-influencer-marketplace-igc.readTime": "5 min read",
+    "blog.article.ugc-influencer-marketplace-igc.publishedAt": "December 2026",
+    "blog.article.ugc-influencer-marketplace-igc.audience":
+      "Marketing leaders, marketplace and agency founders",
+    "blog.article.ugc-influencer-marketplace-igc.question":
+      "How do brands find the right creators and measure what a campaign returned?",
+    "blog.article.ugc-influencer-marketplace-igc.signal.0.label": "Sides",
+    "blog.article.ugc-influencer-marketplace-igc.signal.0.value": "Brands and creators",
+    "blog.article.ugc-influencer-marketplace-igc.signal.1.label": "Measure",
+    "blog.article.ugc-influencer-marketplace-igc.signal.1.value": "ROI analytics",
+    "blog.article.ugc-influencer-marketplace-igc.signal.2.label": "Stack",
+    "blog.article.ugc-influencer-marketplace-igc.signal.2.value": "React Router v7",
+    "blog.article.ugc-influencer-marketplace-igc.section.the-marketplace.title":
+      "Two audiences, one marketplace",
+    "blog.article.ugc-influencer-marketplace-igc.section.the-marketplace.text":
+      "IGC bridges brands that need content and the creators and influencers who make it. Each side has its own onboarding flow with OTP verification, so brands and creators see the tools that fit their role from the first screen. We transformed the Figma designs into a responsive, type-safe front end and integrated every API endpoint.",
+    "blog.article.ugc-influencer-marketplace-igc.section.discovery-and-messaging.title":
+      "Discovery and conversation",
+    "blog.article.ugc-influencer-marketplace-igc.section.discovery-and-messaging.text":
+      "Brands search the creator marketplace with detailed filters and message creators in real time inside the platform. Keeping discovery and conversation in one place means a brief, its negotiation, and the agreed work stay connected rather than scattered across email and chat apps.",
+    "blog.article.ugc-influencer-marketplace-igc.section.orders-and-roi.title":
+      "Orders, payments, and return on investment",
+    "blog.article.ugc-influencer-marketplace-igc.section.orders-and-roi.text":
+      "Once a brand and creator agree, a secure checkout and order management flow tracks the work. Custom ROI calculators and performance charts help brands judge whether a campaign paid off, which is the question marketing teams have to answer to keep investing in creator content.",
+    "blog.article.ugc-influencer-marketplace-igc.section.architecture.title":
+      "Architecture for speed and search",
+    "blog.article.ugc-influencer-marketplace-igc.section.architecture.text":
+      "We built IGC on React Router v7, formerly Remix, for server rendering that improves search visibility and first paint. Zustand and React contexts handle complex workflows without heavy state libraries, Formik and Yup validate the long onboarding forms, and Framer Motion adds micro-animations without hurting responsiveness.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.title":
+      "A corporate website for a Saudi contracting company: Medad Al Qemam",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.deck":
+      "How we built an interactive, bilingual corporate platform with Three.js and GSAP for a contracting company presenting civil engineering and infrastructure work in Saudi Arabia.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.topic": "Project stories",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.readTime": "5 min read",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.publishedAt": "December 2026",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.audience":
+      "Construction and contracting companies, marketing leads in Saudi Arabia",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.question":
+      "How does a contracting company show the scale of its work online without a slow site?",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.0.label": "Market",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.0.value": "Saudi Arabia",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.1.label": "Visuals",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.1.value":
+      "Three.js and GSAP",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.2.label": "Language",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.2.value":
+      "Arabic and English",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.the-client.title":
+      "Presenting large-scale engineering work",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.the-client.text":
+      "Medad Al Qemam is a contracting company in Saudi Arabia that delivers civil engineering and large infrastructure projects. Its audience is clients and partners evaluating who can take on major work, and the site reflects the company's alignment with Saudi Vision 2030. The website needed to feel as substantial as the projects it presents.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.immersive-visuals.title":
+      "Immersive visuals with purpose",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.immersive-visuals.text":
+      "We built custom WebGL hero sections with Three.js for a strong first impression, and used GSAP for scroll-based reveals that guide visitors through capabilities and projects. The animations support the content rather than compete with it, so visitors still find services and contact details quickly.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.bilingual-saudi.title":
+      "Arabic first for the Saudi market",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.bilingual-saudi.text":
+      "Language switching is built in with i18next, with full right-to-left layouts for Arabic. For a Saudi business, the Arabic experience cannot be an afterthought, so layouts, typography, and animations were designed to work in both directions.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.fast-delivery.title":
+      "Fast despite the 3D",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.fast-delivery.text":
+      "Vite bundling, lazy loading, and asset optimization keep production builds small and pages responsive. Supabase supports the site's data needs. The result is a premium corporate presence that stays quick on mobile networks, which is where many decision makers first see it.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.title":
+      "Augmented reality menus in the browser: building the AR Dish & 3D Model Visualizer",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.deck":
+      "A web app that shows dishes, furniture, and anatomy as interactive 3D models and places them in the real world with AR on iPhone and Android, with no app to install.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.topic": "Project stories",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.readTime": "5 min read",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.publishedAt": "December 2026",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.audience":
+      "Restaurants, furniture retailers, and brands exploring AR",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.question":
+      "Can customers see a dish or product in 3D and AR without downloading an app?",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.0.label": "Platform",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.0.value": "Web, no install",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.1.label": "AR",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.1.value": "iOS and Android",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.2.label": "Score",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.2.value": "Lighthouse 100",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.the-idea.title": "3D and AR without an app",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.the-idea.text":
+      "Restaurants and retailers want customers to see a dish or product before they order, but few customers will install an app to do it. This project delivers interactive 3D models and augmented reality directly from a web page, so a QR code on a table or a link in a message is enough.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.how-it-works.title": "How the viewer works",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.how-it-works.text":
+      "Google's model-viewer component lets visitors rotate, zoom, and pan each model and play its animations. For AR, the app hands iPhones a USDZ file for AR Quick Look and Android phones a GLB file for Scene Viewer. Lighting exposure and shadows were tuned so models blend realistically into real rooms and tables.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.catalog.title":
+      "A catalog that is easy to update",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.catalog.text":
+      "Products, descriptions, and nutritional facts come from a typed catalog, so adding a dish or item means adding data rather than building a new page. The same viewer serves food, furniture, and anatomy models, which shows how one build can support several industries.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.performance.title": "Fast enough for a menu",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.performance.text":
+      "3D assets are heavy by nature, so we optimized the GLB, USDZ, and image files and bridged the web component cleanly into React. The site reaches a perfect 100 score in Google Lighthouse, which matters when a customer opens it on a phone at the table.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.title":
+      "Modernizing a global real estate platform's legacy backend: our work on Kemedar",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.deck":
+      "How our backend work helped Kemedar move years of entangled Laravel code toward clean microservice boundaries, with MongoDB, an API gateway, and a 40% faster response time.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.topic": "Project stories",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.readTime": "5 min read",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.publishedAt": "December 2026",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.audience":
+      "CTOs and engineering leads with aging codebases",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.question":
+      "How do you modernize a large legacy codebase without breaking the product people use?",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.0.label": "Platform",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.0.value":
+      "Global real estate",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.1.label": "Work",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.1.value": "Legacy refactor",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.2.label": "Result",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.2.value":
+      "40% faster responses",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-platform.title":
+      "A real estate platform built on trust",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-platform.text":
+      "Kemedar was created to make buying and renting property safer after its founder's experience with a fraudulent agent, and grew into a global platform that removes borders and language barriers from real estate. Its ecosystem includes Kemetro, Kemmeta, and Kemedar Academy, built over more than five years.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.our-role.title":
+      "Our role in a large team",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.our-role.text":
+      "We worked as backend developers inside Kemedar's large engineering team, focused on the Laravel side. The mission was modernization: take code that had grown over five years, separate the tangled parts, and leave the team with a codebase it could change safely.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-refactor.title":
+      "Refactoring without stopping the product",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-refactor.text":
+      "Heavily entangled sections made the system hard to edit or scale without breaking features. We dissected the critical bottlenecks, moved logic behind clear microservice-oriented boundaries, and optimized how data moves between the Laravel core and MongoDB. This reduced technical debt and made the architecture more stable and maintainable for everyone working on it.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-architecture.title":
+      "The resulting architecture",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-architecture.text":
+      "The platform runs on microservices for scalability, MongoDB for large and complex property data, an API gateway with JWT authentication, and containerized deployment with Docker and Nginx. Together these changes delivered a 40% improvement in overall response times.",
+    "blog.article.sports-fan-community-platform-fanzvar.title":
+      "A community platform for football fans: competitions, reels, and live chat on Fanzvar",
+    "blog.article.sports-fan-community-platform-fanzvar.deck":
+      "How we built Fanzvar's competitions module, reels, real-time chat, secure APIs, and a full Filament admin panel for a multilingual sports fan platform.",
+    "blog.article.sports-fan-community-platform-fanzvar.topic": "Project stories",
+    "blog.article.sports-fan-community-platform-fanzvar.readTime": "5 min read",
+    "blog.article.sports-fan-community-platform-fanzvar.publishedAt": "December 2026",
+    "blog.article.sports-fan-community-platform-fanzvar.audience":
+      "Community and media founders, sports organizations",
+    "blog.article.sports-fan-community-platform-fanzvar.question":
+      "What does a fan platform need to keep a multilingual community active in real time?",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.0.label": "Audience",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.0.value": "Football fans",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.1.label": "Real time",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.1.value": "Laravel Reverb",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.2.label": "Admin",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.2.value": "Filament",
+    "blog.article.sports-fan-community-platform-fanzvar.section.the-platform.title":
+      "A home for fans",
+    "blog.article.sports-fan-community-platform-fanzvar.section.the-platform.text":
+      "Fanzvar is a platform for local, regional, and global sports fans, with a particular focus on football supporters from different clubs and nations. It combines social features, entertainment, and services in one place, with a Flutter app on top of a Laravel backend.",
+    "blog.article.sports-fan-community-platform-fanzvar.section.what-we-built.title":
+      "Competitions, reels, and chat",
+    "blog.article.sports-fan-community-platform-fanzvar.section.what-we-built.text":
+      "We developed the core features that keep fans returning: a competitions module, reels for sharing short media, and a real-time chat system. Chat and notifications run on Laravel Reverb and WebSockets so messages arrive instantly across regions, and both users and admins receive notifications for the events that matter to them.",
+    "blog.article.sports-fan-community-platform-fanzvar.section.admin-and-security.title":
+      "Admin control and secure APIs",
+    "blog.article.sports-fan-community-platform-fanzvar.section.admin-and-security.text":
+      "We built the complete admin panel in Filament so the team can manage content, users, and features without developer help, and secured API access with JWT authentication for the mobile app.",
+    "blog.article.sports-fan-community-platform-fanzvar.section.multilingual.title":
+      "Multilingual without confusion",
+    "blog.article.sports-fan-community-platform-fanzvar.section.multilingual.text":
+      "Fanzvar's content is available in Arabic, Hebrew, and English. Keeping that intuitive was a major challenge, so we built dynamic language switching with localization across both the user-facing app and the admin panel, and standardized time handling based on user location and server time.",
+    "blog.article.contractor-consultant-management-system-kenz.title":
+      "A management system for contractors and consultants: how we built Kenz",
+    "blog.article.contractor-consultant-management-system-kenz.deck":
+      "Teams, projects, real-time chat, tickets, GPS attendance, and debt tracking in one multilingual Laravel and Filament system for contracting operations.",
+    "blog.article.contractor-consultant-management-system-kenz.topic": "Project stories",
+    "blog.article.contractor-consultant-management-system-kenz.readTime": "5 min read",
+    "blog.article.contractor-consultant-management-system-kenz.publishedAt": "December 2026",
+    "blog.article.contractor-consultant-management-system-kenz.audience":
+      "Contractors, consultants, and project managers",
+    "blog.article.contractor-consultant-management-system-kenz.question":
+      "How do contracting teams keep people, projects, attendance, and money in one place?",
+    "blog.article.contractor-consultant-management-system-kenz.signal.0.label": "Users",
+    "blog.article.contractor-consultant-management-system-kenz.signal.0.value": "Multi-role",
+    "blog.article.contractor-consultant-management-system-kenz.signal.1.label": "Field",
+    "blog.article.contractor-consultant-management-system-kenz.signal.1.value": "GPS attendance",
+    "blog.article.contractor-consultant-management-system-kenz.signal.2.label": "Language",
+    "blog.article.contractor-consultant-management-system-kenz.signal.2.value":
+      "Arabic, Hebrew, English",
+    "blog.article.contractor-consultant-management-system-kenz.section.the-problem.title":
+      "Operations spread across too many tools",
+    "blog.article.contractor-consultant-management-system-kenz.section.the-problem.text":
+      "Contracting and consulting firms manage people on many sites, project conversations, field attendance, and money owed between parties. When those live in separate spreadsheets and chat groups, managers lose track of who is where and what is outstanding. Kenz brings them into one system built for large-scale operational control.",
+    "blog.article.contractor-consultant-management-system-kenz.section.people-and-projects.title":
+      "People, projects, and conversation",
+    "blog.article.contractor-consultant-management-system-kenz.section.people-and-projects.text":
+      "Employees are assigned roles and projects, and new users must be approved before they can log in. Each project has real-time chat built on Laravel Reverb and WebSockets, and a ticketing system captures project inquiries and issues so they are tracked to resolution instead of lost in messages.",
+    "blog.article.contractor-consultant-management-system-kenz.section.attendance-and-money.title":
+      "Attendance in the field and money owed",
+    "blog.article.contractor-consultant-management-system-kenz.section.attendance-and-money.text":
+      "Field staff check in with GPS, and shifts are managed in the system, with time handling standardized so attendance stays accurate across regions. A debt module tracks payments and balances across users and projects, giving managers a current picture of what is owed.",
+    "blog.article.contractor-consultant-management-system-kenz.section.built-for-scale.title":
+      "One architecture, three languages",
+    "blog.article.contractor-consultant-management-system-kenz.section.built-for-scale.text":
+      "We designed the complete architecture, from the database structure and user roles to the multilingual and real-time features. The admin dashboard is built with Filament and Livewire, and content and interfaces switch between Arabic, Hebrew, and English across both user and admin sections.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.title":
+      "An eLearning platform with live Zoom classes: building Edu Chain",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.deck":
+      "Roles for admins, organizers, teachers, and students, a teacher panel for courses and grading, Zoom live sessions, and financial reporting in one Laravel platform.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.topic": "Project stories",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.readTime": "5 min read",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.publishedAt": "December 2026",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.audience":
+      "Education businesses, training providers, and academies",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.question":
+      "What does an academy need to run courses, live classes, and payments in one place?",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.0.label": "Roles",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.0.value":
+      "4 with permissions",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.1.label": "Classes",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.1.value":
+      "Zoom live and recorded",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.2.label": "Admin",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.2.value":
+      "Financial reports",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.the-platform.title":
+      "One platform for the whole academy",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.the-platform.text":
+      "Edu Chain supports the people who run and use an online academy: admins, organizers, teachers, and students, each with customizable permissions. Students get a focused experience with a dashboard, course catalog, assignments, grades, and settings, while staff work in their own panels.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.teaching-tools.title":
+      "Tools teachers actually use",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.teaching-tools.text":
+      "The teacher panel lets teachers create and manage courses, track assignments, and grade submissions in one place. Keeping these tasks together reduces the spreadsheets and messaging that usually surround online teaching.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.live-sessions.title":
+      "Live classes and recorded sessions",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.live-sessions.text":
+      "We integrated the Zoom API so teachers can run live sessions from the platform, and built support for uploading large recorded videos for students who learn on their own schedule.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.admin-and-finance.title":
+      "Reporting and finance for the operator",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.admin-and-finance.text":
+      "Admins see reports, manage support tickets, and follow financial graphs, with performance optimized for real-time updates. The result is a platform that covers teaching, delivery, and the business side of running courses.",
+    "blog.article.saudi-logistics-website-forsa.title":
+      "A bilingual website for a Saudi road freight company: Forsa Logistics",
+    "blog.article.saudi-logistics-website-forsa.deck":
+      "How we positioned Forsa as a clear transport partner for Saudi businesses, with a request-to-delivery journey, Arabic and English, and content for every industry it serves.",
+    "blog.article.saudi-logistics-website-forsa.topic": "Project stories",
+    "blog.article.saudi-logistics-website-forsa.readTime": "5 min read",
+    "blog.article.saudi-logistics-website-forsa.publishedAt": "December 2026",
+    "blog.article.saudi-logistics-website-forsa.audience":
+      "Logistics and transport companies in Saudi Arabia and the Gulf",
+    "blog.article.saudi-logistics-website-forsa.question":
+      "How does a freight company turn a website visit into a transport request?",
+    "blog.article.saudi-logistics-website-forsa.signal.0.label": "Market",
+    "blog.article.saudi-logistics-website-forsa.signal.0.value": "Saudi Arabia",
+    "blog.article.saudi-logistics-website-forsa.signal.1.label": "Journey",
+    "blog.article.saudi-logistics-website-forsa.signal.1.value": "Request to delivery",
+    "blog.article.saudi-logistics-website-forsa.signal.2.label": "Language",
+    "blog.article.saudi-logistics-website-forsa.signal.2.value": "Arabic and English",
+    "blog.article.saudi-logistics-website-forsa.section.positioning.title":
+      "A clear message for Saudi businesses",
+    "blog.article.saudi-logistics-website-forsa.section.positioning.text":
+      "Forsa connects businesses that need reliable road freight with drivers and transport companies. The site positions Forsa as a clear transport partner, with a direct message that moves visitors from understanding the service to making a request.",
+    "blog.article.saudi-logistics-website-forsa.section.the-journey.title":
+      "Built around the request",
+    "blog.article.saudi-logistics-website-forsa.section.the-journey.text":
+      "Instead of a generic company profile, the site follows the customer's real sequence: describe the move, get connected with the right driver or transport company, and coordinate delivery with less friction. Each section points to that next step.",
+    "blog.article.saudi-logistics-website-forsa.section.bilingual-theme.title":
+      "Arabic, English, light, and dark",
+    "blog.article.saudi-logistics-website-forsa.section.bilingual-theme.text":
+      "The experience is designed for Arabic and English audiences, and a theme system supports light and dark presentation while keeping Forsa's orange and navy identity consistent in both.",
+    "blog.article.saudi-logistics-website-forsa.section.industries.title":
+      "Content for every industry served",
+    "blog.article.saudi-logistics-website-forsa.section.industries.text":
+      "A flexible content system covers construction, manufacturing, retail, distribution, industrial operations, commercial teams, and suppliers, so Forsa can speak to each audience's needs and add new sectors without redesigning the site.",
+    "blog.article.multi-business-group-website-inomhub.title":
+      "One website for a group of companies: how we built Inomhub",
+    "blog.article.multi-business-group-website-inomhub.deck":
+      "A responsive, multilingual corporate site for a parent company that unites several businesses, designed, built, deployed, and hosted end to end, including email.",
+    "blog.article.multi-business-group-website-inomhub.topic": "Project stories",
+    "blog.article.multi-business-group-website-inomhub.readTime": "5 min read",
+    "blog.article.multi-business-group-website-inomhub.publishedAt": "December 2026",
+    "blog.article.multi-business-group-website-inomhub.audience":
+      "Holding companies and business groups",
+    "blog.article.multi-business-group-website-inomhub.question":
+      "How does a group of companies present one clear brand online?",
+    "blog.article.multi-business-group-website-inomhub.signal.0.label": "Client",
+    "blog.article.multi-business-group-website-inomhub.signal.0.value": "Business group",
+    "blog.article.multi-business-group-website-inomhub.signal.1.label": "Scope",
+    "blog.article.multi-business-group-website-inomhub.signal.1.value": "Design to hosting",
+    "blog.article.multi-business-group-website-inomhub.signal.2.label": "Language",
+    "blog.article.multi-business-group-website-inomhub.signal.2.value": "Multilingual",
+    "blog.article.multi-business-group-website-inomhub.section.the-brief.title":
+      "Many businesses, one brand",
+    "blog.article.multi-business-group-website-inomhub.section.the-brief.text":
+      "Inomhub brings several businesses together under one unified structure. Its website had to explain the group's vision and services clearly to stakeholders, partners, and clients, and give each business a place within the larger brand.",
+    "blog.article.multi-business-group-website-inomhub.section.end-to-end.title":
+      "Responsible from design to deployment",
+    "blog.article.multi-business-group-website-inomhub.section.end-to-end.text":
+      "We owned the full project: the UI and UX design, development, deployment, and infrastructure setup, including configuring the email server. One team handling every layer meant fewer handoffs and a site that went live without gaps between design and hosting.",
+    "blog.article.multi-business-group-website-inomhub.section.lightweight-build.title":
+      "A lightweight, responsive build",
+    "blog.article.multi-business-group-website-inomhub.section.lightweight-build.text":
+      "We chose plain PHP and Bootstrap with AOS animations, which keeps the site fast, easy to host, and simple to maintain. The layout is responsive across phones, tablets, and desktops.",
+    "blog.article.multi-business-group-website-inomhub.section.multilingual.title":
+      "Multilingual routing done properly",
+    "blog.article.multi-business-group-website-inomhub.section.multilingual.text":
+      "Multiple languages were essential, so we implemented localization with proper multilingual routing on the server, alongside the email configuration, to keep the architecture clean and the deployment smooth.",
     "blog.article.ecommerce-website-design-egypt.title":
       "E-commerce website design in Egypt: plan the operation before the pages",
     "blog.article.ecommerce-website-design-egypt.deck":
@@ -2407,6 +2907,498 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.pos": "نقاط البيع",
     "blog.article.topic.automation": "الأتمتة",
     "blog.article.topic.telephony": "الاتصالات",
+    "blog.article.topic.projects": "قصص المشروعات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.title":
+      "بناء خلفية تجارة وتوصيل متعددة التجار: قصة ويكي فود",
+    "blog.article.multi-vendor-delivery-platform-wikifood.deck":
+      "كيف تدير خلفية Laravel واحدة متجرا إلكترونيا متعدد التجار وثلاثة تطبيقات موبايل للتجار والعملاء وفرق التوصيل في الطعام والبقالة والصيدليات والطرود.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.topic": "قصص المشروعات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.readTime": "قراءة 5 دقائق",
+    "blog.article.multi-vendor-delivery-platform-wikifood.publishedAt": "ديسمبر 2026",
+    "blog.article.multi-vendor-delivery-platform-wikifood.audience":
+      "مؤسسو المنصات وفرق العمليات والمنتج",
+    "blog.article.multi-vendor-delivery-platform-wikifood.question":
+      "كيف تبقى الطلبات والمخزون والتجار والمندوبون متسقين عبر أربعة تطبيقات؟",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.0.label": "التطبيقات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.0.value": "ويب و3 تطبيقات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.1.label": "النواة",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.1.value": "واجهة Laravel 10",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.2.label": "النطاق",
+    "blog.article.multi-vendor-delivery-platform-wikifood.signal.2.value": "من الطلب إلى المستحقات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.the-platform.title":
+      "منصة واحدة لأنواع كثيرة من الطلبات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.the-platform.text":
+      "ويكي فود منصة تجارة وتوصيل متعددة التجار لعمليات الطعام والبقالة والصيدليات والتجارة الإلكترونية والطرود. يطلب العملاء من المتجر الإلكتروني أو تطبيق العميل، ويدير التجار منتجاتهم وطلباتهم من تطبيق التاجر، ويتولى المندوبون التوصيل من تطبيق التوصيل. وكل ذلك يعتمد على خلفية واحدة تحافظ على اتساق السجلات.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.orders-and-stock.title":
+      "طلبات وطلبات فرعية ومخزون متزامنة",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.orders-and-stock.text":
+      "قد يشمل طلب العميل الواحد عدة تجار، لذلك بنينا تتبع الطلب الأصلي والطلبات الفرعية مع إجماليات دقيقة، وواجهات إلغاء تعيد المخزون، وإنشاء طلبات يحمي المخزون. وتدعم نقاط البيع للإدارة والتجار خصومات على مستوى الصنف والتحقق من سعر الشراء وإعادة حساب الضريبة، فيتبع البيع في المتجر والبيع الإلكتروني القواعد نفسها.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.catalog-and-imports.title":
+      "أدوات كتالوج تتحمل الأحجام الحقيقية",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.catalog-and-imports.text":
+      "يأتي التجار بكتالوجات كبيرة، لذلك بنينا أدوات استيراد من Excel ومن الشركاء مع ربط الأعمدة ومعاينة قابلة للتعديل وكشف الإنشاء أو التحديث وتحويل وحدات المخزون والتحقق حسب المستودع. وتشمل إدارة الكتالوج المتغيرات والإضافات والموردين والوحدات والعلامات التجارية والصور والإجراءات الجماعية والموافقة على المنتج قبل نشره.",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.payments-and-growth.title":
+      "المدفوعات والعروض والمستحقات",
+    "blog.article.multi-vendor-delivery-platform-wikifood.section.payments-and-growth.text":
+      "تتكامل المنصة مع مجموعة واسعة من بوابات الدفع منها Stripe و PayPal و Paymob و Paytabs، إلى جانب المحافظ ونقاط الولاء وصرف مستحقات التجار. وتشمل أدوات العروض الحملات والتخفيضات السريعة والاسترداد النقدي والكوبونات والبانرات والإعلانات المدفوعة للمتاجر والفئات والأصناف. وتحافظ صلاحيات الأدوار والوحدات وسجلات النشاط وتقارير الضرائب على انضباط العمليات مع النمو.",
+    "blog.article.online-printing-delivery-platform-printout.title":
+      "منصة طباعة وتوصيل أونلاين: كيف بنينا خلفية برينت أوت",
+    "blog.article.online-printing-delivery-platform-printout.deck":
+      "طلبات طباعة مخصصة بتسعير لحظي، والتحقق من ملفات PDF، والدفع عبر Paymob، وتنفيذ لدى المطابع، وتتبع التوصيل، كلها عبر واجهة Laravel برمجية واحدة.",
+    "blog.article.online-printing-delivery-platform-printout.topic": "قصص المشروعات",
+    "blog.article.online-printing-delivery-platform-printout.readTime": "قراءة 5 دقائق",
+    "blog.article.online-printing-delivery-platform-printout.publishedAt": "ديسمبر 2026",
+    "blog.article.online-printing-delivery-platform-printout.audience":
+      "مؤسسو منصات الخدمات عند الطلب وقادة المنتج والهندسة",
+    "blog.article.online-printing-delivery-platform-printout.question":
+      "كيف تسعر وتنفذ طلب طباعة مخصصا يرفعه العميل من هاتفه؟",
+    "blog.article.online-printing-delivery-platform-printout.signal.0.label": "المستخدمون",
+    "blog.article.online-printing-delivery-platform-printout.signal.0.value": "4 وحدات تطبيق",
+    "blog.article.online-printing-delivery-platform-printout.signal.1.label": "التسعير",
+    "blog.article.online-printing-delivery-platform-printout.signal.1.value": "لحظي لكل طلب",
+    "blog.article.online-printing-delivery-platform-printout.signal.2.label": "النتيجة",
+    "blog.article.online-printing-delivery-platform-printout.signal.2.value": "توصيل متتبع",
+    "blog.article.online-printing-delivery-platform-printout.section.the-platform.title":
+      "أربعة مستخدمين وطلب واحد",
+    "blog.article.online-printing-delivery-platform-printout.section.the-platform.text":
+      "برينت أوت منصة طباعة وتوصيل أونلاين. يرفع العميل مستندا أو تصميما، وتطبعه المطبعة، ويوصله المندوب، بينما تتابع الإدارة العملية كلها. بنينا الواجهات البرمجية لتطبيق العميل ولوحة الإدارة وبوابة المطابع وتطبيق التوصيل، مع تسجيل دخول منفصل لكل دور والتحقق برمز OTP وتسجيل الدخول بحسابات التواصل ورموز الإشعارات.",
+    "blog.article.online-printing-delivery-platform-printout.section.pricing-and-files.title":
+      "تسعير الأعمال المخصصة والتعامل مع الملفات المرفوعة",
+    "blog.article.online-printing-delivery-platform-printout.section.pricing-and-files.text":
+      "نادرا ما تكون طلبات الطباعة قياسية. تسعر الخلفية المستندات والبانرات وملفات PDF والصور حسب نوع الورق والمقاس والكمية وعدد الصفحات ونطاقات الصفحات المختارة وأبعاد البانر والخامات. ويتم التحقق من ملفات PDF المرفوعة بحدود لعدد الصفحات وحجم الملف وتحويلها إلى معاينات بطريقة آمنة على الذاكرة، ويمكن أيضا رفع الملفات من روابط Google Drive. ويستطيع الزائر إتمام الطلب دون حساب.",
+    "blog.article.online-printing-delivery-platform-printout.section.payments-and-lifecycle.title":
+      "المدفوعات ودورة حياة الطلب",
+    "blog.article.online-printing-delivery-platform-printout.section.payments-and-lifecycle.text":
+      "تتم المدفوعات عبر Paymob مع خيارات الدفع النقدي والعربون والكوبونات وإجماليات دقيقة. ويمر كل طلب بالإنشاء ثم إسناده للمطبعة ثم تحديثات التنفيذ ثم إسناده للتوصيل ثم تقييم العميل، فيعرف الجميع أين وصل الطلب ومن المسؤول عن الخطوة التالية.",
+    "blog.article.online-printing-delivery-platform-printout.section.delivery-and-reporting.title":
+      "عمليات التوصيل والتقارير",
+    "blog.article.online-printing-delivery-platform-printout.section.delivery-and-reporting.text":
+      "يقبل المندوبون الطلبات ويحدثون مواقعهم ويؤكدون الوصول ويبلغون عن العملاء غير المتاحين، ويحسب النظام أرصدة محافظهم. وتدعم المحادثة اللحظية وإشعارات Firebase ونقاط الولاء والإحالات والقسائم العملاء، بينما تغطي تقارير الإدارة الإنتاج والإيرادات والتكلفة وهامش الربح وتوقيت التوصيل. وتغطي اختبارات الوحدة التحقق من ملفات PDF وحدود الرفع التي يعتمد عليها النشاط.",
+    "blog.article.ai-event-photography-platform-taggz.title":
+      "مطابقة الوجوه بالذكاء الاصطناعي لصور الفعاليات: بناء منصة تاجز",
+    "blog.article.ai-event-photography-platform-taggz.deck":
+      "واجهة Laravel برمجية ولوحة تحكم Next.js وتطبيق على App Store تتيح للحضور العثور على كل صورة ظهروا فيها في الفعالية، مع رفع ضخم للصور واشتراكات ومراجعة للمحتوى.",
+    "blog.article.ai-event-photography-platform-taggz.topic": "قصص المشروعات",
+    "blog.article.ai-event-photography-platform-taggz.readTime": "قراءة 5 دقائق",
+    "blog.article.ai-event-photography-platform-taggz.publishedAt": "ديسمبر 2026",
+    "blog.article.ai-event-photography-platform-taggz.audience":
+      "مؤسسو المنتجات وشركات الفعاليات والتصوير",
+    "blog.article.ai-event-photography-platform-taggz.question":
+      "كيف تصل آلاف صور الفعالية إلى الحضور الصحيحين تلقائيا؟",
+    "blog.article.ai-event-photography-platform-taggz.signal.0.label": "النواة",
+    "blog.article.ai-event-photography-platform-taggz.signal.0.value": "مطابقة الوجوه",
+    "blog.article.ai-event-photography-platform-taggz.signal.1.label": "الرفع",
+    "blog.article.ai-event-photography-platform-taggz.signal.1.value": "قابل للاستئناف وبحجم كبير",
+    "blog.article.ai-event-photography-platform-taggz.signal.2.label": "التطبيقات",
+    "blog.article.ai-event-photography-platform-taggz.signal.2.value": "واجهة ولوحة وiOS",
+    "blog.article.ai-event-photography-platform-taggz.section.the-product.title": "ماذا تفعل تاجز",
+    "blog.article.ai-event-photography-platform-taggz.section.the-product.text":
+      "تاجز منصة تصوير فعاليات ومشاركة صور مدعومة بالذكاء الاصطناعي. ينشئ المنظمون فعاليات عامة أو خاصة، ويدعون منظمين مساعدين ومشرفين، ويسمحون للحضور بالانضمام برمز QR أو رمز الفعالية. يسجل الحاضر وجهه مرة واحدة، فتطابقه المنصة مع الصور التي ظهر فيها، بما فيها الصور المرفوعة قبل انضمامه.",
+    "blog.article.ai-event-photography-platform-taggz.section.uploads-at-scale.title":
+      "رفع مصمم لأحجام الفعاليات",
+    "blog.article.ai-event-photography-platform-taggz.section.uploads-at-scale.text":
+      "قد تنتج الفعالية آلاف الصور دفعة واحدة، لذلك تدعم الخلفية الرفع المباشر والجماعي والمجزأ وملفات ZIP والرفع القابل للاستئناف عبر tus إلى تخزين متوافق مع S3، مع مجلدات ومفضلة وروابط مشاركة وبلاغات وتتبع للتنزيلات. وتعرض لوحة التحكم تقدم الرفع وتعيد محاولة الملفات الفاشلة وتمنح المشرفين قوائم للموافقة والرفض.",
+    "blog.article.ai-event-photography-platform-taggz.section.roles-and-billing.title":
+      "الأدوار والباقات والفوترة",
+    "blog.article.ai-event-photography-platform-taggz.section.roles-and-billing.text":
+      "ملكية الفعالية والمنظمون والمنظمون المساعدون والمشرفون والدعوات ونقل الملكية وتسجيل حضور المشاركين كلها مصممة كأدوار بصلاحيات. وتشمل تحقيق الدخل باقات الفعاليات ومستويات الاشتراك وطلبات الترقية والفوترة المتكررة وحقوق التنزيل والدفع عبر Stripe و Paymob مع الإشعارات البرمجية والإيصالات والاسترداد وسجل الفواتير.",
+    "blog.article.ai-event-photography-platform-taggz.section.dashboard-and-ops.title":
+      "لوحة تحكم للمنظمين والإدارة",
+    "blog.article.ai-event-photography-platform-taggz.section.dashboard-and-ops.text":
+      "تغطي لوحة تحكم Next.js المحمية بـ NextAuth وضوابط الأدوار إنشاء الفعالية حتى إتمامها، وإدارة الصور مع عارض مكبر، وإدارة الأعضاء، وقواعد التسعير، وتحليلات الإيرادات والفعاليات، وسجلات التدقيق، ومعاملات الدفع. وتستطيع الإدارة حظر المستخدمين ووضع علامات على الفعاليات وأرشفتها وتلقي إشعارات Telegram، وتأتي الخلفية بملفات نشر Docker واختبارات آلية للخصائص.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.title":
+      "تطبيق حجز لركوب الخيل في مصر: قصة جواد",
+    "blog.article.horse-riding-booking-app-egypt-jawad.deck":
+      "تطبيق React Native ثنائي اللغة لأجهزة iOS وأندرويد يربط محبي ركوب الخيل بالإسطبلات والخيول والفعاليات ومدارس الفروسية والمصورين، مع أدوات حسب الدور لكل نشاط.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.topic": "قصص المشروعات",
+    "blog.article.horse-riding-booking-app-egypt-jawad.readTime": "قراءة 5 دقائق",
+    "blog.article.horse-riding-booking-app-egypt-jawad.publishedAt": "ديسمبر 2026",
+    "blog.article.horse-riding-booking-app-egypt-jawad.audience":
+      "مؤسسو المنصات وأنشطة السياحة والترفيه",
+    "blog.article.horse-riding-booking-app-egypt-jawad.question":
+      "كيف تتيح لمحبي الخيل حجز الإسطبلات والفعاليات والمصورين في عملية دفع واحدة؟",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.0.label": "المنصات",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.0.value": "iOS وأندرويد",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.1.label": "الأدوار",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.1.value": "4 أنواع مستخدمين",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.2.label": "اللغة",
+    "blog.article.horse-riding-booking-app-egypt-jawad.signal.2.value": "عربي وإنجليزي",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.the-marketplace.title":
+      "منصة لتجربة الفروسية كاملة",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.the-marketplace.text":
+      "يجمع جواد أجزاء رحلة ركوب الخيل في تطبيق واحد: الإسطبلات وخيولها، والفعاليات، ومدارس الفروسية، والمصورين الذين يوثقون الجلسة. يستطيع المستخدم التصفح كزائر وحفظ الخيول المفضلة وحجز أي من ذلك عبر المسار نفسه، ثم يجد كل شيء في سجل حجوزاته.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.booking-and-checkout.title":
+      "الحجز والدفع",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.booking-and-checkout.text":
+      "تشترك حجوزات الخيول والفعاليات وجلسات التصوير في سلة واحدة وكوبونات وعملية دفع على خطوات ودفع إلكتروني من صفحة داخل التطبيق. ويستطيع المستخدم متابعة حالة الحجز وطلب الاسترداد، وتنقله الروابط المباشرة إلى الحجز أو تفاصيل الحصان من الإشعار أو الرسالة.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.business-tools.title":
+      "أدوات للإسطبلات والمدارس والمصورين",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.business-tools.text":
+      "يدعم التطبيق أربعة أدوار: العملاء وأصحاب الإسطبلات والمصورين والمدارس، ولكل دور تنقله ولوحة تحكمه. تكمل الأنشطة ملفاتها، وتضيف الخيول والخدمات وتعدلها، وترفع الصور، وتدير الحجوزات، وتتحكم في ظهورها، فتبقى المنصة محدثة دون عمل يدوي من فريق الإدارة.",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.bilingual-native.title":
+      "ثنائي اللغة وجاهز للمتاجر",
+    "blog.article.horse-riding-booking-app-egypt-jawad.section.bilingual-native.text":
+      "التطبيق ثنائي اللغة بالكامل بالعربية والإنجليزية مع اتجاه من اليمين إلى اليسار وتبديل اللغة داخل التطبيق. ويشمل تسجيل الدخول رمز OTP وحسابات Apple و Google، وتتولى Firebase الإشعارات. وجهزنا الإصدارات الأصلية للمتجرين، بما فيها الروابط المباشرة ومخططات الروابط ومسار مراجعة App Store.",
+    "blog.article.ecommerce-logistics-backend-elnasser.title":
+      "خلفية تجارة إلكترونية ولوجستيات لمجموعة تجزئة: محرك الناصر",
+    "blog.article.ecommerce-logistics-backend-elnasser.deck":
+      "كيف تخدم خلفية Laravel متجرا إلكترونيا وثلاثة تطبيقات موبايل بفئات غير محدودة العمق ومحرك لرسوم التوصيل ورواتب المندوبين ومستويات ولاء وتسجيل دخول برمز الهاتف.",
+    "blog.article.ecommerce-logistics-backend-elnasser.topic": "قصص المشروعات",
+    "blog.article.ecommerce-logistics-backend-elnasser.readTime": "قراءة 5 دقائق",
+    "blog.article.ecommerce-logistics-backend-elnasser.publishedAt": "ديسمبر 2026",
+    "blog.article.ecommerce-logistics-backend-elnasser.audience":
+      "قادة التجزئة واللوجستيات ومديرو التقنية",
+    "blog.article.ecommerce-logistics-backend-elnasser.question":
+      "ماذا تحتاج خلفية التجزئة عندما يعمل التوصيل والولاء والكتالوج العميق معا؟",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.0.label": "التطبيقات",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.0.value": "ويب و3 تطبيقات",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.1.label": "اللوجستيات",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.1.value": "رسوم ورواتب",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.2.label": "الكتالوج",
+    "blog.article.ecommerce-logistics-backend-elnasser.signal.2.value": "عمق غير محدود",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.the-system.title":
+      "خلفية واحدة خلف أربع واجهات",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.the-system.text":
+      "تشغل خلفية الناصر موقع تجارة إلكترونية وثلاثة تطبيقات موبايل مختلفة للمستخدمين والتجار والتوصيل. وتفصل الواجهة البرمجية بين العملاء عبر ترويسات صارمة، وتستخدم رموز Bearer مع OTP، وتصدر مجموعات Postman تلقائيا بأوامر مخصصة، فيعمل كل فريق تطبيق وفق عقد موثق.",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.catalog-depth.title":
+      "كتالوج بلا حد للعمق",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.catalog-depth.text":
+      "تتجاوز كتالوجات التجزئة مستويين من الفئات بسرعة. استبدلنا الحلقات المتداخلة الثابتة بتنقل غير محدود العمق باستعلامات SQL متكررة، وخزنا الشجرة مؤقتا مع إبطال يعتمد على رقم الإصدار، وأعدنا JSON متداخلا للتطبيقات بأعماق محددة. وتشغل مجموعات الفئات التي تحددها الإدارة عروض المتجر، ويجري حذف أشجار الفئات كاملة بأمان في قوائم مهام خلفية.",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.delivery-engine.title":
+      "رسوم التوصيل ورواتب المندوبين",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.delivery-engine.text":
+      "تقدر واجهة رسوم التوصيل التكلفة من المسافة والوزن الحجمي ونوع المركبة قبل إتمام الطلب. ويحصل المندوبون الداخليون على راتب شهري مع عمولة على المهام بينما يحصل المستقلون على عمولات متغيرة، وتعرض تقارير مخصصة أداء التوصيل والمدفوعات. كما أصلحنا ظهور الطلبات التي لا تحتاج إلى مركبة.",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.loyalty-and-ops.title":
+      "الولاء والدفع والتشغيل",
+    "blog.article.ecommerce-logistics-backend-elnasser.section.loyalty-and-ops.text":
+      "ينتقل العملاء بين المستويات البرونزي والفضي والذهبي، ويعرض محرك ملخص الدفع الكوبونات ونقاط الولاء لحظيا مع اختبارات PHPUnit للتحقق من الحسابات. ويستخدم التسجيل بالهاتف مسار OTP بثلاث حالات لا يصدر الرموز مبكرا. وعلى مستوى التشغيل ضبطنا Nginx للملفات الكبيرة وبنينا طريقة نشر متدفقة لنقل 1.2 جيجابايت من صور المنتجات إلى الخوادم بثبات.",
+    "blog.article.retail-brand-storefront-alnasser.title":
+      "واجهة متجر سريعة وثنائية اللغة لعلامة تجزئة بأكثر من 52 فرعا: النصر",
+    "blog.article.retail-brand-storefront-alnasser.deck":
+      "كيف بنينا واجهة النصر بـ React لمصر والكويت بالعربية والإنجليزية ومؤثرات WebGL ودرجة كاملة في أداء Lighthouse وتحسين محركات البحث.",
+    "blog.article.retail-brand-storefront-alnasser.topic": "قصص المشروعات",
+    "blog.article.retail-brand-storefront-alnasser.readTime": "قراءة 5 دقائق",
+    "blog.article.retail-brand-storefront-alnasser.publishedAt": "ديسمبر 2026",
+    "blog.article.retail-brand-storefront-alnasser.audience":
+      "قادة التجزئة والتسويق وأصحاب العلامات التجارية",
+    "blog.article.retail-brand-storefront-alnasser.question":
+      "هل يمكن أن يكون موقع العلامة غنيا بصريا ويفتح فورا على الهاتف؟",
+    "blog.article.retail-brand-storefront-alnasser.signal.0.label": "الانتشار",
+    "blog.article.retail-brand-storefront-alnasser.signal.0.value": "أكثر من 52 فرعا",
+    "blog.article.retail-brand-storefront-alnasser.signal.1.label": "الدرجة",
+    "blog.article.retail-brand-storefront-alnasser.signal.1.value": "Lighthouse 100",
+    "blog.article.retail-brand-storefront-alnasser.signal.2.label": "اللغة",
+    "blog.article.retail-brand-storefront-alnasser.signal.2.value": "عربي وإنجليزي",
+    "blog.article.retail-brand-storefront-alnasser.section.the-brand.title":
+      "واجهة لعلامة إقليمية كبيرة",
+    "blog.article.retail-brand-storefront-alnasser.section.the-brand.text":
+      "النصر علامة تجزئة تضم أكثر من 52 فرعا في مصر والكويت وأكثر من مليوني متابع عبر المنصات. وكان على الموقع الجديد أن يروي قصة العلامة ويحول الزوار إلى عملاء، وهو المرحلة الأولى من منظومة أكبر ستضيف وحدة تجارة إلكترونية كاملة ولوحة إدارة وتطبيقات موبايل.",
+    "blog.article.retail-brand-storefront-alnasser.section.performance-first.title":
+      "الأداء كمتطلب أساسي",
+    "blog.article.retail-brand-storefront-alnasser.section.performance-first.text":
+      "بنينا الواجهة من الصفر بـ React 18 و TypeScript و Vite، وتعاملنا مع السرعة كخاصية. تحمل الأقسام أسفل الصفحة عبر تقسيم الكود و Suspense، وتتجنب المكونات إعادة العرض غير الضرورية، والملفات محسنة. واخترنا مكتبة AOS الخفيفة لحركات التمرير بدلا من إطار حركة أثقل للحفاظ على حجم الحزمة وسلاسة العرض.",
+    "blog.article.retail-brand-storefront-alnasser.section.visuals-without-cost.title":
+      "مؤثرات غنية دون إبطاء الصفحة",
+    "blog.article.retail-brand-storefront-alnasser.section.visuals-without-cost.text":
+      "تمنح خلفية Three.js المخصصة الموقع عمقا، لكن سياق WebGL لا يحمل إلا بعد المحتوى الأساسي، فيظهر أكبر محتوى بسرعة. وتتبع أداة صغيرة لإدارة السمة تفضيل الزائر للوضع الفاتح أو الداكن، والنتيجة 100 في الأداء وتحسين محركات البحث في Google Lighthouse.",
+    "blog.article.retail-brand-storefront-alnasser.section.bilingual-gcc.title":
+      "مبني لجمهور العربية والإنجليزية",
+    "blog.article.retail-brand-storefront-alnasser.section.bilingual-gcc.text":
+      "الموقع معرب بالكامل بالعربية والإنجليزية مع اتجاه من اليمين إلى اليسار، وهذا مهم لعلامة تخدم مصر والكويت. ويعني هذا الأساس أن مراحل التجارة الإلكترونية والتطبيقات القادمة يمكنها إعادة استخدام نظام التصميم والمحتوى ودعم اللغات نفسه.",
+    "blog.article.ugc-influencer-marketplace-igc.title":
+      "منصة بين العلامات التجارية وصناع المحتوى: بناء IGC",
+    "blog.article.ugc-influencer-marketplace-igc.deck":
+      "كيف تربط IGC العلامات التجارية بالمؤثرين وصناع المحتوى عبر تسجيل منفصل لكل طرف وسوق قابل للبحث ومحادثات لحظية ودفع آمن وتحليلات للعائد.",
+    "blog.article.ugc-influencer-marketplace-igc.topic": "قصص المشروعات",
+    "blog.article.ugc-influencer-marketplace-igc.readTime": "قراءة 5 دقائق",
+    "blog.article.ugc-influencer-marketplace-igc.publishedAt": "ديسمبر 2026",
+    "blog.article.ugc-influencer-marketplace-igc.audience": "قادة التسويق ومؤسسو المنصات والوكالات",
+    "blog.article.ugc-influencer-marketplace-igc.question":
+      "كيف تجد العلامات صناع المحتوى المناسبين وتقيس عائد الحملة؟",
+    "blog.article.ugc-influencer-marketplace-igc.signal.0.label": "الأطراف",
+    "blog.article.ugc-influencer-marketplace-igc.signal.0.value": "علامات وصناع محتوى",
+    "blog.article.ugc-influencer-marketplace-igc.signal.1.label": "القياس",
+    "blog.article.ugc-influencer-marketplace-igc.signal.1.value": "تحليلات العائد",
+    "blog.article.ugc-influencer-marketplace-igc.signal.2.label": "التقنية",
+    "blog.article.ugc-influencer-marketplace-igc.signal.2.value": "React Router v7",
+    "blog.article.ugc-influencer-marketplace-igc.section.the-marketplace.title":
+      "جمهوران وسوق واحد",
+    "blog.article.ugc-influencer-marketplace-igc.section.the-marketplace.text":
+      "تربط IGC العلامات التجارية التي تحتاج إلى محتوى بصناع المحتوى والمؤثرين الذين ينتجونه. لكل طرف مسار تسجيل خاص مع التحقق برمز OTP، فيرى كل من العلامات وصناع المحتوى الأدوات المناسبة لدوره من الشاشة الأولى. وحولنا تصميمات Figma إلى واجهة متجاوبة وآمنة الأنواع وربطنا كل الواجهات البرمجية.",
+    "blog.article.ugc-influencer-marketplace-igc.section.discovery-and-messaging.title":
+      "الاكتشاف والمحادثة",
+    "blog.article.ugc-influencer-marketplace-igc.section.discovery-and-messaging.text":
+      "تبحث العلامات في سوق صناع المحتوى بمرشحات تفصيلية وتراسلهم لحظيا داخل المنصة. ووجود الاكتشاف والمحادثة في مكان واحد يعني أن الموجز والتفاوض والعمل المتفق عليه تبقى مترابطة بدلا من أن تتوزع بين البريد وتطبيقات المحادثة.",
+    "blog.article.ugc-influencer-marketplace-igc.section.orders-and-roi.title":
+      "الطلبات والمدفوعات والعائد",
+    "blog.article.ugc-influencer-marketplace-igc.section.orders-and-roi.text":
+      "بعد اتفاق العلامة وصانع المحتوى يتابع مسار دفع آمن وإدارة للطلبات تنفيذ العمل. وتساعد حاسبات العائد المخصصة ورسوم الأداء العلامات على تقييم نجاح الحملة، وهو السؤال الذي يجب أن تجيب عنه فرق التسويق لتستمر في الاستثمار في محتوى صناع المحتوى.",
+    "blog.article.ugc-influencer-marketplace-igc.section.architecture.title":
+      "بنية للسرعة ومحركات البحث",
+    "blog.article.ugc-influencer-marketplace-igc.section.architecture.text":
+      "بنينا IGC على React Router v7 (المعروف سابقا باسم Remix) للعرض من الخادم الذي يحسن الظهور في البحث وسرعة الظهور الأول. وتدير Zustand وسياقات React مسارات العمل المعقدة دون مكتبات حالة ثقيلة، وتتحقق Formik و Yup من نماذج التسجيل الطويلة، وتضيف Framer Motion حركات دقيقة دون التأثير على سرعة الاستجابة.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.title":
+      "موقع مؤسسي لشركة مقاولات سعودية: مداد القمم",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.deck":
+      "كيف بنينا منصة مؤسسية تفاعلية وثنائية اللغة بـ Three.js و GSAP لشركة مقاولات تعرض أعمال الهندسة المدنية والبنية التحتية في السعودية.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.topic": "قصص المشروعات",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.readTime": "قراءة 5 دقائق",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.publishedAt": "ديسمبر 2026",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.audience":
+      "شركات الإنشاءات والمقاولات ومسؤولو التسويق في السعودية",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.question":
+      "كيف تعرض شركة مقاولات حجم أعمالها على الإنترنت دون موقع بطيء؟",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.0.label": "السوق",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.0.value": "السعودية",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.1.label": "المؤثرات",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.1.value":
+      "Three.js و GSAP",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.2.label": "اللغة",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.signal.2.value": "عربي وإنجليزي",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.the-client.title":
+      "عرض أعمال هندسية كبيرة",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.the-client.text":
+      "مداد القمم شركة مقاولات في السعودية تنفذ مشروعات هندسة مدنية وبنية تحتية كبيرة. وجمهورها العملاء والشركاء الذين يقيمون من يستطيع تنفيذ الأعمال الكبرى، ويعكس الموقع توافق الشركة مع رؤية السعودية 2030. وكان على الموقع أن يبدو بثقل المشروعات التي يعرضها.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.immersive-visuals.title":
+      "مؤثرات غامرة لها هدف",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.immersive-visuals.text":
+      "بنينا أقسام واجهة مخصصة بتقنية WebGL عبر Three.js لانطباع أول قوي، واستخدمنا GSAP لحركات إظهار مع التمرير توجه الزائر عبر القدرات والمشروعات. وتخدم الحركات المحتوى بدلا من أن تنافسه، فيجد الزائر الخدمات وبيانات التواصل بسرعة.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.bilingual-saudi.title":
+      "العربية أولا للسوق السعودي",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.bilingual-saudi.text":
+      "تبديل اللغة مدمج عبر i18next مع اتجاه كامل من اليمين إلى اليسار للعربية. وبالنسبة لشركة سعودية لا يمكن أن تكون التجربة العربية أمرا ثانويا، لذلك صممت التخطيطات والخطوط والحركات لتعمل في الاتجاهين.",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.fast-delivery.title":
+      "سريع رغم المؤثرات ثلاثية الأبعاد",
+    "blog.article.contracting-company-website-saudi-medad-alqemam.section.fast-delivery.text":
+      "يحافظ التجميع عبر Vite والتحميل المؤجل وتحسين الملفات على صغر حجم الإصدار وسرعة استجابة الصفحات، وتدعم Supabase احتياجات الموقع من البيانات. والنتيجة حضور مؤسسي راق يبقى سريعا على شبكات الموبايل، حيث يراه كثير من صناع القرار أول مرة.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.title":
+      "قوائم طعام بالواقع المعزز في المتصفح: بناء عارض الأطباق والنماذج ثلاثية الأبعاد",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.deck":
+      "تطبيق ويب يعرض الأطباق والأثاث والتشريح كنماذج ثلاثية الأبعاد تفاعلية ويضعها في المكان الحقيقي بالواقع المعزز على آيفون وأندرويد دون تثبيت تطبيق.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.topic": "قصص المشروعات",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.readTime": "قراءة 5 دقائق",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.publishedAt": "ديسمبر 2026",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.audience":
+      "المطاعم ومتاجر الأثاث والعلامات التي تستكشف الواقع المعزز",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.question":
+      "هل يمكن للعميل رؤية طبق أو منتج ثلاثي الأبعاد وبالواقع المعزز دون تنزيل تطبيق؟",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.0.label": "المنصة",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.0.value": "ويب دون تثبيت",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.1.label": "الواقع المعزز",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.1.value": "iOS وأندرويد",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.2.label": "الدرجة",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.signal.2.value": "Lighthouse 100",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.the-idea.title":
+      "ثلاثي الأبعاد وواقع معزز دون تطبيق",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.the-idea.text":
+      "تريد المطاعم ومتاجر التجزئة أن يرى العميل الطبق أو المنتج قبل الطلب، لكن قليلا من العملاء سيثبتون تطبيقا لذلك. يقدم هذا المشروع نماذج تفاعلية ثلاثية الأبعاد وواقعا معززا مباشرة من صفحة ويب، فيكفي رمز QR على الطاولة أو رابط في رسالة.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.how-it-works.title": "كيف يعمل العارض",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.how-it-works.text":
+      "يتيح مكون model-viewer من Google للزائر تدوير كل نموذج وتكبيره وتحريكه وتشغيل حركاته. وللواقع المعزز يمنح التطبيق أجهزة آيفون ملف USDZ لـ AR Quick Look وأجهزة أندرويد ملف GLB لـ Scene Viewer. وضبطنا الإضاءة والظلال لتندمج النماذج بواقعية في الغرف والطاولات الحقيقية.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.catalog.title": "كتالوج سهل التحديث",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.catalog.text":
+      "تأتي المنتجات والأوصاف والقيم الغذائية من كتالوج منظم، فإضافة طبق أو منتج تعني إضافة بيانات لا بناء صفحة جديدة. ويخدم العارض نفسه نماذج الطعام والأثاث والتشريح، ما يوضح كيف يدعم بناء واحد عدة صناعات.",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.performance.title":
+      "سريع بما يكفي لقائمة طعام",
+    "blog.article.web-ar-3d-menu-viewer-dsm-ar.section.performance.text":
+      "ملفات النماذج ثلاثية الأبعاد ثقيلة بطبيعتها، لذلك حسنا ملفات GLB و USDZ والصور وربطنا مكون الويب بـ React بشكل نظيف. ويحقق الموقع درجة كاملة 100 في Google Lighthouse، وهذا مهم عندما يفتحه العميل على هاتفه وهو على الطاولة.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.title":
+      "تحديث الخلفية القديمة لمنصة عقارات عالمية: عملنا على كيميدار",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.deck":
+      "كيف ساعد عملنا على الخلفية كيميدار في نقل سنوات من كود Laravel المتشابك نحو حدود خدمات مصغرة واضحة، مع MongoDB وبوابة واجهات برمجية وزمن استجابة أسرع بنسبة 40%.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.topic": "قصص المشروعات",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.readTime": "قراءة 5 دقائق",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.publishedAt": "ديسمبر 2026",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.audience":
+      "مديرو التقنية وقادة الهندسة أصحاب الأنظمة القديمة",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.question":
+      "كيف تحدث نظاما قديما كبيرا دون كسر المنتج الذي يستخدمه الناس؟",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.0.label": "المنصة",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.0.value": "عقارات عالمية",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.1.label": "العمل",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.1.value": "إعادة هيكلة",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.2.label": "النتيجة",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.signal.2.value": "استجابة أسرع 40%",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-platform.title":
+      "منصة عقارات قائمة على الثقة",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-platform.text":
+      "أنشئت كيميدار لجعل شراء العقارات واستئجارها أكثر أمانا بعد تجربة مؤسسها مع وسيط محتال، ثم نمت لتصبح منصة عالمية تزيل الحدود وحواجز اللغة من سوق العقارات. وتضم منظومتها Kemetro و Kemmeta و Kemedar Academy، وبنيت على مدار أكثر من خمس سنوات.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.our-role.title":
+      "دورنا ضمن فريق كبير",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.our-role.text":
+      "عملنا كمطوري خلفية داخل الفريق الهندسي الكبير لكيميدار مع التركيز على جانب Laravel. وكانت المهمة التحديث: أخذ كود نما على مدار خمس سنوات، وفصل الأجزاء المتشابكة، وترك الفريق مع قاعدة كود يستطيع تعديلها بأمان.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-refactor.title":
+      "إعادة الهيكلة دون إيقاف المنتج",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-refactor.text":
+      "جعلت الأجزاء شديدة التشابك تعديل النظام أو توسيعه صعبا دون كسر خصائص قائمة. فككنا نقاط الاختناق الحرجة، ونقلنا المنطق خلف حدود واضحة قائمة على الخدمات المصغرة، وحسنا انتقال البيانات بين نواة Laravel و MongoDB. فقل الدين التقني وأصبحت البنية أكثر ثباتا وقابلية للصيانة لكل من يعمل عليها.",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-architecture.title":
+      "البنية الناتجة",
+    "blog.article.real-estate-platform-legacy-refactor-kemedar.section.the-architecture.text":
+      "تعمل المنصة بخدمات مصغرة لقابلية التوسع، و MongoDB لبيانات العقارات الكبيرة والمعقدة، وبوابة واجهات برمجية مع مصادقة JWT، ونشر في حاويات عبر Docker و Nginx. وحققت هذه التغييرات معا تحسنا بنسبة 40% في زمن الاستجابة العام.",
+    "blog.article.sports-fan-community-platform-fanzvar.title":
+      "منصة مجتمع لمشجعي كرة القدم: المسابقات والمقاطع والمحادثة المباشرة في فانزفار",
+    "blog.article.sports-fan-community-platform-fanzvar.deck":
+      "كيف بنينا وحدة المسابقات والمقاطع القصيرة والمحادثة اللحظية والواجهات البرمجية الآمنة ولوحة إدارة Filament كاملة لمنصة مشجعين متعددة اللغات.",
+    "blog.article.sports-fan-community-platform-fanzvar.topic": "قصص المشروعات",
+    "blog.article.sports-fan-community-platform-fanzvar.readTime": "قراءة 5 دقائق",
+    "blog.article.sports-fan-community-platform-fanzvar.publishedAt": "ديسمبر 2026",
+    "blog.article.sports-fan-community-platform-fanzvar.audience":
+      "مؤسسو المجتمعات والإعلام والمؤسسات الرياضية",
+    "blog.article.sports-fan-community-platform-fanzvar.question":
+      "ماذا تحتاج منصة المشجعين لإبقاء مجتمع متعدد اللغات نشطا لحظيا؟",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.0.label": "الجمهور",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.0.value": "مشجعو كرة القدم",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.1.label": "لحظي",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.1.value": "Laravel Reverb",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.2.label": "الإدارة",
+    "blog.article.sports-fan-community-platform-fanzvar.signal.2.value": "Filament",
+    "blog.article.sports-fan-community-platform-fanzvar.section.the-platform.title":
+      "مكان للمشجعين",
+    "blog.article.sports-fan-community-platform-fanzvar.section.the-platform.text":
+      "فانزفار منصة لمشجعي الرياضة محليا وإقليميا وعالميا مع تركيز خاص على مشجعي كرة القدم من أندية ومنتخبات مختلفة. تجمع خصائص التواصل والترفيه والخدمات في مكان واحد، بتطبيق Flutter فوق خلفية Laravel.",
+    "blog.article.sports-fan-community-platform-fanzvar.section.what-we-built.title":
+      "المسابقات والمقاطع والمحادثة",
+    "blog.article.sports-fan-community-platform-fanzvar.section.what-we-built.text":
+      "طورنا الخصائص الأساسية التي تعيد المشجعين إلى المنصة: وحدة المسابقات، والمقاطع القصيرة لمشاركة الوسائط، ونظام المحادثة اللحظية. وتعمل المحادثة والإشعارات على Laravel Reverb و WebSockets لتصل الرسائل فورا عبر المناطق، ويتلقى المستخدمون والإدارة إشعارات بالأحداث التي تهمهم.",
+    "blog.article.sports-fan-community-platform-fanzvar.section.admin-and-security.title":
+      "تحكم إداري وواجهات آمنة",
+    "blog.article.sports-fan-community-platform-fanzvar.section.admin-and-security.text":
+      "بنينا لوحة الإدارة كاملة في Filament ليدير الفريق المحتوى والمستخدمين والخصائص دون مساعدة المطورين، وأمنا الوصول إلى الواجهات البرمجية بمصادقة JWT لتطبيق الموبايل.",
+    "blog.article.sports-fan-community-platform-fanzvar.section.multilingual.title":
+      "تعدد لغات دون ارتباك",
+    "blog.article.sports-fan-community-platform-fanzvar.section.multilingual.text":
+      "محتوى فانزفار متاح بالعربية والعبرية والإنجليزية. وكان الحفاظ على سهولة الاستخدام تحديا كبيرا، لذلك بنينا تبديلا ديناميكيا للغة مع تعريب يشمل التطبيق ولوحة الإدارة، ووحدنا التعامل مع الوقت بناء على موقع المستخدم ووقت الخادم.",
+    "blog.article.contractor-consultant-management-system-kenz.title":
+      "نظام إدارة للمقاولين والاستشاريين: كيف بنينا كنز",
+    "blog.article.contractor-consultant-management-system-kenz.deck":
+      "الفرق والمشروعات والمحادثة اللحظية والتذاكر والحضور بالموقع الجغرافي وتتبع المديونيات في نظام Laravel و Filament واحد متعدد اللغات لعمليات المقاولات.",
+    "blog.article.contractor-consultant-management-system-kenz.topic": "قصص المشروعات",
+    "blog.article.contractor-consultant-management-system-kenz.readTime": "قراءة 5 دقائق",
+    "blog.article.contractor-consultant-management-system-kenz.publishedAt": "ديسمبر 2026",
+    "blog.article.contractor-consultant-management-system-kenz.audience":
+      "المقاولون والاستشاريون ومديرو المشروعات",
+    "blog.article.contractor-consultant-management-system-kenz.question":
+      "كيف تحتفظ فرق المقاولات بالأشخاص والمشروعات والحضور والأموال في مكان واحد؟",
+    "blog.article.contractor-consultant-management-system-kenz.signal.0.label": "المستخدمون",
+    "blog.article.contractor-consultant-management-system-kenz.signal.0.value": "أدوار متعددة",
+    "blog.article.contractor-consultant-management-system-kenz.signal.1.label": "الميدان",
+    "blog.article.contractor-consultant-management-system-kenz.signal.1.value": "حضور بالموقع",
+    "blog.article.contractor-consultant-management-system-kenz.signal.2.label": "اللغة",
+    "blog.article.contractor-consultant-management-system-kenz.signal.2.value":
+      "عربي وعبري وإنجليزي",
+    "blog.article.contractor-consultant-management-system-kenz.section.the-problem.title":
+      "عمليات موزعة على أدوات كثيرة",
+    "blog.article.contractor-consultant-management-system-kenz.section.the-problem.text":
+      "تدير شركات المقاولات والاستشارات أشخاصا في مواقع كثيرة ومحادثات مشروعات وحضورا ميدانيا ومبالغ مستحقة بين الأطراف. وعندما تتوزع هذه الأمور بين جداول ومجموعات محادثة منفصلة يفقد المديرون معرفة من أين وما المتبقي. ويجمعها كنز في نظام واحد مصمم للتحكم التشغيلي على نطاق واسع.",
+    "blog.article.contractor-consultant-management-system-kenz.section.people-and-projects.title":
+      "الأشخاص والمشروعات والمحادثة",
+    "blog.article.contractor-consultant-management-system-kenz.section.people-and-projects.text":
+      "يسند للموظفين أدوار ومشروعات، ويجب الموافقة على المستخدمين الجدد قبل دخولهم. ولكل مشروع محادثة لحظية مبنية على Laravel Reverb و WebSockets، ويسجل نظام التذاكر استفسارات المشروع ومشكلاته لتتابع حتى الحل بدلا من أن تضيع بين الرسائل.",
+    "blog.article.contractor-consultant-management-system-kenz.section.attendance-and-money.title":
+      "الحضور في الميدان والمبالغ المستحقة",
+    "blog.article.contractor-consultant-management-system-kenz.section.attendance-and-money.text":
+      "يسجل العاملون في الميدان حضورهم بالموقع الجغرافي، وتدار الورديات داخل النظام مع توحيد التعامل مع الوقت ليبقى الحضور دقيقا عبر المناطق. وتتابع وحدة المديونيات المدفوعات والأرصدة عبر المستخدمين والمشروعات، فيرى المديرون صورة محدثة لما هو مستحق.",
+    "blog.article.contractor-consultant-management-system-kenz.section.built-for-scale.title":
+      "بنية واحدة وثلاث لغات",
+    "blog.article.contractor-consultant-management-system-kenz.section.built-for-scale.text":
+      "صممنا البنية الكاملة، من هيكل قاعدة البيانات وأدوار المستخدمين إلى خصائص تعدد اللغات والتحديث اللحظي. ولوحة الإدارة مبنية بـ Filament و Livewire، ويتبدل المحتوى والواجهات بين العربية والعبرية والإنجليزية في أقسام المستخدمين والإدارة.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.title":
+      "منصة تعليم إلكتروني بحصص Zoom مباشرة: بناء إديو تشين",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.deck":
+      "أدوار للإدارة والمنظمين والمعلمين والطلاب، ولوحة للمعلم للدورات والتقييم، وحصص مباشرة عبر Zoom، وتقارير مالية في منصة Laravel واحدة.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.topic": "قصص المشروعات",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.readTime": "قراءة 5 دقائق",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.publishedAt": "ديسمبر 2026",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.audience":
+      "شركات التعليم ومقدمو التدريب والأكاديميات",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.question":
+      "ماذا تحتاج الأكاديمية لإدارة الدورات والحصص المباشرة والمدفوعات في مكان واحد؟",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.0.label": "الأدوار",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.0.value": "4 بصلاحيات",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.1.label": "الحصص",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.1.value": "Zoom مباشر ومسجل",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.2.label": "الإدارة",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.signal.2.value": "تقارير مالية",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.the-platform.title":
+      "منصة واحدة للأكاديمية كلها",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.the-platform.text":
+      "تدعم إديو تشين من يديرون الأكاديمية الإلكترونية ومن يستخدمونها: الإدارة والمنظمين والمعلمين والطلاب، ولكل منهم صلاحيات قابلة للتخصيص. ويحصل الطالب على تجربة مركزة بلوحة ودليل دورات وواجبات ودرجات وإعدادات، بينما يعمل الفريق في لوحاته الخاصة.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.teaching-tools.title":
+      "أدوات يستخدمها المعلمون فعلا",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.teaching-tools.text":
+      "تتيح لوحة المعلم إنشاء الدورات وإدارتها ومتابعة الواجبات وتقييم الأعمال في مكان واحد. ويقلل جمع هذه المهام معا الجداول والرسائل التي تحيط عادة بالتدريس الإلكتروني.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.live-sessions.title":
+      "حصص مباشرة وجلسات مسجلة",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.live-sessions.text":
+      "دمجنا واجهة Zoom البرمجية ليدير المعلمون الحصص المباشرة من المنصة، وبنينا دعما لرفع الفيديوهات المسجلة الكبيرة للطلاب الذين يتعلمون في أوقاتهم الخاصة.",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.admin-and-finance.title":
+      "التقارير والمالية للجهة المشغلة",
+    "blog.article.elearning-platform-zoom-integration-edu-chain.section.admin-and-finance.text":
+      "ترى الإدارة التقارير وتدير تذاكر الدعم وتتابع الرسوم المالية، مع تحسين الأداء للتحديثات اللحظية. والنتيجة منصة تغطي التدريس وتقديم الحصص والجانب التجاري لإدارة الدورات.",
+    "blog.article.saudi-logistics-website-forsa.title":
+      "موقع ثنائي اللغة لشركة نقل بري سعودية: فرصة للخدمات اللوجستية",
+    "blog.article.saudi-logistics-website-forsa.deck":
+      "كيف قدمنا فرصة كشريك نقل واضح للشركات السعودية، بمسار من الطلب إلى التوصيل، وبالعربية والإنجليزية، ومحتوى لكل صناعة تخدمها.",
+    "blog.article.saudi-logistics-website-forsa.topic": "قصص المشروعات",
+    "blog.article.saudi-logistics-website-forsa.readTime": "قراءة 5 دقائق",
+    "blog.article.saudi-logistics-website-forsa.publishedAt": "ديسمبر 2026",
+    "blog.article.saudi-logistics-website-forsa.audience":
+      "شركات اللوجستيات والنقل في السعودية والخليج",
+    "blog.article.saudi-logistics-website-forsa.question":
+      "كيف تحول شركة الشحن زيارة الموقع إلى طلب نقل؟",
+    "blog.article.saudi-logistics-website-forsa.signal.0.label": "السوق",
+    "blog.article.saudi-logistics-website-forsa.signal.0.value": "السعودية",
+    "blog.article.saudi-logistics-website-forsa.signal.1.label": "الرحلة",
+    "blog.article.saudi-logistics-website-forsa.signal.1.value": "من الطلب إلى التوصيل",
+    "blog.article.saudi-logistics-website-forsa.signal.2.label": "اللغة",
+    "blog.article.saudi-logistics-website-forsa.signal.2.value": "عربي وإنجليزي",
+    "blog.article.saudi-logistics-website-forsa.section.positioning.title":
+      "رسالة واضحة للشركات السعودية",
+    "blog.article.saudi-logistics-website-forsa.section.positioning.text":
+      "تربط فرصة الشركات التي تحتاج إلى نقل بري موثوق بالسائقين وشركات النقل. ويقدم الموقع فرصة كشريك نقل واضح، برسالة مباشرة تنقل الزائر من فهم الخدمة إلى تقديم الطلب.",
+    "blog.article.saudi-logistics-website-forsa.section.the-journey.title": "مبني حول الطلب",
+    "blog.article.saudi-logistics-website-forsa.section.the-journey.text":
+      "بدلا من ملف تعريفي عام يتبع الموقع تسلسل العميل الحقيقي: وصف الشحنة، ثم الربط بالسائق أو شركة النقل المناسبة، ثم تنسيق التوصيل بأقل تعقيد. ويشير كل قسم إلى هذه الخطوة التالية.",
+    "blog.article.saudi-logistics-website-forsa.section.bilingual-theme.title":
+      "عربي وإنجليزي وفاتح وداكن",
+    "blog.article.saudi-logistics-website-forsa.section.bilingual-theme.text":
+      "صممت التجربة لجمهور العربية والإنجليزية، ويدعم نظام السمات العرض الفاتح والداكن مع الحفاظ على هوية فرصة البرتقالية والكحلية في الحالتين.",
+    "blog.article.saudi-logistics-website-forsa.section.industries.title": "محتوى لكل صناعة",
+    "blog.article.saudi-logistics-website-forsa.section.industries.text":
+      "يغطي نظام محتوى مرن الإنشاءات والتصنيع والتجزئة والتوزيع والعمليات الصناعية والفرق التجارية والموردين، فتخاطب فرصة احتياجات كل جمهور وتضيف قطاعات جديدة دون إعادة تصميم الموقع.",
+    "blog.article.multi-business-group-website-inomhub.title":
+      "موقع واحد لمجموعة شركات: كيف بنينا إينوم هب",
+    "blog.article.multi-business-group-website-inomhub.deck":
+      "موقع مؤسسي متجاوب ومتعدد اللغات لشركة أم تجمع عدة أنشطة، صممناه وبنيناه ونشرناه واستضفناه بالكامل، بما في ذلك البريد الإلكتروني.",
+    "blog.article.multi-business-group-website-inomhub.topic": "قصص المشروعات",
+    "blog.article.multi-business-group-website-inomhub.readTime": "قراءة 5 دقائق",
+    "blog.article.multi-business-group-website-inomhub.publishedAt": "ديسمبر 2026",
+    "blog.article.multi-business-group-website-inomhub.audience":
+      "الشركات القابضة ومجموعات الأعمال",
+    "blog.article.multi-business-group-website-inomhub.question":
+      "كيف تقدم مجموعة شركات علامة واحدة واضحة على الإنترنت؟",
+    "blog.article.multi-business-group-website-inomhub.signal.0.label": "العميل",
+    "blog.article.multi-business-group-website-inomhub.signal.0.value": "مجموعة أعمال",
+    "blog.article.multi-business-group-website-inomhub.signal.1.label": "النطاق",
+    "blog.article.multi-business-group-website-inomhub.signal.1.value": "من التصميم إلى الاستضافة",
+    "blog.article.multi-business-group-website-inomhub.signal.2.label": "اللغة",
+    "blog.article.multi-business-group-website-inomhub.signal.2.value": "متعدد اللغات",
+    "blog.article.multi-business-group-website-inomhub.section.the-brief.title":
+      "أنشطة كثيرة وعلامة واحدة",
+    "blog.article.multi-business-group-website-inomhub.section.the-brief.text":
+      "تجمع إينوم هب عدة أنشطة تحت هيكل موحد. وكان على موقعها أن يشرح رؤية المجموعة وخدماتها بوضوح لأصحاب المصلحة والشركاء والعملاء، وأن يمنح كل نشاط مكانه داخل العلامة الأكبر.",
+    "blog.article.multi-business-group-website-inomhub.section.end-to-end.title":
+      "مسؤولون من التصميم إلى النشر",
+    "blog.article.multi-business-group-website-inomhub.section.end-to-end.text":
+      "تولينا المشروع كاملا: تصميم الواجهة وتجربة المستخدم والتطوير والنشر وإعداد البنية التحتية بما فيها خادم البريد. ووجود فريق واحد لكل الطبقات يعني تسليمات أقل وموقعا أطلق دون فجوات بين التصميم والاستضافة.",
+    "blog.article.multi-business-group-website-inomhub.section.lightweight-build.title":
+      "بناء خفيف ومتجاوب",
+    "blog.article.multi-business-group-website-inomhub.section.lightweight-build.text":
+      "اخترنا PHP و Bootstrap مع حركات AOS، ما يبقي الموقع سريعا وسهل الاستضافة والصيانة. والتخطيط متجاوب على الهواتف والأجهزة اللوحية وأجهزة الكمبيوتر.",
+    "blog.article.multi-business-group-website-inomhub.section.multilingual.title":
+      "مسارات متعددة اللغات بشكل صحيح",
+    "blog.article.multi-business-group-website-inomhub.section.multilingual.text":
+      "كان تعدد اللغات ضروريا، لذلك نفذنا التعريب مع مسارات متعددة اللغات مضبوطة على الخادم إلى جانب إعداد البريد، للحفاظ على بنية نظيفة ونشر سلس.",
     "blog.article.ecommerce-website-design-egypt.title":
       "تصميم مواقع التجارة الإلكترونية في مصر: خطط للعمليات قبل الصفحات",
     "blog.article.ecommerce-website-design-egypt.deck":

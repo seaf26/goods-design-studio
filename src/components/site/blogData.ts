@@ -12,7 +12,14 @@ import {
 } from "lucide-react";
 
 export type BlogTopic =
-  "ERP" | "Inventory" | "Warehouse" | "Accounting" | "POS" | "Automation" | "Telephony";
+  | "ERP"
+  | "Inventory"
+  | "Warehouse"
+  | "Accounting"
+  | "POS"
+  | "Automation"
+  | "Telephony"
+  | "Projects";
 
 export type BlogArticle = {
   slug: string;
@@ -34,6 +41,537 @@ export type BlogArticle = {
 };
 
 export const blogArticles: BlogArticle[] = [
+  {
+    slug: "multi-vendor-delivery-platform-wikifood",
+    title: "Building a multi-vendor commerce and delivery backend: the WikiFood story",
+    deck: "How one Laravel backend runs a multi-vendor web store and three mobile apps for vendors, customers, and delivery teams across food, grocery, pharmacy, and parcels.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Marketplace founders, operations and product teams",
+    operatingQuestion:
+      "How do you keep orders, stock, vendors, and drivers consistent across four apps?",
+    directAnswer: {
+      en: "WikiFood runs a multi-vendor e-commerce web app and three mobile apps (vendor, customer, and delivery) on one Laravel 10 backend. Orders, sub-orders, stock, POS, wallets, promotions, and delivery status all live in a single API, so every app works from the same records.",
+      ar: "تشغل ويكي فود متجرا إلكترونيا متعدد التجار وثلاثة تطبيقات موبايل (للتاجر والعميل والتوصيل) على خلفية Laravel 10 واحدة. الطلبات والطلبات الفرعية والمخزون ونقاط البيع والمحافظ والعروض وحالة التوصيل كلها في واجهة برمجية واحدة، فتعمل كل التطبيقات من السجلات نفسها.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "WikiFood case study",
+          ar: "دراسة حالة ويكي فود",
+        },
+        href: "/work/wikifood-commerce-delivery-backend",
+      },
+    ],
+    visual: "operations-board",
+    icon: ShoppingCart,
+    detailSections: [
+      "the-platform",
+      "orders-and-stock",
+      "catalog-and-imports",
+      "payments-and-growth",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Apps", value: "Web and 3 mobile" },
+      { label: "Core", value: "Laravel 10 API" },
+      { label: "Scope", value: "Orders to payouts" },
+    ],
+  },
+  {
+    slug: "online-printing-delivery-platform-printout",
+    title: "An online printing and delivery platform: how we built the Printout backend",
+    deck: "Custom print ordering with live pricing, PDF validation, Paymob payments, vendor production, and delivery tracking, all served by one Laravel REST API.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Founders of on-demand service platforms, product and engineering leads",
+    operatingQuestion:
+      "How do you price and produce a custom print order that a customer uploads from their phone?",
+    directAnswer: {
+      en: "Printout connects customers, admins, print vendors, and delivery drivers through separate API modules on one Laravel 10 backend. It prices custom print jobs from paper, size, pages, and materials, validates uploaded PDFs safely, takes Paymob or cash payments, and tracks each order from production to delivery.",
+      ar: "تربط برينت أوت العملاء والإدارة والمطابع ومندوبي التوصيل عبر وحدات برمجية منفصلة على خلفية Laravel 10 واحدة. تسعر أعمال الطباعة المخصصة حسب الورق والمقاس والصفحات والخامات، وتتحقق من ملفات PDF المرفوعة بأمان، وتقبل الدفع عبر Paymob أو نقدا، وتتابع كل طلب من التنفيذ إلى التوصيل.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Printout case study",
+          ar: "دراسة حالة برينت أوت",
+        },
+        href: "/work/printout-laravel-rest-api",
+      },
+    ],
+    visual: "operations-board",
+    icon: Boxes,
+    detailSections: [
+      "the-platform",
+      "pricing-and-files",
+      "payments-and-lifecycle",
+      "delivery-and-reporting",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Users", value: "4 app modules" },
+      { label: "Pricing", value: "Dynamic per job" },
+      { label: "Outcome", value: "Tracked delivery" },
+    ],
+  },
+  {
+    slug: "ai-event-photography-platform-taggz",
+    title: "AI face matching for event photos: building the Taggz platform",
+    deck: "A Laravel API, a Next.js dashboard, and an App Store app that let attendees find every event photo they appear in, with large-scale uploads, subscriptions, and moderation.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Product founders, event and photography businesses",
+    operatingQuestion: "How do thousands of event photos reach the right attendees automatically?",
+    directAnswer: {
+      en: "Taggz lets event hosts upload large photo sets and uses AI face matching so each attendee sees the photos they appear in. It runs on a Laravel 13 API and a Next.js 16 dashboard, with resumable uploads, event roles, Stripe and Paymob billing, moderation, and analytics.",
+      ar: "تتيح تاجز لمنظمي الفعاليات رفع مجموعات كبيرة من الصور وتستخدم مطابقة الوجوه بالذكاء الاصطناعي ليرى كل حاضر الصور التي ظهر فيها. تعمل على واجهة Laravel 13 ولوحة تحكم Next.js 16، مع رفع قابل للاستئناف وأدوار للفعالية وفوترة عبر Stripe و Paymob ومراجعة للمحتوى وتحليلات.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Taggz case study",
+          ar: "دراسة حالة تاجز",
+        },
+        href: "/work/taggz-ai-event-photography-platform",
+      },
+    ],
+    visual: "operations-board",
+    icon: Boxes,
+    detailSections: ["the-product", "uploads-at-scale", "roles-and-billing", "dashboard-and-ops"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Core", value: "AI face matching" },
+      { label: "Uploads", value: "Resumable, at scale" },
+      { label: "Apps", value: "API, dashboard, iOS" },
+    ],
+  },
+  {
+    slug: "horse-riding-booking-app-egypt-jawad",
+    title: "A booking marketplace app for horse riding in Egypt: the JAWAD story",
+    deck: "A bilingual React Native app for iOS and Android that connects riders with stables, horses, events, riding schools, and photographers, with role-based tools for each business.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Marketplace founders, tourism and leisure businesses",
+    operatingQuestion:
+      "How do you let riders book stables, events, and photographers in one checkout?",
+    directAnswer: {
+      en: "JAWAD is a React Native booking marketplace for horse riding experiences in Egypt. Riders browse verified stables, horses, events, schools, and photographers and book through one guided checkout with coupons and online payment, while stable owners, schools, and photographers manage their own listings and bookings.",
+      ar: "جواد منصة حجز مبنية بـ React Native لتجارب ركوب الخيل في مصر. يتصفح المستخدمون الإسطبلات والخيول والفعاليات والمدارس والمصورين الموثقين ويحجزون عبر عملية دفع واحدة موجهة بكوبونات ودفع إلكتروني، بينما يدير أصحاب الإسطبلات والمدارس والمصورون قوائمهم وحجوزاتهم بأنفسهم.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "JAWAD case study",
+          ar: "دراسة حالة جواد",
+        },
+        href: "/work/jawad-horse-riding-booking-platform",
+      },
+    ],
+    visual: "operations-board",
+    icon: Boxes,
+    detailSections: [
+      "the-marketplace",
+      "booking-and-checkout",
+      "business-tools",
+      "bilingual-native",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Platforms", value: "iOS and Android" },
+      { label: "Roles", value: "4 user types" },
+      { label: "Language", value: "Arabic and English" },
+    ],
+  },
+  {
+    slug: "ecommerce-logistics-backend-elnasser",
+    title: "An e-commerce and logistics backend for a retail group: the Elnasser engine",
+    deck: "How a Laravel backend serves a storefront and three mobile apps with unlimited category depth, a delivery fee engine, driver payroll, loyalty tiers, and phone OTP sign-in.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Retail and logistics leaders, CTOs",
+    operatingQuestion:
+      "What does a retail backend need when delivery, loyalty, and a deep catalog all run together?",
+    directAnswer: {
+      en: "The Elnasser backend is a Laravel e-commerce and logistics engine that powers a website and three mobile apps for users, vendors, and delivery. It supports unlimited category depth with recursive SQL, a delivery fee engine based on distance and volumetric weight, payroll for salaried and freelance drivers, Bronze, Silver, and Gold loyalty tiers, and phone OTP onboarding.",
+      ar: "خلفية الناصر محرك تجارة إلكترونية ولوجستيات مبني على Laravel يشغل موقعا وثلاثة تطبيقات موبايل للمستخدمين والتجار والتوصيل. يدعم فئات غير محدودة العمق باستعلامات SQL متكررة، ومحركا لرسوم التوصيل حسب المسافة والوزن الحجمي، ورواتب للمندوبين الثابتين والمستقلين، ومستويات ولاء برونزية وفضية وذهبية، وتسجيلا برمز OTP على الهاتف.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Elnasser case study",
+          ar: "دراسة حالة الناصر",
+        },
+        href: "/work/elnasser-backend-dashboard",
+      },
+    ],
+    visual: "warehouse-flow",
+    icon: Truck,
+    detailSections: ["the-system", "catalog-depth", "delivery-engine", "loyalty-and-ops"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Apps", value: "Web and 3 mobile" },
+      { label: "Logistics", value: "Fees and payroll" },
+      { label: "Catalog", value: "Unlimited depth" },
+    ],
+  },
+  {
+    slug: "retail-brand-storefront-alnasser",
+    title: "A fast bilingual storefront for a retail brand with 52 branches: Al Nasser",
+    deck: "How we built Al Nasser's React storefront for Egypt and Kuwait with Arabic and English, WebGL visuals, and a perfect Lighthouse performance and SEO score.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Retail and marketing leaders, brand owners",
+    operatingQuestion: "Can a brand site be visually rich and still load instantly on a phone?",
+    directAnswer: {
+      en: "Al Nasser's storefront is a React 18 and TypeScript landing site for a retail brand with more than 52 branches in Egypt and Kuwait. It combines Arabic and English with full right-to-left support, a lightweight Three.js background, and careful code splitting, and it scores 100 for performance and SEO in Google Lighthouse.",
+      ar: "واجهة النصر موقع مبني بـ React 18 و TypeScript لعلامة تجزئة تضم أكثر من 52 فرعا في مصر والكويت. يجمع العربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار، وخلفية Three.js خفيفة، وتقسيما دقيقا للكود، ويحقق 100 في الأداء وتحسين محركات البحث في Google Lighthouse.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Al Nasser case study",
+          ar: "دراسة حالة النصر",
+        },
+        href: "/work/alnasser-ecommerce",
+      },
+    ],
+    visual: "operations-board",
+    icon: ShoppingCart,
+    detailSections: ["the-brand", "performance-first", "visuals-without-cost", "bilingual-gcc"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Reach", value: "52+ branches" },
+      { label: "Score", value: "Lighthouse 100" },
+      { label: "Language", value: "Arabic and English" },
+    ],
+  },
+  {
+    slug: "ugc-influencer-marketplace-igc",
+    title: "A two-sided marketplace for brands and UGC creators: building IGC",
+    deck: "How IGC connects brands with influencers and UGC creators through dual onboarding, a searchable marketplace, real-time messaging, secure checkout, and ROI analytics.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Marketing leaders, marketplace and agency founders",
+    operatingQuestion:
+      "How do brands find the right creators and measure what a campaign returned?",
+    directAnswer: {
+      en: "IGC is a two-sided marketplace where brands find and hire influencers and UGC creators. Built with React Router v7 and TypeScript, it has separate onboarding for brands and creators with OTP verification, a filterable creator marketplace with real-time messaging, secure checkout and order management, and ROI calculators with performance charts.",
+      ar: "IGC سوق ذو طرفين تجد فيه العلامات التجارية المؤثرين وصناع المحتوى وتتعاقد معهم. بنيت بـ React Router v7 و TypeScript، وفيها تسجيل منفصل للعلامات وصناع المحتوى مع التحقق برمز OTP، وسوق لصناع المحتوى قابل للتصفية مع محادثات لحظية، ودفع آمن وإدارة للطلبات، وحاسبات للعائد مع رسوم أداء.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "IGC case study",
+          ar: "دراسة حالة IGC",
+        },
+        href: "/work/igc-influencer-ugc-platform",
+      },
+    ],
+    visual: "finance-close",
+    icon: LineChart,
+    detailSections: [
+      "the-marketplace",
+      "discovery-and-messaging",
+      "orders-and-roi",
+      "architecture",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Sides", value: "Brands and creators" },
+      { label: "Measure", value: "ROI analytics" },
+      { label: "Stack", value: "React Router v7" },
+    ],
+  },
+  {
+    slug: "contracting-company-website-saudi-medad-alqemam",
+    title: "A corporate website for a Saudi contracting company: Medad Al Qemam",
+    deck: "How we built an interactive, bilingual corporate platform with Three.js and GSAP for a contracting company presenting civil engineering and infrastructure work in Saudi Arabia.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Construction and contracting companies, marketing leads in Saudi Arabia",
+    operatingQuestion:
+      "How does a contracting company show the scale of its work online without a slow site?",
+    directAnswer: {
+      en: "Medad Al Qemam's website is a React 18 and TypeScript corporate platform for a contracting company in Saudi Arabia. It uses Three.js hero scenes and GSAP scroll animations to present civil engineering and infrastructure projects, with Arabic and English and full right-to-left support, while lazy loading and asset optimization keep it fast.",
+      ar: "موقع مداد القمم منصة مؤسسية مبنية بـ React 18 و TypeScript لشركة مقاولات في السعودية. يستخدم مشاهد Three.js في الواجهة وحركات تمرير GSAP لعرض مشروعات الهندسة المدنية والبنية التحتية، بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار، بينما يحافظ التحميل المؤجل وتحسين الملفات على سرعته.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Medad Al Qemam case study",
+          ar: "دراسة حالة مداد القمم",
+        },
+        href: "/work/medad-alqemam",
+      },
+    ],
+    visual: "operations-board",
+    icon: LineChart,
+    detailSections: ["the-client", "immersive-visuals", "bilingual-saudi", "fast-delivery"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Market", value: "Saudi Arabia" },
+      { label: "Visuals", value: "Three.js and GSAP" },
+      { label: "Language", value: "Arabic and English" },
+    ],
+  },
+  {
+    slug: "web-ar-3d-menu-viewer-dsm-ar",
+    title: "Augmented reality menus in the browser: building the AR Dish & 3D Model Visualizer",
+    deck: "A web app that shows dishes, furniture, and anatomy as interactive 3D models and places them in the real world with AR on iPhone and Android, with no app to install.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Restaurants, furniture retailers, and brands exploring AR",
+    operatingQuestion:
+      "Can customers see a dish or product in 3D and AR without downloading an app?",
+    directAnswer: {
+      en: "The AR Dish & 3D Model Visualizer runs in the browser: customers rotate and zoom 3D models of dishes, furniture, or anatomy, then place them in their space with Apple AR Quick Look on iPhone or Google Scene Viewer on Android. Built with React 18 and TypeScript, it scores 100 in Google Lighthouse.",
+      ar: "يعمل عارض الأطباق والنماذج ثلاثية الأبعاد في المتصفح: يدير العميل نماذج الأطباق أو الأثاث أو التشريح ويكبرها، ثم يضعها في مكانه عبر AR Quick Look على آيفون أو Scene Viewer على أندرويد. بني بـ React 18 و TypeScript ويحقق 100 في Google Lighthouse.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "AR Dish Visualizer case study",
+          ar: "دراسة حالة عارض الأطباق بالواقع المعزز",
+        },
+        href: "/work/ar-dish-visuals",
+      },
+    ],
+    visual: "inventory-exceptions",
+    icon: Boxes,
+    detailSections: ["the-idea", "how-it-works", "catalog", "performance"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Platform", value: "Web, no install" },
+      { label: "AR", value: "iOS and Android" },
+      { label: "Score", value: "Lighthouse 100" },
+    ],
+  },
+  {
+    slug: "real-estate-platform-legacy-refactor-kemedar",
+    title: "Modernizing a global real estate platform's legacy backend: our work on Kemedar",
+    deck: "How our backend work helped Kemedar move years of entangled Laravel code toward clean microservice boundaries, with MongoDB, an API gateway, and a 40% faster response time.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "CTOs and engineering leads with aging codebases",
+    operatingQuestion:
+      "How do you modernize a large legacy codebase without breaking the product people use?",
+    directAnswer: {
+      en: "Kemedar is a global real estate platform for buying and renting property securely across borders. Working inside its large engineering team on the Laravel side, we refactored entangled legacy code into microservice-oriented boundaries and optimized data flow between Laravel and MongoDB, as part of a platform-wide effort that improved response times by 40%.",
+      ar: "كيميدار منصة عقارات عالمية لشراء العقارات واستئجارها بأمان عبر الحدود. وبالعمل داخل فريقها الهندسي الكبير على جانب Laravel، أعدنا هيكلة الكود القديم المتشابك إلى حدود قائمة على الخدمات المصغرة وحسنا تدفق البيانات بين Laravel و MongoDB، ضمن جهد على مستوى المنصة حسن زمن الاستجابة بنسبة 40%.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Kemedar case study",
+          ar: "دراسة حالة كيميدار",
+        },
+        href: "/work/kemedar-real-estate-platform",
+      },
+    ],
+    visual: "operations-board",
+    icon: LineChart,
+    detailSections: ["the-platform", "our-role", "the-refactor", "the-architecture"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Platform", value: "Global real estate" },
+      { label: "Work", value: "Legacy refactor" },
+      { label: "Result", value: "40% faster responses" },
+    ],
+  },
+  {
+    slug: "sports-fan-community-platform-fanzvar",
+    title: "A community platform for football fans: competitions, reels, and live chat on Fanzvar",
+    deck: "How we built Fanzvar's competitions module, reels, real-time chat, secure APIs, and a full Filament admin panel for a multilingual sports fan platform.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Community and media founders, sports organizations",
+    operatingQuestion:
+      "What does a fan platform need to keep a multilingual community active in real time?",
+    directAnswer: {
+      en: "Fanzvar brings social, entertainment, and services together for sports fans, especially football supporters of clubs and nations worldwide. We built its competitions module, reels for media sharing, and real-time chat on Laravel Reverb, secured its APIs with JWT, and built the full admin panel in Filament, with Arabic, Hebrew, and English content.",
+      ar: "تجمع فانزفار التواصل الاجتماعي والترفيه والخدمات لمشجعي الرياضة، وخاصة مشجعي أندية ومنتخبات كرة القدم حول العالم. بنينا وحدة المسابقات والمقاطع القصيرة لمشاركة الوسائط والمحادثة اللحظية على Laravel Reverb، وأمنا الواجهات البرمجية بـ JWT، وبنينا لوحة الإدارة كاملة في Filament، بمحتوى بالعربية والعبرية والإنجليزية.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Fanzvar case study",
+          ar: "دراسة حالة فانزفار",
+        },
+        href: "/work/fanzvar",
+      },
+    ],
+    visual: "operations-board",
+    icon: LineChart,
+    detailSections: ["the-platform", "what-we-built", "admin-and-security", "multilingual"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Audience", value: "Football fans" },
+      { label: "Real time", value: "Laravel Reverb" },
+      { label: "Admin", value: "Filament" },
+    ],
+  },
+  {
+    slug: "contractor-consultant-management-system-kenz",
+    title: "A management system for contractors and consultants: how we built Kenz",
+    deck: "Teams, projects, real-time chat, tickets, GPS attendance, and debt tracking in one multilingual Laravel and Filament system for contracting operations.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Contractors, consultants, and project managers",
+    operatingQuestion:
+      "How do contracting teams keep people, projects, attendance, and money in one place?",
+    directAnswer: {
+      en: "Kenz is a multi-role management system for contractors and consultants. Built on Laravel, Filament, and Livewire, it brings employee and project assignments, real-time project chat, ticketing, GPS-based attendance with shifts, debt and payment tracking, and user approval into one dashboard in Arabic, Hebrew, and English.",
+      ar: "كنز نظام إدارة متعدد الأدوار للمقاولين والاستشاريين. بني على Laravel و Filament و Livewire، ويجمع إسناد الموظفين للمشروعات والمحادثة اللحظية لكل مشروع والتذاكر والحضور بالموقع الجغرافي مع الورديات وتتبع المديونيات والمدفوعات والموافقة على المستخدمين في لوحة واحدة بالعربية والعبرية والإنجليزية.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Kenz case study",
+          ar: "دراسة حالة كنز",
+        },
+        href: "/work/kenz",
+      },
+    ],
+    visual: "operations-board",
+    icon: LineChart,
+    detailSections: [
+      "the-problem",
+      "people-and-projects",
+      "attendance-and-money",
+      "built-for-scale",
+    ],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Users", value: "Multi-role" },
+      { label: "Field", value: "GPS attendance" },
+      { label: "Language", value: "Arabic, Hebrew, English" },
+    ],
+  },
+  {
+    slug: "elearning-platform-zoom-integration-edu-chain",
+    title: "An eLearning platform with live Zoom classes: building Edu Chain",
+    deck: "Roles for admins, organizers, teachers, and students, a teacher panel for courses and grading, Zoom live sessions, and financial reporting in one Laravel platform.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Education businesses, training providers, and academies",
+    operatingQuestion:
+      "What does an academy need to run courses, live classes, and payments in one place?",
+    directAnswer: {
+      en: "Edu Chain is a Laravel eLearning platform with roles for admins, organizers, teachers, and students. Teachers create courses, track assignments, and grade work; live classes run through Zoom integration or recorded uploads; and admins get reports, support tickets, and financial charts.",
+      ar: "إديو تشين منصة تعليم إلكتروني مبنية على Laravel بأدوار للإدارة والمنظمين والمعلمين والطلاب. ينشئ المعلمون الدورات ويتابعون الواجبات ويقيمون الأعمال، وتعمل الحصص المباشرة عبر تكامل Zoom أو الفيديوهات المسجلة، وتحصل الإدارة على التقارير وتذاكر الدعم والرسوم المالية.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Edu Chain case study",
+          ar: "دراسة حالة إديو تشين",
+        },
+        href: "/work/edu-chain",
+      },
+    ],
+    visual: "finance-close",
+    icon: Calculator,
+    detailSections: ["the-platform", "teaching-tools", "live-sessions", "admin-and-finance"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Roles", value: "4 with permissions" },
+      { label: "Classes", value: "Zoom live and recorded" },
+      { label: "Admin", value: "Financial reports" },
+    ],
+  },
+  {
+    slug: "saudi-logistics-website-forsa",
+    title: "A bilingual website for a Saudi road freight company: Forsa Logistics",
+    deck: "How we positioned Forsa as a clear transport partner for Saudi businesses, with a request-to-delivery journey, Arabic and English, and content for every industry it serves.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Logistics and transport companies in Saudi Arabia and the Gulf",
+    operatingQuestion: "How does a freight company turn a website visit into a transport request?",
+    directAnswer: {
+      en: "Forsa Logistics' website is a bilingual Next.js and TypeScript site for a Saudi company that connects businesses with drivers and transport companies. It is organized around one journey, describe the move, connect with the right carrier, and coordinate delivery, in Arabic and English with light and dark themes.",
+      ar: "موقع فرصة للخدمات اللوجستية مبني بـ Next.js و TypeScript بالعربية والإنجليزية لشركة سعودية تربط الشركات بالسائقين وشركات النقل. وينظم حول رحلة واحدة: وصف الشحنة، ثم الربط بالناقل المناسب، ثم تنسيق التوصيل، مع وضعين فاتح وداكن.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Forsa Logistics case study",
+          ar: "دراسة حالة فرصة للخدمات اللوجستية",
+        },
+        href: "/work/forsa-logistics-website",
+      },
+    ],
+    visual: "warehouse-flow",
+    icon: Truck,
+    detailSections: ["positioning", "the-journey", "bilingual-theme", "industries"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Market", value: "Saudi Arabia" },
+      { label: "Journey", value: "Request to delivery" },
+      { label: "Language", value: "Arabic and English" },
+    ],
+  },
+  {
+    slug: "multi-business-group-website-inomhub",
+    title: "One website for a group of companies: how we built Inomhub",
+    deck: "A responsive, multilingual corporate site for a parent company that unites several businesses, designed, built, deployed, and hosted end to end, including email.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Holding companies and business groups",
+    operatingQuestion: "How does a group of companies present one clear brand online?",
+    directAnswer: {
+      en: "Inomhub is the corporate website for a parent company that connects several businesses under one brand. We handled it end to end: UI and UX design, a lightweight PHP and Bootstrap build, multilingual support and routing, email server setup, and deployment.",
+      ar: "إينوم هب الموقع المؤسسي لشركة أم تربط عدة أنشطة تحت علامة واحدة. تولينا المشروع بالكامل: تصميم الواجهة وتجربة المستخدم، والبناء الخفيف بـ PHP و Bootstrap، ودعم تعدد اللغات ومساراتها، وإعداد خادم البريد، والنشر.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Inomhub case study",
+          ar: "دراسة حالة إينوم هب",
+        },
+        href: "/work/inomhub",
+      },
+    ],
+    visual: "operations-board",
+    icon: LineChart,
+    detailSections: ["the-brief", "end-to-end", "lightweight-build", "multilingual"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Client", value: "Business group" },
+      { label: "Scope", value: "Design to hosting" },
+      { label: "Language", value: "Multilingual" },
+    ],
+  },
   {
     slug: "ecommerce-website-design-egypt",
     title: "E-commerce website design in Egypt: plan the operation before the pages",
@@ -619,6 +1157,7 @@ export const blogTopics: BlogTopic[] = [
   "POS",
   "Automation",
   "Telephony",
+  "Projects",
 ];
 
 export function getBlogArticle(slug: string) {
