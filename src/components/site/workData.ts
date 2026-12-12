@@ -63,6 +63,158 @@ export type WorkItemInput = Omit<WorkItem, "icon"> & {
 
 const portfolioProjects = [
   {
+    title: "Blueprint Authority Construction Project Platform",
+    slug: "blueprint-authority-construction-platform",
+    href: "https://srv1821736.hstgr.cloud/",
+    description:
+      "A bilingual construction project platform where owners, design consultants and contractors run design, tender, contract, site work and payment on one shared, auditable record.",
+    thumbnail: "/work-images/blueprint-authority/drawings.webp",
+    images: [
+      "/work-images/blueprint-authority/drawings.webp",
+      "/work-images/blueprint-authority/award.webp",
+      "/work-images/blueprint-authority/contract.webp",
+      "/work-images/blueprint-authority/inspections.webp",
+      "/work-images/blueprint-authority/payments.webp",
+      "/work-images/blueprint-authority/activity.webp",
+      "/work-images/blueprint-authority/programme.webp",
+    ],
+    imageLabels: [
+      "Drawings: all five disciplines approved and frozen",
+      "Award report: three sealed bids, opened and ranked",
+      "Contract: signed by both sides, site handed over",
+      "Inspections: response times and grades",
+      "Payments: from claim to verified payment",
+      "Activity log: who did what, and when",
+      "Programme: the approved Primavera P6 baseline",
+    ],
+    stack: [
+      "Laravel 13",
+      "PHP 8.3",
+      "MySQL",
+      "Redis",
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+    ],
+    sections: [
+      {
+        title: "Design: approved, not assumed",
+        text: "A drawing register lists every drawing with its number, discipline and current revision, and every revision (P01, P02, C01…) stays on the record with who issued it and when. Comments and replies stay with the drawing until closed, design engineers pin site notes on the exact spot of a drawing, and transmittals formally issue drawings with receipt recorded by the owner's document controller. A review chain has the reviewer sign off and the owner approve, with review times and team workload reports for managers.",
+      },
+      {
+        title: "Tender: sealed until opened",
+        text: "Tenders are set up from the approved design with scope, documents, deadlines and scoring rules. Registered contractors find published tenders and register interest, pass prequalification, and receive questions and addenda at the same time. A bid's prices are encrypted on submit, so nobody can read them before opening, not even the owner. The opening committee can open bids only after the deadline and with enough members present, assessors score each bid against a pass mark, and the CEO awards with a written reason in a one-page award report and Letter of Award.",
+      },
+      {
+        title: "Contract: signed on the exact version",
+        text: "The accepted award becomes a contract draft without retyping, and the BOQ the contractor priced becomes the contract's list of work. Each party signs the exact version in the app, and the record shows who signed which version and when. The owner appoints the supervising consultant, sets inspection response times, and imports the contractor's Primavera P6 programme (.xer or P6 XML) for weekly progress tracking. Owner, consultant and contractor then sign off the site handover.",
+      },
+      {
+        title: "Site: built, and recorded",
+        text: "Built for the person standing on the slab with a phone. Contractors raise inspection requests with photos and up to three voice notes in Arabic or English; the consultant inspects and grades them. Failed inspections become non-conformance reports followed until closed, shop drawings are checked against the approved design, and a daily site report records weather, labour, equipment and progress. The app installs to a phone's home screen with no app store.",
+      },
+      {
+        title: "Payment: paid against approved work",
+        text: "A payment claim (IPC) can only include quantities from inspections that were approved. The quantity surveyor and resident engineer certify each line or reduce it with a reason, the owner's CEO sees gross, retention and net before approving with a due date, and finance records the payment while the contractor confirms receipt. Quantity disputes, variation orders, completion and defects, and a full payment ledger sit on the same record.",
+      },
+      {
+        title: "Across the project: one record for everyone",
+        text: "Roles decide what each person can see and do, and the owner's budget never leaves the owner's company. An activity log records every action, who did it and when, and nobody can edit or delete a line. Each contract has a team chat for its appointed people, one search box finds any drawing, request or claim, and any list can be downloaded or printed with the download logged. Every screen works in Arabic and English, including right-to-left, with colour themes saved to each person's account.",
+      },
+    ],
+    client: "Blueprint Authority",
+    type: "Construction platform",
+    category: "website",
+    summary:
+      "A bilingual construction project platform where owners, design consultants and contractors run design, tender, contract, site work and payment on one shared, auditable record.",
+    scope: "Laravel 13, Next.js 16",
+    outcome: "Live project",
+    visual: "portfolio",
+    span: "wide",
+    tone: "dark",
+    stats: ["Construction platform", "Design to payment"],
+    year: "Portfolio",
+    duration: "Live",
+    team: "Product, engineering, delivery",
+    headline: "One project, one record: design to payment for construction",
+    detailIntro:
+      "Blueprint Authority runs a construction project from the first drawing to the final payment in one place. The owner company, the design consultant and the contractor work on the same record instead of exchanging files, letters and WhatsApp messages, and each person sees only what their role on the project allows. It is built for Egypt, fully in Arabic and English.",
+    challenge:
+      "On most projects the record lives in WhatsApp groups, Excel sheets and paper files, so nobody is sure which drawing is current or who approved what. Three companies with different interests have to share one truth without seeing each other's private data: the owner's budget, or another contractor's bid price.",
+    build:
+      "We built a Laravel API with MySQL and Redis and a Next.js dashboard that carry the project through five stages: design review, sealed tendering, contract signing and site handover, site inspections and reports, and payment certificates. Each stage hands its approved result to the next, so nothing is retyped between companies.",
+    impact:
+      "Every drawing, inspection, decision and payment has one shared, auditable record that nobody can edit or delete, and each person opens the app to see what is waiting on them today. Site engineers work from a phone, and office users get printable registers and spreadsheet downloads.",
+    modules: [
+      "Drawing register and revisions",
+      "Sealed, encrypted tenders",
+      "Award report and Letter of Award",
+      "In-app contract signing",
+      "Site handover sign-off",
+      "Inspection requests and NCRs",
+      "Daily site reports",
+      "Primavera P6 programme import",
+      "Payment certificates (IPC)",
+      "Activity log and role-based access",
+    ],
+    outcomes: [
+      "Five project stages",
+      "Three companies, one record",
+      "Arabic and English",
+      "External project link",
+    ],
+    timeline: [
+      {
+        label: "Design",
+        text: "Drawings and revisions are reviewed and approved in one place, and site only ever builds from the approved revision.",
+      },
+      {
+        label: "Tender",
+        text: "Bid prices are encrypted on submit and stay sealed until the committee opens them together; the award is recorded with its reason.",
+      },
+      {
+        label: "Contract",
+        text: "The priced BOQ becomes the contract, each party signs the exact version in the app, then the site is handed over.",
+      },
+      {
+        label: "Site",
+        text: "Inspection requests, NCRs, daily reports, photos and voice notes go from the slab straight onto the record.",
+      },
+      {
+        label: "Payment",
+        text: "Each claim is checked against work already inspected and approved, certified by the consultant, then approved by the owner.",
+      },
+    ],
+    detailSections: [
+      {
+        title: "Design: approved, not assumed",
+        text: "A drawing register lists every drawing with its number, discipline and current revision, and every revision (P01, P02, C01…) stays on the record with who issued it and when. Comments and replies stay with the drawing until closed, design engineers pin site notes on the exact spot of a drawing, and transmittals formally issue drawings with receipt recorded by the owner's document controller. A review chain has the reviewer sign off and the owner approve, with review times and team workload reports for managers.",
+      },
+      {
+        title: "Tender: sealed until opened",
+        text: "Tenders are set up from the approved design with scope, documents, deadlines and scoring rules. Registered contractors find published tenders and register interest, pass prequalification, and receive questions and addenda at the same time. A bid's prices are encrypted on submit, so nobody can read them before opening, not even the owner. The opening committee can open bids only after the deadline and with enough members present, assessors score each bid against a pass mark, and the CEO awards with a written reason in a one-page award report and Letter of Award.",
+      },
+      {
+        title: "Contract: signed on the exact version",
+        text: "The accepted award becomes a contract draft without retyping, and the BOQ the contractor priced becomes the contract's list of work. Each party signs the exact version in the app, and the record shows who signed which version and when. The owner appoints the supervising consultant, sets inspection response times, and imports the contractor's Primavera P6 programme (.xer or P6 XML) for weekly progress tracking. Owner, consultant and contractor then sign off the site handover.",
+      },
+      {
+        title: "Site: built, and recorded",
+        text: "Built for the person standing on the slab with a phone. Contractors raise inspection requests with photos and up to three voice notes in Arabic or English; the consultant inspects and grades them. Failed inspections become non-conformance reports followed until closed, shop drawings are checked against the approved design, and a daily site report records weather, labour, equipment and progress. The app installs to a phone's home screen with no app store.",
+      },
+      {
+        title: "Payment: paid against approved work",
+        text: "A payment claim (IPC) can only include quantities from inspections that were approved. The quantity surveyor and resident engineer certify each line or reduce it with a reason, the owner's CEO sees gross, retention and net before approving with a due date, and finance records the payment while the contractor confirms receipt. Quantity disputes, variation orders, completion and defects, and a full payment ledger sit on the same record.",
+      },
+      {
+        title: "Across the project: one record for everyone",
+        text: "Roles decide what each person can see and do, and the owner's budget never leaves the owner's company. An activity log records every action, who did it and when, and nobody can edit or delete a line. Each contract has a team chat for its appointed people, one search box finds any drawing, request or claim, and any list can be downloaded or printed with the download logged. Every screen works in Arabic and English, including right-to-left, with colour themes saved to each person's account.",
+      },
+    ],
+    iconName: "Building2",
+  },
+  {
     title: "WikiFood Multi-Vendor Commerce Backend",
     slug: "wikifood-commerce-delivery-backend",
     href: "https://web-js-three.vercel.app/home",

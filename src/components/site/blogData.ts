@@ -42,6 +42,41 @@ export type BlogArticle = {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "construction-project-management-platform-blueprint-authority",
+    title:
+      "One record from drawing to payment: building Blueprint Authority for construction projects",
+    deck: "How owners, design consultants and contractors in Egypt run design review, sealed tenders, contracts, site inspections and payment certificates on one shared record, in Arabic and English.",
+    topic: "Projects",
+    readTime: "5 min read",
+    publishedAt: "December 2026",
+    audience: "Construction owners, consultants and contractors in Egypt",
+    operatingQuestion:
+      "How do three companies on one construction project share one truth without seeing each other's private data?",
+    directAnswer: {
+      en: "Blueprint Authority is a construction project platform where the owner, design consultant and contractor work on one shared, auditable record from the first drawing to the final payment. Bids stay encrypted until the committee opens them, contracts are signed on the exact version, payment claims can only include inspected and approved work, and each person sees only what their role allows, in Arabic and English.",
+      ar: "Blueprint Authority منصة لمشاريع البناء يعمل فيها المالك والاستشاري والمقاول على سجل واحد مشترك وقابل للتدقيق من أول رسم حتى آخر دفعة. تبقى العطاءات مشفرة حتى تفتحها اللجنة، وتوقع العقود على النسخة نفسها، ولا يشمل المستخلص إلا أعمالا تم استلامها واعتمادها، ويرى كل شخص ما يسمح به دوره فقط، بالعربية والإنجليزية.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Blueprint Authority case study",
+          ar: "دراسة حالة Blueprint Authority",
+        },
+        href: "/work/blueprint-authority-construction-platform",
+      },
+    ],
+    visual: "operations-board",
+    icon: Boxes,
+    detailSections: ["the-problem", "design-and-tender", "contract-and-site", "payment-and-trust"],
+    datePublished: "2026-12-12",
+    dateModified: "2026-12-12",
+    signals: [
+      { label: "Stages", value: "Design to payment" },
+      { label: "Users", value: "3 companies" },
+      { label: "Language", value: "Arabic and English" },
+    ],
+  },
+  {
     slug: "multi-vendor-delivery-platform-wikifood",
     title: "Building a multi-vendor commerce and delivery backend: the WikiFood story",
     deck: "How one Laravel backend runs a multi-vendor web store and three mobile apps for vendors, customers, and delivery teams across food, grocery, pharmacy, and parcels.",

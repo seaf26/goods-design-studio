@@ -59,6 +59,7 @@ export function localizeWorkItem(item: WorkItem, t: TranslateWithFallback): Work
     stack: arrayWithFallback(t, slug, "stack", item.stack),
     timeline: timelineWithFallback(t, slug, item.timeline),
     detailSections: detailSectionsWithFallback(t, slug, item.detailSections),
+    imageLabels: item.imageLabels && arrayWithFallback(t, slug, "imageLabels", item.imageLabels),
   };
 }
 

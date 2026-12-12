@@ -748,6 +748,48 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.automation": "Automation",
     "blog.article.topic.telephony": "Telephony",
     "blog.article.topic.projects": "Project stories",
+    "blog.article.construction-project-management-platform-blueprint-authority.title":
+      "One record from drawing to payment: building Blueprint Authority for construction projects",
+    "blog.article.construction-project-management-platform-blueprint-authority.deck":
+      "How owners, design consultants and contractors in Egypt run design review, sealed tenders, contracts, site inspections and payment certificates on one shared record, in Arabic and English.",
+    "blog.article.construction-project-management-platform-blueprint-authority.topic":
+      "Project stories",
+    "blog.article.construction-project-management-platform-blueprint-authority.readTime":
+      "5 min read",
+    "blog.article.construction-project-management-platform-blueprint-authority.publishedAt":
+      "December 2026",
+    "blog.article.construction-project-management-platform-blueprint-authority.audience":
+      "Construction owners, consultants and contractors in Egypt",
+    "blog.article.construction-project-management-platform-blueprint-authority.question":
+      "How do three companies on one construction project share one truth without seeing each other's private data?",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.0.label":
+      "Stages",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.0.value":
+      "Design to payment",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.1.label":
+      "Users",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.1.value":
+      "3 companies",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.2.label":
+      "Language",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.2.value":
+      "Arabic and English",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.the-problem.title":
+      "A project scattered across WhatsApp, Excel and paper",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.the-problem.text":
+      "On most construction projects, drawings, approvals, inspections and payment claims travel between the owner, the consultant and the contractor as files, letters and chat messages. Nobody is sure which drawing is current or who approved what, and every payment dispute starts with a search for evidence. Blueprint Authority puts the whole project on one record that all three companies work from.",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.design-and-tender.title":
+      "Design approved, tenders sealed",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.design-and-tender.text":
+      "Drawings are registered with their discipline and revision, reviewed with comments that stay attached, issued by transmittal, and approved by the owner, so site only builds from the approved revision. Tenders are issued from that approved design. Contractors register interest, pass prequalification and submit bids whose prices are encrypted on submit; nobody, not even the owner, can read them until the committee opens them together after the deadline. The award is recorded with a written reason and a Letter of Award.",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.contract-and-site.title":
+      "Contract signed on the exact version, site recorded from the slab",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.contract-and-site.text":
+      "The accepted award becomes the contract and the priced BOQ becomes its list of work. Each party signs the same version in the app, the contractor's Primavera P6 programme is imported for weekly progress, and all three parties sign off the site handover. On site, engineers use a phone to raise inspection requests with photos and voice notes, close non-conformance reports, and file daily reports, which the office sees the moment they are sent.",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.payment-and-trust.title":
+      "Paid against approved work, with a record nobody can rewrite",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.payment-and-trust.text":
+      "A payment claim can only draw on quantities from approved inspections. The quantity surveyor and resident engineer certify or reduce each line with a reason, the owner approves the net amount and due date, and the contractor confirms receipt. Every action lands in an activity log that nobody can edit or delete, and roles keep the owner's budget and other bidders' prices private, so trust comes from the record instead of from chasing paper.",
     "blog.article.multi-vendor-delivery-platform-wikifood.title":
       "Building a multi-vendor commerce and delivery backend: the WikiFood story",
     "blog.article.multi-vendor-delivery-platform-wikifood.deck":
@@ -2589,6 +2631,101 @@ export const translations: Record<Locale, Record<string, string>> = {
     "work.item.elnasser-backend-dashboard.year": "أعمال مختارة",
     "work.item.elnasser-backend-dashboard.duration": "خاص",
     "work.item.elnasser-backend-dashboard.team": "المنتج والهندسة والتوصيل",
+    "work.item.blueprint-authority-construction-platform.title":
+      "منصة Blueprint Authority لإدارة مشاريع البناء",
+    "work.item.blueprint-authority-construction-platform.client": "Blueprint Authority",
+    "work.item.blueprint-authority-construction-platform.type": "منصة إنشاءات",
+    "work.item.blueprint-authority-construction-platform.description":
+      "منصة ثنائية اللغة لمشاريع البناء يدير فيها المالك والاستشاري والمقاول التصميم والمناقصة والعقد وأعمال الموقع والدفع على سجل واحد مشترك وقابل للتدقيق.",
+    "work.item.blueprint-authority-construction-platform.summary":
+      "منصة ثنائية اللغة لمشاريع البناء يدير فيها المالك والاستشاري والمقاول التصميم والمناقصة والعقد وأعمال الموقع والدفع على سجل واحد مشترك وقابل للتدقيق.",
+    "work.item.blueprint-authority-construction-platform.scope": "Laravel 13 وNext.js 16",
+    "work.item.blueprint-authority-construction-platform.outcome": "مشروع مباشر",
+    "work.item.blueprint-authority-construction-platform.year": "أعمال مختارة",
+    "work.item.blueprint-authority-construction-platform.duration": "مباشر",
+    "work.item.blueprint-authority-construction-platform.team": "المنتج والهندسة والتوصيل",
+    "work.item.blueprint-authority-construction-platform.headline":
+      "مشروع واحد، سجل واحد: من التصميم إلى الدفع في مشاريع البناء",
+    "work.item.blueprint-authority-construction-platform.detailIntro":
+      "تدير Blueprint Authority مشروع البناء من أول رسم حتى آخر دفعة في مكان واحد. تعمل شركة المالك والاستشاري والمقاول على السجل نفسه بدلا من تبادل الملفات والخطابات ورسائل واتساب، ويرى كل شخص ما يسمح به دوره في المشروع فقط. والمنصة مبنية للسوق المصري بالعربية والإنجليزية بالكامل.",
+    "work.item.blueprint-authority-construction-platform.challenge":
+      "في أغلب المشروعات يتوزع السجل بين مجموعات واتساب وجداول Excel وملفات ورقية، فلا يتأكد أحد من الرسم الحالي أو من اعتمد ماذا. وعلى ثلاث شركات بمصالح مختلفة أن تتشارك حقيقة واحدة دون أن ترى بيانات بعضها الخاصة: ميزانية المالك أو سعر عطاء مقاول آخر.",
+    "work.item.blueprint-authority-construction-platform.build":
+      "بنينا واجهة Laravel برمجية مع MySQL و Redis ولوحة تحكم Next.js تنقل المشروع عبر خمس مراحل: مراجعة التصميم، والمناقصة المغلقة، وتوقيع العقد وتسليم الموقع، وطلبات الاستلام وتقارير الموقع، وشهادات الدفع. وتسلم كل مرحلة نتيجتها المعتمدة للمرحلة التالية، فلا يعاد إدخال شيء بين الشركات.",
+    "work.item.blueprint-authority-construction-platform.impact":
+      "لكل رسم وطلب استلام وقرار ودفعة سجل واحد مشترك وقابل للتدقيق لا يستطيع أحد تعديله أو حذفه، ويفتح كل شخص التطبيق ليرى ما ينتظره اليوم. ويعمل مهندسو الموقع من الهاتف، ويحصل مستخدمو المكتب على سجلات قابلة للطباعة وتنزيلات بصيغة جداول.",
+    "work.item.blueprint-authority-construction-platform.stats.0": "منصة إنشاءات",
+    "work.item.blueprint-authority-construction-platform.stats.1": "من التصميم إلى الدفع",
+    "work.item.blueprint-authority-construction-platform.modules.0": "سجل الرسومات والمراجعات",
+    "work.item.blueprint-authority-construction-platform.modules.1": "مناقصات مغلقة ومشفرة",
+    "work.item.blueprint-authority-construction-platform.modules.2": "تقرير الترسية وخطاب الترسية",
+    "work.item.blueprint-authority-construction-platform.modules.3": "توقيع العقد داخل التطبيق",
+    "work.item.blueprint-authority-construction-platform.modules.4": "اعتماد تسليم الموقع",
+    "work.item.blueprint-authority-construction-platform.modules.5":
+      "طلبات الاستلام وتقارير عدم المطابقة",
+    "work.item.blueprint-authority-construction-platform.modules.6": "تقارير الموقع اليومية",
+    "work.item.blueprint-authority-construction-platform.modules.7":
+      "استيراد البرنامج الزمني من Primavera P6",
+    "work.item.blueprint-authority-construction-platform.modules.8": "المستخلصات وشهادات الدفع",
+    "work.item.blueprint-authority-construction-platform.modules.9":
+      "سجل النشاط والصلاحيات حسب الدور",
+    "work.item.blueprint-authority-construction-platform.outcomes.0": "خمس مراحل للمشروع",
+    "work.item.blueprint-authority-construction-platform.outcomes.1": "ثلاث شركات وسجل واحد",
+    "work.item.blueprint-authority-construction-platform.outcomes.2": "عربي وإنجليزي",
+    "work.item.blueprint-authority-construction-platform.outcomes.3": "رابط المشروع",
+    "work.item.blueprint-authority-construction-platform.timeline.0.label": "التصميم",
+    "work.item.blueprint-authority-construction-platform.timeline.0.text":
+      "تراجع الرسومات ومراجعاتها وتعتمد في مكان واحد، ولا يبني الموقع إلا من المراجعة المعتمدة.",
+    "work.item.blueprint-authority-construction-platform.timeline.1.label": "المناقصة",
+    "work.item.blueprint-authority-construction-platform.timeline.1.text":
+      "تشفر أسعار العطاء عند التقديم وتبقى مغلقة حتى تفتحها اللجنة معا، وتسجل الترسية مع سببها.",
+    "work.item.blueprint-authority-construction-platform.timeline.2.label": "العقد",
+    "work.item.blueprint-authority-construction-platform.timeline.2.text":
+      "يصبح جدول الكميات المسعر هو العقد، ويوقع كل طرف النسخة نفسها داخل التطبيق، ثم يسلم الموقع.",
+    "work.item.blueprint-authority-construction-platform.timeline.3.label": "الموقع",
+    "work.item.blueprint-authority-construction-platform.timeline.3.text":
+      "تنتقل طلبات الاستلام وتقارير عدم المطابقة والتقارير اليومية والصور والملاحظات الصوتية من الموقع مباشرة إلى السجل.",
+    "work.item.blueprint-authority-construction-platform.timeline.4.label": "الدفع",
+    "work.item.blueprint-authority-construction-platform.timeline.4.text":
+      "يراجع كل مستخلص مقابل أعمال تم استلامها واعتمادها، ويعتمده الاستشاري ثم يوافق عليه المالك.",
+    "work.item.blueprint-authority-construction-platform.detailSections.0.title":
+      "التصميم: معتمد لا مفترض",
+    "work.item.blueprint-authority-construction-platform.detailSections.0.text":
+      "يعرض سجل الرسومات كل رسم برقمه وتخصصه ومراجعته الحالية، وتبقى كل مراجعة (P01 و P02 و C01…) في السجل مع من أصدرها ومتى. وتبقى التعليقات والردود مع الرسم حتى إغلاقها، ويثبت مهندس التصميم ملاحظات للموقع على المكان المحدد في الرسم، وتصدر الرسومات رسميا عبر خطابات إرسال يسجل استلامها مسؤول الوثائق لدى المالك. ويوقع المراجع ثم يعتمد المالك، مع تقارير لمدد المراجعة وحمل عمل الفريق للمديرين.",
+    "work.item.blueprint-authority-construction-platform.detailSections.1.title":
+      "المناقصة: مغلقة حتى الفتح",
+    "work.item.blueprint-authority-construction-platform.detailSections.1.text":
+      "تجهز المناقصة من التصميم المعتمد بالنطاق والمستندات والمواعيد وقواعد التقييم. ويجد المقاولون المسجلون المناقصات المنشورة ويسجلون اهتمامهم ويمرون بالتأهيل المسبق ويتلقون الاستفسارات والملاحق في الوقت نفسه. وتشفر أسعار العطاء عند التقديم فلا يقرؤها أحد قبل الفتح، حتى المالك. ولا تفتح اللجنة العطاءات إلا بعد الموعد النهائي وبحضور النصاب، ويقيم المقيمون كل عطاء مقابل درجة نجاح، ويرسي الرئيس التنفيذي المناقصة بسبب مكتوب في تقرير ترسية من صفحة واحدة وخطاب ترسية.",
+    "work.item.blueprint-authority-construction-platform.detailSections.2.title":
+      "العقد: موقع على النسخة نفسها",
+    "work.item.blueprint-authority-construction-platform.detailSections.2.text":
+      "تتحول الترسية المقبولة إلى مسودة عقد دون إعادة إدخال، ويصبح جدول الكميات الذي سعره المقاول قائمة أعمال العقد. ويوقع كل طرف النسخة نفسها داخل التطبيق، ويظهر السجل من وقع أي نسخة ومتى. ويعين المالك الاستشاري المشرف، ويحدد مدد الرد على طلبات الاستلام، ويستورد البرنامج الزمني للمقاول من Primavera P6 بصيغة ‎.xer‎ أو P6 XML لمتابعة التقدم أسبوعيا. ثم يعتمد المالك والاستشاري والمقاول تسليم الموقع.",
+    "work.item.blueprint-authority-construction-platform.detailSections.3.title":
+      "الموقع: يبنى ويسجل",
+    "work.item.blueprint-authority-construction-platform.detailSections.3.text":
+      "مصمم لمن يقف في الموقع وفي يده هاتف. يرفع المقاول طلبات الاستلام بالصور وحتى ثلاث ملاحظات صوتية بالعربية أو الإنجليزية، ويستلمها الاستشاري ويقيمها. وتتحول طلبات الاستلام المرفوضة إلى تقارير عدم مطابقة تتابع حتى الإغلاق، وتراجع رسومات الورشة مقابل التصميم المعتمد، ويسجل التقرير اليومي الطقس والعمالة والمعدات والتقدم. ويثبت التطبيق على الشاشة الرئيسية للهاتف دون متجر تطبيقات.",
+    "work.item.blueprint-authority-construction-platform.detailSections.4.title":
+      "الدفع: مقابل أعمال معتمدة",
+    "work.item.blueprint-authority-construction-platform.detailSections.4.text":
+      "لا يشمل المستخلص إلا كميات من طلبات استلام معتمدة. ويعتمد مهندس الكميات والمهندس المقيم كل بند أو يخفضه بسبب مكتوب، ويرى الرئيس التنفيذي للمالك الإجمالي والمحتجز والصافي قبل الموافقة مع تاريخ الاستحقاق، وتسجل الإدارة المالية الدفع ويؤكد المقاول الاستلام. وتوجد نزاعات الكميات وأوامر التغيير والإنجاز والعيوب وسجل كامل للمدفوعات في السجل نفسه.",
+    "work.item.blueprint-authority-construction-platform.detailSections.5.title":
+      "عبر المشروع: سجل واحد للجميع",
+    "work.item.blueprint-authority-construction-platform.detailSections.5.text":
+      "تحدد الأدوار ما يراه كل شخص وما يفعله، ولا تغادر ميزانية المالك شركته. ويسجل سجل النشاط كل إجراء ومن قام به ومتى، ولا يستطيع أحد تعديل سطر أو حذفه. ولكل عقد محادثة لفريقه المعين، ومربع بحث واحد يجد أي رسم أو طلب أو مستخلص، ويمكن تنزيل أي قائمة أو طباعتها مع تسجيل التنزيل. وتعمل كل شاشة بالعربية والإنجليزية مع الاتجاه من اليمين إلى اليسار، وسمات ألوان تحفظ في حساب كل شخص.",
+    "work.item.blueprint-authority-construction-platform.imageLabels.0":
+      "الرسومات: التخصصات الخمسة معتمدة ومجمدة",
+    "work.item.blueprint-authority-construction-platform.imageLabels.1":
+      "تقرير الترسية: ثلاثة عطاءات مغلقة فتحت ورتبت",
+    "work.item.blueprint-authority-construction-platform.imageLabels.2":
+      "العقد: موقع من الطرفين والموقع مسلم",
+    "work.item.blueprint-authority-construction-platform.imageLabels.3":
+      "طلبات الاستلام: مدد الرد والدرجات",
+    "work.item.blueprint-authority-construction-platform.imageLabels.4":
+      "المدفوعات: من المستخلص إلى الدفع الموثق",
+    "work.item.blueprint-authority-construction-platform.imageLabels.5":
+      "سجل النشاط: من فعل ماذا ومتى",
+    "work.item.blueprint-authority-construction-platform.imageLabels.6":
+      "البرنامج الزمني: خط الأساس المعتمد من Primavera P6",
     "work.item.alnasser-ecommerce.type": "نظام تجارة",
     "work.item.alnasser-ecommerce.summary":
       "صفحة هبوط حديثة عالية الأداء كواجهة رقمية رئيسية لعلامة النصر، مصممة للموازنة بين سرد العلامة والتحويل لعلامة تجزئة كبيرة في مصر والكويت.",
@@ -2908,6 +3045,48 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.automation": "الأتمتة",
     "blog.article.topic.telephony": "الاتصالات",
     "blog.article.topic.projects": "قصص المشروعات",
+    "blog.article.construction-project-management-platform-blueprint-authority.title":
+      "سجل واحد من الرسم إلى الدفع: بناء Blueprint Authority لمشاريع البناء",
+    "blog.article.construction-project-management-platform-blueprint-authority.deck":
+      "كيف يدير المالك والاستشاري والمقاول في مصر مراجعة التصميم والمناقصات المغلقة والعقود وطلبات الاستلام وشهادات الدفع على سجل واحد مشترك بالعربية والإنجليزية.",
+    "blog.article.construction-project-management-platform-blueprint-authority.topic":
+      "قصص المشروعات",
+    "blog.article.construction-project-management-platform-blueprint-authority.readTime":
+      "قراءة 5 دقائق",
+    "blog.article.construction-project-management-platform-blueprint-authority.publishedAt":
+      "ديسمبر 2026",
+    "blog.article.construction-project-management-platform-blueprint-authority.audience":
+      "الملاك والاستشاريون والمقاولون في مصر",
+    "blog.article.construction-project-management-platform-blueprint-authority.question":
+      "كيف تتشارك ثلاث شركات في مشروع بناء واحد حقيقة واحدة دون أن ترى بيانات بعضها الخاصة؟",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.0.label":
+      "المراحل",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.0.value":
+      "من التصميم إلى الدفع",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.1.label":
+      "المستخدمون",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.1.value":
+      "3 شركات",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.2.label":
+      "اللغة",
+    "blog.article.construction-project-management-platform-blueprint-authority.signal.2.value":
+      "عربي وإنجليزي",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.the-problem.title":
+      "مشروع موزع بين واتساب و Excel والورق",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.the-problem.text":
+      "في أغلب مشروعات البناء تنتقل الرسومات والاعتمادات وطلبات الاستلام والمستخلصات بين المالك والاستشاري والمقاول كملفات وخطابات ورسائل. فلا يتأكد أحد من الرسم الحالي أو من اعتمد ماذا، ويبدأ كل خلاف على الدفع بالبحث عن الدليل. وتضع Blueprint Authority المشروع كله على سجل واحد تعمل منه الشركات الثلاث.",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.design-and-tender.title":
+      "تصميم معتمد ومناقصات مغلقة",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.design-and-tender.text":
+      "تسجل الرسومات بتخصصها ومراجعتها، وتراجع بتعليقات تبقى مرتبطة بها، وتصدر بخطابات إرسال، ويعتمدها المالك، فلا يبني الموقع إلا من المراجعة المعتمدة. وتطرح المناقصات من هذا التصميم المعتمد. ويسجل المقاولون اهتمامهم ويمرون بالتأهيل المسبق ويقدمون عطاءات تشفر أسعارها عند التقديم، فلا يقرؤها أحد، حتى المالك، حتى تفتحها اللجنة معا بعد الموعد النهائي. وتسجل الترسية بسبب مكتوب وخطاب ترسية.",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.contract-and-site.title":
+      "عقد موقع على النسخة نفسها وموقع يسجل من أرض العمل",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.contract-and-site.text":
+      "تتحول الترسية المقبولة إلى عقد ويصبح جدول الكميات المسعر قائمة أعماله. ويوقع كل طرف النسخة نفسها داخل التطبيق، ويستورد البرنامج الزمني للمقاول من Primavera P6 لمتابعة التقدم أسبوعيا، ويعتمد الأطراف الثلاثة تسليم الموقع. وفي الموقع يستخدم المهندسون الهاتف لرفع طلبات الاستلام بالصور والملاحظات الصوتية وإغلاق تقارير عدم المطابقة وتقديم التقارير اليومية، فيراها المكتب لحظة إرسالها.",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.payment-and-trust.title":
+      "دفع مقابل أعمال معتمدة وسجل لا يعاد كتابته",
+    "blog.article.construction-project-management-platform-blueprint-authority.section.payment-and-trust.text":
+      "لا يسحب المستخلص إلا من كميات طلبات استلام معتمدة. ويعتمد مهندس الكميات والمهندس المقيم كل بند أو يخفضه بسبب مكتوب، ويوافق المالك على الصافي وتاريخ الاستحقاق، ويؤكد المقاول الاستلام. ويسجل كل إجراء في سجل نشاط لا يستطيع أحد تعديله أو حذفه، وتحافظ الأدوار على خصوصية ميزانية المالك وأسعار المتقدمين الآخرين، فتأتي الثقة من السجل لا من ملاحقة الأوراق.",
     "blog.article.multi-vendor-delivery-platform-wikifood.title":
       "بناء خلفية تجارة وتوصيل متعددة التجار: قصة ويكي فود",
     "blog.article.multi-vendor-delivery-platform-wikifood.deck":

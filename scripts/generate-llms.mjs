@@ -21,6 +21,7 @@ const INDEXED_GUIDES = [
   "call-center-software-egypt",
   "crm-telephony-integration",
   "pos-inventory-system-egypt",
+  "construction-project-management-platform-blueprint-authority",
   "multi-vendor-delivery-platform-wikifood",
   "online-printing-delivery-platform-printout",
   "ai-event-photography-platform-taggz",
