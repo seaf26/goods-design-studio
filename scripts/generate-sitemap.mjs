@@ -9,6 +9,7 @@ const HOME_LASTMOD = "2026-12-02";
 const WORK_LASTMOD = "2026-12-02";
 // Guides published after the September batch, with their own dates.
 const GUIDE_LASTMOD = {
+  "custom-erp-development-egypt": "2026-12-13",
   "ecommerce-website-design-egypt": "2026-12-12",
   "ip-pbx-voip-phone-system-egypt": "2026-12-12",
   "call-center-software-egypt": "2026-12-12",
@@ -31,7 +32,7 @@ const GUIDE_LASTMOD = {
   "saudi-logistics-website-forsa": "2026-12-12",
   "multi-business-group-website-inomhub": "2026-12-12",
 };
-const BLOG_INDEX_LASTMOD = "2026-12-12";
+const BLOG_INDEX_LASTMOD = "2026-12-13";
 const WORK_SOURCE_FILES = [
   "src/components/site/workData.ts",
   "src/components/site/behanceWorkData.generated.ts",
@@ -76,6 +77,7 @@ const paths = [
         "ecommerce-software-egypt",
         "laravel-rest-api-business-systems",
         "custom-business-software-egypt",
+        "custom-erp-development-egypt",
         "custom-software-vs-off-the-shelf-egypt",
         "software-project-timeline-3-15-weeks",
         "post-launch-software-support-ownership",

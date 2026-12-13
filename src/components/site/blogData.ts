@@ -42,6 +42,78 @@ export type BlogArticle = {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "custom-erp-development-egypt",
+    title:
+      "Custom ERP development in Egypt: when to build, what to include, and how to choose a partner",
+    deck: "How Egyptian companies choose between Odoo and a custom ERP: first modules, e-invoicing, Arabic and English, code ownership, timelines and partner questions.",
+    topic: "ERP",
+    readTime: "9 min read",
+    publishedAt: "December 2026",
+    audience: "Owners, CEOs, finance and operations leads in Egypt",
+    operatingQuestion:
+      "Should an Egyptian company build a custom ERP, and how should it choose who builds it?",
+    directAnswer: {
+      en: "Build a custom ERP in Egypt when your core workflows (orders, stock, delivery, approvals, payments) do not fit a packaged ERP such as Odoo without heavy customization. Start with the one or two workflows that cost you most, make Egyptian Tax Authority e-invoicing, Arabic and English, and roles part of the first release, and choose a partner who maps your operations before quoting and hands over your data and source code.",
+      ar: "ابن نظام ERP مخصصا في مصر عندما لا تناسب عملياتك الأساسية (الطلبات والمخزون والتوصيل والموافقات والمدفوعات) نظاما جاهزا مثل Odoo دون تعديلات كبيرة. ابدأ بعملية أو عمليتين تكلفانك أكثر، واجعل الفاتورة الإلكترونية لمصلحة الضرائب المصرية والعربية والإنجليزية والصلاحيات جزءا من الإصدار الأول، واختر شريكا يرسم عملياتك قبل التسعير ويسلمك بياناتك والكود المصدري.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Elnasser e-commerce and logistics engine",
+          ar: "محرك التجارة واللوجستيات للناصر",
+        },
+        href: "/work/elnasser-backend-dashboard",
+      },
+      {
+        label: {
+          en: "WikiFood multi-vendor commerce backend",
+          ar: "خلفية التجارة متعددة التجار لويكي فود",
+        },
+        href: "/work/wikifood-commerce-delivery-backend",
+      },
+      {
+        label: {
+          en: "Kenz contractor and consultant management system",
+          ar: "نظام كنز لإدارة المقاولين والاستشاريين",
+        },
+        href: "/work/kenz",
+      },
+      {
+        label: {
+          en: "Blueprint Authority construction platform",
+          ar: "منصة Blueprint Authority للإنشاءات",
+        },
+        href: "/work/blueprint-authority-construction-platform",
+      },
+      {
+        label: {
+          en: "Egyptian Tax Authority e-invoicing API documentation",
+          ar: "توثيق واجهات الفاتورة الإلكترونية لمصلحة الضرائب المصرية",
+        },
+        href: "https://sdk.invoicing.eta.gov.eg/api/",
+      },
+    ],
+    visual: "operations-board",
+    icon: Boxes,
+    detailSections: [
+      "what-is-custom-erp",
+      "packaged-or-custom",
+      "first-modules",
+      "egypt-requirements",
+      "ownership",
+      "timeline",
+      "choosing-partner",
+      "how-we-work",
+    ],
+    datePublished: "2026-12-13",
+    dateModified: "2026-12-13",
+    signals: [
+      { label: "Decision", value: "Packaged vs custom" },
+      { label: "First release", value: "1–2 core workflows" },
+      { label: "Must have", value: "E-invoicing, Arabic, ownership" },
+    ],
+  },
+  {
     slug: "construction-project-management-platform-blueprint-authority",
     title:
       "One record from drawing to payment: building Blueprint Authority for construction projects",

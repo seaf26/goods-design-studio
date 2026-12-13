@@ -23,7 +23,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -532,6 +532,15 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://traffodata.com/blog/custom-erp-development-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-erp-development-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-erp-development-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-erp-development-egypt"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-software-vs-off-the-shelf-egypt"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-software-vs-off-the-shelf-egypt"/>
@@ -761,7 +770,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1266,6 +1275,15 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-business-software-egypt"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-business-software-egypt"/>
     <lastmod>2026-09-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://traffodata.com/ar/blog/custom-erp-development-egypt</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/blog/custom-erp-development-egypt"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/blog/custom-erp-development-egypt"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/blog/custom-erp-development-egypt"/>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -51,6 +51,11 @@ export const solutionPages: Record<SolutionMarket, SolutionPageData> = {
         servicesHeading: "What we can design and build",
         services: [
           {
+            title: "Custom ERP systems",
+            description:
+              "Build the ERP modules your operation needs, from orders, stock and delivery to approvals and payments, in Arabic and English, with your data and code owned by you.",
+          },
+          {
             title: "Connected commerce and inventory",
             description:
               "Unify catalog, orders, stock movements, returns, and customer state so teams act on the same record.",
@@ -68,6 +73,11 @@ export const solutionPages: Record<SolutionMarket, SolutionPageData> = {
         ],
         questionsHeading: "Common questions",
         questions: [
+          {
+            question: "Do you build custom ERP systems in Egypt?",
+            answer:
+              "Yes. We map your operations first, then build the ERP modules that matter most, such as orders, stock, delivery, approvals and payments, in Arabic and English. If a packaged ERP such as Odoo covers most of your needs, we will tell you; our guide to custom ERP development in Egypt explains how to decide.",
+          },
           {
             question: "When should an Egyptian business build custom software?",
             answer:
@@ -107,6 +117,11 @@ export const solutionPages: Record<SolutionMarket, SolutionPageData> = {
         servicesHeading: "ما الذي يمكننا تصميمه وبناؤه؟",
         services: [
           {
+            title: "أنظمة ERP مخصصة",
+            description:
+              "نبني وحدات ERP التي تحتاجها عملياتك، من الطلبات والمخزون والتوصيل إلى الموافقات والمدفوعات، بالعربية والإنجليزية، مع ملكيتك لبياناتك والكود.",
+          },
+          {
             title: "تجارة ومخزون مترابطان",
             description:
               "اربط الكتالوج والطلبات وحركات المخزون والمرتجعات وحالة العميل حتى تعمل الفرق على سجل واحد.",
@@ -124,6 +139,11 @@ export const solutionPages: Record<SolutionMarket, SolutionPageData> = {
         ],
         questionsHeading: "أسئلة شائعة",
         questions: [
+          {
+            question: "هل تبنون أنظمة ERP مخصصة في مصر؟",
+            answer:
+              "نعم. نرسم عملياتك أولا ثم نبني وحدات ERP الأهم مثل الطلبات والمخزون والتوصيل والموافقات والمدفوعات بالعربية والإنجليزية. وإذا كان نظام جاهز مثل Odoo يغطي أغلب احتياجاتك فسنخبرك بذلك، ويشرح دليلنا لتطوير ERP مخصص في مصر كيف تقرر.",
+          },
           {
             question: "متى تحتاج شركة مصرية إلى برنامج مخصص؟",
             answer:
@@ -152,6 +172,13 @@ export const solutionPages: Record<SolutionMarket, SolutionPageData> = {
       },
     },
     work: [
+      {
+        href: "/blog/custom-erp-development-egypt",
+        label: {
+          en: "Guide: custom ERP development in Egypt",
+          ar: "دليل: تطوير نظام ERP مخصص في مصر",
+        },
+      },
       {
         href: "/work/elnasser-backend-dashboard",
         label: { en: "Elnasser backend and logistics engine", ar: "نظام الناصر الخلفي واللوجستي" },

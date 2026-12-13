@@ -748,6 +748,55 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.automation": "Automation",
     "blog.article.topic.telephony": "Telephony",
     "blog.article.topic.projects": "Project stories",
+    "blog.article.custom-erp-development-egypt.title":
+      "Custom ERP development in Egypt: when to build, what to include, and how to choose a partner",
+    "blog.article.custom-erp-development-egypt.deck":
+      "How Egyptian companies choose between Odoo and a custom ERP: first modules, e-invoicing, Arabic and English, code ownership, timelines and partner questions.",
+    "blog.article.custom-erp-development-egypt.topic": "ERP",
+    "blog.article.custom-erp-development-egypt.readTime": "9 min read",
+    "blog.article.custom-erp-development-egypt.publishedAt": "December 2026",
+    "blog.article.custom-erp-development-egypt.audience":
+      "Owners, CEOs, finance and operations leads in Egypt",
+    "blog.article.custom-erp-development-egypt.question":
+      "Should an Egyptian company build a custom ERP, and how should it choose who builds it?",
+    "blog.article.custom-erp-development-egypt.signal.0.label": "Decision",
+    "blog.article.custom-erp-development-egypt.signal.0.value": "Packaged vs custom",
+    "blog.article.custom-erp-development-egypt.signal.1.label": "First release",
+    "blog.article.custom-erp-development-egypt.signal.1.value": "1–2 core workflows",
+    "blog.article.custom-erp-development-egypt.signal.2.label": "Must have",
+    "blog.article.custom-erp-development-egypt.signal.2.value": "E-invoicing, Arabic, ownership",
+    "blog.article.custom-erp-development-egypt.section.what-is-custom-erp.title":
+      "What a custom ERP actually is",
+    "blog.article.custom-erp-development-egypt.section.what-is-custom-erp.text":
+      "An ERP is the system where a company's orders, stock, purchasing, finance, people, and approvals share one set of records. A custom ERP is built around how your company already works rather than around a vendor's standard modules. In practice, most Egyptian companies do not need every ERP module on day one; they need the few workflows that drive revenue and cost to stop living in Excel sheets, WhatsApp groups, and separate tools that never agree.",
+    "blog.article.custom-erp-development-egypt.section.packaged-or-custom.title":
+      "Packaged ERP or custom ERP: an honest comparison",
+    "blog.article.custom-erp-development-egypt.section.packaged-or-custom.text":
+      "A packaged ERP such as Odoo is often the faster and cheaper choice when your processes are close to standard accounting, inventory, and sales flows, and you are willing to adapt to the software. A custom ERP is worth it when your operation is the product: multi-vendor orders, delivery fees and driver payroll, field inspections, multi-company approvals, or industry rules a package cannot express without heavy customization that becomes hard to upgrade. Check first whether configuration and a few custom modules cover most of your needs; if they do, start there.",
+    "blog.article.custom-erp-development-egypt.section.first-modules.title":
+      "Which modules to build first",
+    "blog.article.custom-erp-development-egypt.section.first-modules.text":
+      "Start with the workflow where errors cost you most, then connect the next one to it. For retail and e-commerce that is usually orders, stock, and delivery; for distribution it is purchasing, warehouse movements, and invoicing; for contracting it is projects, approvals, inspections, and payment claims. Each module should have clear roles, an activity log, and reports for the managers who rely on it. Adding modules in this order keeps every release usable and avoids a long project that only works on the final day.",
+    "blog.article.custom-erp-development-egypt.section.egypt-requirements.title":
+      "Egypt-specific requirements to plan from the start",
+    "blog.article.custom-erp-development-egypt.section.egypt-requirements.text":
+      "Many businesses in Egypt must issue e-invoices or e-receipts through the Egyptian Tax Authority's systems, so confirm with your advisors which applies to you and design the invoice and receipt flow to submit them. Arabic and English should both be complete, with right-to-left layouts, not a translation added later. Plan for cash on delivery and local payment gateways such as Paymob, branch and warehouse structures, and staff who work from a phone on site or on the road.",
+    "blog.article.custom-erp-development-egypt.section.ownership.title":
+      "Data, source code, and support ownership",
+    "blog.article.custom-erp-development-egypt.section.ownership.text":
+      "Agree before you start who owns the source code, the hosting, the credentials, and the data. You should be able to export your data at any time and continue development with another team if needed. A good handover includes documentation, access, known limitations, and a support path your operations team can actually use. Ask how changes are requested and prioritized after launch, because an ERP keeps changing as the business does.",
+    "blog.article.custom-erp-development-egypt.section.timeline.title":
+      "How long a custom ERP takes",
+    "blog.article.custom-erp-development-egypt.section.timeline.text":
+      "A small, bounded workflow can reach a usable first release in a few weeks, while multi-role systems with external integrations need more time. Realistic estimates come after mapping decisions, data migration, approvals, testing, and launch responsibilities. Treat any fixed number of weeks quoted before that mapping as a guess, and prefer a plan that releases one working module first.",
+    "blog.article.custom-erp-development-egypt.section.choosing-partner.title":
+      "Questions to ask any ERP developer in Egypt",
+    "blog.article.custom-erp-development-egypt.section.choosing-partner.text":
+      "Ask to see systems they built that are similar in complexity to yours, and what they owned in each. Ask how they will map your workflows before quoting, who will be on the team, how they handle Arabic and right-to-left, how they will approach e-invoicing, and how data migration and staff training work. Ask who owns the code and data, what support looks like after launch, and what happens if the original developers leave. Compare partners by having each scope the same set of requirements.",
+    "blog.article.custom-erp-development-egypt.section.how-we-work.title":
+      "How TRAFFODATA approaches ERP projects",
+    "blog.article.custom-erp-development-egypt.section.how-we-work.text":
+      "We map your operations first, define the modules and rollout path, then build in cycles with regular demos, followed by migration, training, and support. Our work includes operational backends similar to ERP modules: Elnasser's e-commerce and logistics engine with delivery fees, driver payroll, and loyalty tiers; WikiFood's multi-vendor orders, stock, POS, wallets, and payouts; Kenz's contractor and consultant management with GPS attendance and debt tracking; and Blueprint Authority's construction platform from design approval to payment certificates. We typically build with Laravel, React, Next.js, and MySQL, in Arabic and English.",
     "blog.article.construction-project-management-platform-blueprint-authority.title":
       "One record from drawing to payment: building Blueprint Authority for construction projects",
     "blog.article.construction-project-management-platform-blueprint-authority.deck":
@@ -3045,6 +3094,54 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.automation": "الأتمتة",
     "blog.article.topic.telephony": "الاتصالات",
     "blog.article.topic.projects": "قصص المشروعات",
+    "blog.article.custom-erp-development-egypt.title":
+      "تطوير نظام ERP مخصص في مصر: متى تبنيه، وماذا يشمل، وكيف تختار الشريك",
+    "blog.article.custom-erp-development-egypt.deck":
+      "كيف تختار الشركات المصرية بين Odoo ونظام ERP مخصص: الوحدات الأولى والفاتورة الإلكترونية والعربية وملكية الكود والمدة وأسئلة اختيار الشريك.",
+    "blog.article.custom-erp-development-egypt.topic": "ERP",
+    "blog.article.custom-erp-development-egypt.readTime": "قراءة 9 دقائق",
+    "blog.article.custom-erp-development-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.custom-erp-development-egypt.audience":
+      "أصحاب الشركات والمديرون التنفيذيون ومسؤولو المالية والعمليات في مصر",
+    "blog.article.custom-erp-development-egypt.question":
+      "هل تبني الشركة المصرية نظام ERP مخصصا، وكيف تختار من يبنيه؟",
+    "blog.article.custom-erp-development-egypt.signal.0.label": "القرار",
+    "blog.article.custom-erp-development-egypt.signal.0.value": "جاهز أم مخصص",
+    "blog.article.custom-erp-development-egypt.signal.1.label": "الإصدار الأول",
+    "blog.article.custom-erp-development-egypt.signal.1.value": "عملية أو عمليتان",
+    "blog.article.custom-erp-development-egypt.signal.2.label": "ضروري",
+    "blog.article.custom-erp-development-egypt.signal.2.value": "الفاتورة والعربية والملكية",
+    "blog.article.custom-erp-development-egypt.section.what-is-custom-erp.title":
+      "ما هو نظام ERP المخصص فعلا",
+    "blog.article.custom-erp-development-egypt.section.what-is-custom-erp.text":
+      "نظام ERP هو المكان الذي تشترك فيه طلبات الشركة ومخزونها ومشترياتها وماليتها وموظفوها وموافقاتها في سجلات واحدة. والنظام المخصص يبنى حول طريقة عمل شركتك الحالية لا حول وحدات المورد القياسية. وفي الواقع لا تحتاج أغلب الشركات المصرية إلى كل وحدات ERP من اليوم الأول، بل تحتاج إلى أن تخرج العمليات القليلة التي تحرك الإيراد والتكلفة من جداول Excel ومجموعات واتساب والأدوات المنفصلة التي لا تتفق أبدا.",
+    "blog.article.custom-erp-development-egypt.section.packaged-or-custom.title":
+      "نظام جاهز أم مخصص: مقارنة صريحة",
+    "blog.article.custom-erp-development-egypt.section.packaged-or-custom.text":
+      "النظام الجاهز مثل Odoo غالبا هو الخيار الأسرع والأقل تكلفة عندما تكون عملياتك قريبة من مسارات المحاسبة والمخزون والمبيعات القياسية وتكون مستعدا للتكيف مع البرنامج. أما النظام المخصص فيستحق عندما تكون عملياتك هي المنتج نفسه: طلبات متعددة التجار، ورسوم توصيل ورواتب مندوبين، واستلامات ميدانية، وموافقات بين عدة شركات، أو قواعد صناعة لا يعبر عنها نظام جاهز دون تعديلات كبيرة يصعب تحديثها. تحقق أولا من أن الإعدادات وبعض الوحدات المخصصة تغطي أغلب احتياجاتك؛ فإن غطتها فابدأ بها.",
+    "blog.article.custom-erp-development-egypt.section.first-modules.title":
+      "الوحدات التي تبدأ ببنائها",
+    "blog.article.custom-erp-development-egypt.section.first-modules.text":
+      "ابدأ بالعملية التي تكلفك الأخطاء فيها أكثر، ثم اربط بها العملية التالية. في التجزئة والتجارة الإلكترونية تكون عادة الطلبات والمخزون والتوصيل، وفي التوزيع المشتريات وحركة المستودع والفواتير، وفي المقاولات المشروعات والموافقات والاستلامات والمستخلصات. ولكل وحدة أدوار واضحة وسجل نشاط وتقارير للمديرين الذين يعتمدون عليها. وإضافة الوحدات بهذا الترتيب تجعل كل إصدار قابلا للاستخدام وتتجنب مشروعا طويلا لا يعمل إلا في يومه الأخير.",
+    "blog.article.custom-erp-development-egypt.section.egypt-requirements.title":
+      "متطلبات خاصة بمصر تخطط لها من البداية",
+    "blog.article.custom-erp-development-egypt.section.egypt-requirements.text":
+      "يجب على كثير من الشركات في مصر إصدار فواتير أو إيصالات إلكترونية عبر منظومات مصلحة الضرائب المصرية، فتأكد مع مستشاريك مما ينطبق عليك وصمم مسار الفاتورة والإيصال ليقدمها. ويجب أن تكون العربية والإنجليزية كاملتين مع الاتجاه من اليمين إلى اليسار، لا ترجمة تضاف لاحقا. وخطط للدفع عند الاستلام وبوابات الدفع المحلية مثل Paymob، وهيكل الفروع والمستودعات، والموظفين الذين يعملون من الهاتف في الموقع أو على الطريق.",
+    "blog.article.custom-erp-development-egypt.section.ownership.title":
+      "ملكية البيانات والكود والدعم",
+    "blog.article.custom-erp-development-egypt.section.ownership.text":
+      "اتفق قبل البدء على من يملك الكود المصدري والاستضافة وبيانات الدخول والبيانات. يجب أن تستطيع تصدير بياناتك في أي وقت ومواصلة التطوير مع فريق آخر عند الحاجة. والتسليم الجيد يشمل التوثيق والصلاحيات والقيود المعروفة ومسار دعم يستطيع فريق عملياتك استخدامه فعلا. واسأل كيف تطلب التعديلات وترتب أولوياتها بعد الإطلاق، لأن نظام ERP يستمر في التغير مع تغير النشاط.",
+    "blog.article.custom-erp-development-egypt.section.timeline.title": "كم يستغرق نظام ERP المخصص",
+    "blog.article.custom-erp-development-egypt.section.timeline.text":
+      "يمكن أن تصل عملية صغيرة ومحددة إلى إصدار أول قابل للاستخدام خلال أسابيع قليلة، بينما تحتاج الأنظمة متعددة الأدوار ذات التكاملات الخارجية إلى وقت أطول. وتأتي التقديرات الواقعية بعد رسم القرارات وترحيل البيانات والموافقات والاختبار ومسؤوليات الإطلاق. فتعامل مع أي عدد ثابت من الأسابيع يقال قبل هذا الرسم كتخمين، وفضل خطة تطلق وحدة واحدة تعمل أولا.",
+    "blog.article.custom-erp-development-egypt.section.choosing-partner.title":
+      "أسئلة تسألها لأي مطور ERP في مصر",
+    "blog.article.custom-erp-development-egypt.section.choosing-partner.text":
+      "اطلب رؤية أنظمة بناها تشبه نظامك في التعقيد، وما الذي تولاه في كل منها. واسأل كيف سيرسم عملياتك قبل التسعير، ومن سيكون في الفريق، وكيف يتعامل مع العربية والاتجاه من اليمين إلى اليسار، وكيف سيتناول الفاتورة الإلكترونية، وكيف يتم ترحيل البيانات وتدريب الموظفين. واسأل من يملك الكود والبيانات، وكيف يكون الدعم بعد الإطلاق، وماذا يحدث إذا غادر المطورون الأصليون. وقارن بين الشركاء بأن يقدر كل منهم المتطلبات نفسها.",
+    "blog.article.custom-erp-development-egypt.section.how-we-work.title":
+      "كيف تتعامل TRAFFODATA مع مشروعات ERP",
+    "blog.article.custom-erp-development-egypt.section.how-we-work.text":
+      "نرسم عملياتك أولا، ونحدد الوحدات ومسار الإطلاق، ثم نبني على دورات مع عروض منتظمة، يتبعها ترحيل البيانات والتدريب والدعم. ويشمل عملنا أنظمة تشغيلية تشبه وحدات ERP: محرك التجارة واللوجستيات للناصر برسوم التوصيل ورواتب المندوبين ومستويات الولاء، وطلبات ويكي فود متعددة التجار ومخزونها ونقاط البيع والمحافظ والمستحقات، ونظام كنز لإدارة المقاولين والاستشاريين بالحضور الجغرافي وتتبع المديونيات، ومنصة Blueprint Authority للإنشاءات من اعتماد التصميم حتى شهادات الدفع. ونبني عادة بـ Laravel و React و Next.js و MySQL بالعربية والإنجليزية.",
     "blog.article.construction-project-management-platform-blueprint-authority.title":
       "سجل واحد من الرسم إلى الدفع: بناء Blueprint Authority لمشاريع البناء",
     "blog.article.construction-project-management-platform-blueprint-authority.deck":

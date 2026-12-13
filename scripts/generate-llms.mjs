@@ -12,6 +12,7 @@ const INDEXED_GUIDES = [
   "ecommerce-software-egypt",
   "laravel-rest-api-business-systems",
   "custom-business-software-egypt",
+  "custom-erp-development-egypt",
   "custom-software-vs-off-the-shelf-egypt",
   "software-project-timeline-3-15-weeks",
   "post-launch-software-support-ownership",
