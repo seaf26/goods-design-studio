@@ -1822,7 +1822,7 @@ function Comparison() {
             data-comparison-table
             className="mt-14 overflow-hidden rounded-[1.75rem] bg-[var(--card)] ring-1 ring-[var(--hairline)] shadow-[0_34px_120px_-84px_rgba(0,0,0,0.5)] md:mt-16"
           >
-            <div className="hidden grid-cols-[0.84fr_1.38fr_1.38fr] border-b border-[var(--hairline)] bg-[var(--card)] md:grid">
+            <div className="hidden grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1.3fr)] border-b border-[var(--hairline)] bg-[var(--card)] md:grid">
               <div className="min-h-28 bg-[var(--surface)]/72" />
               <div className="flex min-h-28 items-center gap-3 border-l border-[var(--hairline)] px-8 xl:px-10">
                 <BrandMark size="md" />
@@ -1842,13 +1842,13 @@ function Comparison() {
                   <Reveal key={row.label} delay={index * 0.04} y={16}>
                     <div
                       data-comparison-row
-                      className="grid gap-0 md:grid-cols-[0.84fr_1.38fr_1.38fr]"
+                      className="grid gap-0 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)_minmax(0,1.3fr)]"
                     >
-                      <div className="flex items-center gap-4 bg-[var(--surface)]/72 px-5 py-5 md:min-h-[7.35rem] md:px-8 xl:px-10">
+                      <div className="flex min-w-0 items-center gap-4 bg-[var(--surface)]/72 px-5 py-5 md:min-h-[7.35rem] md:gap-3 md:px-6 xl:gap-4 xl:px-10">
                         <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--card)] text-[var(--ink)] ring-1 ring-[var(--hairline)] md:h-11 md:w-11">
                           <Icon className="h-5 w-5" strokeWidth={1.8} />
                         </span>
-                        <span className="font-display text-xl font-semibold tracking-tight md:text-[1.45rem]">
+                        <span className="min-w-0 font-display text-xl font-semibold tracking-tight [overflow-wrap:anywhere] md:text-[1.3rem] xl:text-[1.45rem]">
                           {row.label}
                         </span>
                       </div>
