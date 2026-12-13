@@ -17,7 +17,8 @@
     "verify:cairo-og": "node scripts/verify-cairo-og.mjs",
     "scrape:behance": "node scripts/scrape-behance.mjs",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "seo:report": "node scripts/seo-weekly-report.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
