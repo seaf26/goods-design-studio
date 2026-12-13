@@ -154,7 +154,7 @@ export const translations: Record<Locale, Record<string, string>> = {
     "root.goHome": "Go home",
     "seo.defaultTitle": "TRAFFODATA - Operational Software for Serious Operators",
     "seo.defaultDescription":
-      "TRAFFODATA builds and supports custom operational software for businesses in Egypt, the Gulf, and international markets that have outgrown spreadsheets and disconnected tools.",
+      "TRAFFODATA builds custom operational software, ERP, e-commerce and telephony systems for businesses in Egypt and the Gulf that have outgrown spreadsheets.",
     "seo.imageAlt.logo": "TRAFFODATA Software Solutions logo",
     "seo.imageAlt.home": "TRAFFODATA enterprise operations software preview",
     "seo.organization.description":

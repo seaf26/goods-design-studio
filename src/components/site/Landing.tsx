@@ -335,7 +335,7 @@ function BrandMark({ size = "sm", framed = true }: { size?: "sm" | "md"; framed?
     >
       <img
         src={BRAND_LOGO_SRC}
-        alt=""
+        alt="TRAFFODATA logo"
         aria-hidden="true"
         width="80"
         height="96"
@@ -928,7 +928,7 @@ function ClientLogo({
 }) {
   const base = `/work-images/client-logos/${logo.file}`;
   const imageProps = {
-    alt: "",
+    alt: `${logo.name} logo`,
     width: logo.width,
     height: logo.height,
     loading: "lazy" as const,
@@ -937,8 +937,6 @@ function ClientLogo({
   };
   return (
     <span
-      role={duplicate ? undefined : "img"}
-      aria-label={duplicate ? undefined : logo.name}
       aria-hidden={duplicate || undefined}
       title={logo.name}
       className="me-14 flex h-[52px] shrink-0 items-center opacity-75 transition-opacity duration-200 hover:opacity-100"
