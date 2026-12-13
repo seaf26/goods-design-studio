@@ -180,6 +180,20 @@ export const solutionPages: Record<SolutionMarket, SolutionPageData> = {
         },
       },
       {
+        href: "/blog/mobile-app-development-egypt",
+        label: {
+          en: "Guide: mobile app development in Egypt",
+          ar: "دليل: تطوير تطبيقات الموبايل في مصر",
+        },
+      },
+      {
+        href: "/blog/website-development-egypt",
+        label: {
+          en: "Guide: website development in Egypt",
+          ar: "دليل: تطوير المواقع الإلكترونية في مصر",
+        },
+      },
+      {
         href: "/work/elnasser-backend-dashboard",
         label: { en: "Elnasser backend and logistics engine", ar: "نظام الناصر الخلفي واللوجستي" },
       },

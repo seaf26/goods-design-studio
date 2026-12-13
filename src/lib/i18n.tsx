@@ -737,6 +737,7 @@ export const translations: Record<Locale, Record<string, string>> = {
       "Practical essays on ERP, inventory, finance, warehouse, POS, CRM, and durable business software decisions.",
     "blog.hero.backdrop": "Notes",
     "blog.featured": "Featured briefing",
+    "blog.readFeatured": "Read the article",
     "blog.readingList": "Reading list.",
     "blog.discuss": "Discuss",
     "blog.article.topic.operations": "Operations",
@@ -748,6 +749,103 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.automation": "Automation",
     "blog.article.topic.telephony": "Telephony",
     "blog.article.topic.projects": "Project stories",
+    "blog.article.topic.development": "Web and mobile",
+    "blog.article.mobile-app-development-egypt.title":
+      "Mobile app development in Egypt: how to plan, build and launch an app that works",
+    "blog.article.mobile-app-development-egypt.deck":
+      "Planning an iOS and Android app in Egypt: native or cross-platform, the backend, Arabic, payments, App Store and Google Play review, and choosing a team.",
+    "blog.article.mobile-app-development-egypt.topic": "Web and mobile",
+    "blog.article.mobile-app-development-egypt.readTime": "9 min read",
+    "blog.article.mobile-app-development-egypt.publishedAt": "December 2026",
+    "blog.article.mobile-app-development-egypt.audience":
+      "Founders, product and marketing leads in Egypt",
+    "blog.article.mobile-app-development-egypt.question":
+      "What does an Egyptian business need to plan before building a mobile app, and how should it choose who builds it?",
+    "blog.article.mobile-app-development-egypt.signal.0.label": "Platforms",
+    "blog.article.mobile-app-development-egypt.signal.0.value": "iOS and Android",
+    "blog.article.mobile-app-development-egypt.signal.1.label": "Plan first",
+    "blog.article.mobile-app-development-egypt.signal.1.value": "Backend and roles",
+    "blog.article.mobile-app-development-egypt.signal.2.label": "Must have",
+    "blog.article.mobile-app-development-egypt.signal.2.value": "Arabic, payments, ownership",
+    "blog.article.mobile-app-development-egypt.section.start-with-the-job.title":
+      "Start with the job the app does",
+    "blog.article.mobile-app-development-egypt.section.start-with-the-job.text":
+      "An app earns its place on a phone when it does a repeated job faster than a website or a phone call: booking, ordering, tracking a delivery, checking in at an event, or reporting from the field. Write down who uses it, what they do in it every week, and what has to happen in your business when they do. That list decides the screens, the backend and the first release, and keeps the project from becoming a brochure in an app store.",
+    "blog.article.mobile-app-development-egypt.section.native-or-cross-platform.title":
+      "Native or cross-platform",
+    "blog.article.mobile-app-development-egypt.section.native-or-cross-platform.text":
+      "For most business apps in Egypt, one cross-platform codebase with React Native or Flutter covers iOS and Android with native performance and one team. Fully native apps make sense when the app depends heavily on device features such as advanced camera processing, Bluetooth hardware or demanding graphics. Either way, plan the native work that cross-platform still needs: push notifications, deep links, sign-in with Apple and Google, and the store build and signing setup.",
+    "blog.article.mobile-app-development-egypt.section.the-backend.title":
+      "The backend is most of the project",
+    "blog.article.mobile-app-development-egypt.section.the-backend.text":
+      "Behind every useful app is a backend: accounts and roles, the orders or bookings themselves, payments, notifications, an admin dashboard, and reports. Many apps also have more than one audience, such as a customer app, a vendor or business app, and a delivery or staff app, all working from the same records. Design that backend and its API first; it decides whether the app stays reliable when real orders, refunds and edge cases arrive.",
+    "blog.article.mobile-app-development-egypt.section.egypt-requirements.title":
+      "Egypt-specific requirements",
+    "blog.article.mobile-app-development-egypt.section.egypt-requirements.text":
+      "Make Arabic and English complete from the first release, with right-to-left layouts and switching language inside the app. Plan payment methods your customers use, such as cards through local gateways like Paymob, wallets, and cash on delivery, and how refunds work. Expect phone-number sign-in with OTP, a wide range of Android devices and network conditions, and customers who will use the app in Arabic on a mid-range phone.",
+    "blog.article.mobile-app-development-egypt.section.store-launch.title":
+      "App Store and Google Play launch",
+    "blog.article.mobile-app-development-egypt.section.store-launch.text":
+      "Both stores review apps against their own policies, so plan for account setup, privacy details, screenshots, test accounts for reviewers, and time for review feedback. On iOS, apps that offer sign-in with Google or Facebook usually also need an equivalent privacy-focused option, such as Sign in with Apple. After launch, each update goes through the same review, so keep the release process, version numbers and crash reporting in place from the start.",
+    "blog.article.mobile-app-development-egypt.section.timeline-and-releases.title":
+      "Timeline and releases",
+    "blog.article.mobile-app-development-egypt.section.timeline-and-releases.text":
+      "A focused first version with one main flow can reach the stores in a few weeks; multi-role apps with payments and an admin dashboard take longer. Estimate after the flows, roles, integrations and data are mapped, then ship a first version that does one job well and improve it from real usage rather than building every feature before launch.",
+    "blog.article.mobile-app-development-egypt.section.choosing-a-team.title":
+      "Questions to ask a mobile app developer in Egypt",
+    "blog.article.mobile-app-development-egypt.section.choosing-a-team.text":
+      "Ask to see apps they shipped to both stores and what they built in each: the app, the backend, or both. Ask how they handle Arabic and right-to-left, payments and refunds, push notifications, store review, and crash monitoring. Ask who owns the source code, the developer accounts and the backend hosting, what support looks like after launch, and how updates are released.",
+    "blog.article.mobile-app-development-egypt.section.how-we-work.title":
+      "How TRAFFODATA builds mobile apps",
+    "blog.article.mobile-app-development-egypt.section.how-we-work.text":
+      "We design the backend, roles and payments first, then build the iOS and Android app, the admin dashboard and the API together, in Arabic and English. Our work includes JAWAD, a React Native booking marketplace for horse riding in Egypt with four user roles, coupons and online payment; Taggz, an AI event photography platform with an App Store app, resumable uploads and subscriptions; and WikiFood, whose backend powers separate vendor, customer and delivery apps. We typically build with React Native or Flutter on the front and Laravel or Node.js behind it.",
+    "blog.article.website-development-egypt.title":
+      "Website development in Egypt: building a fast, bilingual site that brings in business",
+    "blog.article.website-development-egypt.deck":
+      "What to plan before building a website in Egypt: its main job, Arabic and English, mobile speed, search and AI visibility, ownership, and choosing a team.",
+    "blog.article.website-development-egypt.topic": "Web and mobile",
+    "blog.article.website-development-egypt.readTime": "8 min read",
+    "blog.article.website-development-egypt.publishedAt": "December 2026",
+    "blog.article.website-development-egypt.audience":
+      "Business owners, marketing and sales leads in Egypt",
+    "blog.article.website-development-egypt.question":
+      "What should an Egyptian company plan before building a website, and how should it choose who builds it?",
+    "blog.article.website-development-egypt.signal.0.label": "Goal",
+    "blog.article.website-development-egypt.signal.0.value": "Leads, sales or trust",
+    "blog.article.website-development-egypt.signal.1.label": "Must have",
+    "blog.article.website-development-egypt.signal.1.value": "Arabic and English",
+    "blog.article.website-development-egypt.signal.2.label": "Measure",
+    "blog.article.website-development-egypt.signal.2.value": "Speed and enquiries",
+    "blog.article.website-development-egypt.section.one-job.title": "Give the website one main job",
+    "blog.article.website-development-egypt.section.one-job.text":
+      "Most company websites try to say everything and convert no one. Decide what the site is for: enquiries from businesses, online sales, recruiting, or credibility with large clients and partners. Every page should move a visitor toward that action, and the contact or order path should be one tap away on a phone. A clear job also tells you what to measure after launch.",
+    "blog.article.website-development-egypt.section.arabic-and-english.title":
+      "Arabic and English as equals",
+    "blog.article.website-development-egypt.section.arabic-and-english.text":
+      "In Egypt and the Gulf, the Arabic site should be as complete as the English one, with right-to-left layouts, Arabic typography that reads well, and separate addresses for each language so search engines index both. Translation added at the end usually breaks layouts and misses pages; plan both languages from the first design.",
+    "blog.article.website-development-egypt.section.speed-on-mobile.title":
+      "Fast on a mid-range phone",
+    "blog.article.website-development-egypt.section.speed-on-mobile.text":
+      "Most visitors arrive on a phone, often on a mobile network. Keep pages light, load heavy visuals after the main content, and optimize images. Google measures loading, responsiveness and layout stability as Core Web Vitals, and slow pages lose visitors before they read anything. Rich visuals such as 3D or animation are possible, but only if they are loaded carefully.",
+    "blog.article.website-development-egypt.section.search-and-ai.title":
+      "Built to be found in search and AI answers",
+    "blog.article.website-development-egypt.section.search-and-ai.text":
+      "People now ask Google, ChatGPT, Copilot and other AI tools which company to hire. Those tools cite pages that answer the exact question clearly: what you do, for whom, where, and with what proof. Give each main service its own page, answer common buyer questions in plain language, show real projects, and use correct page titles, descriptions, structured data and a sitemap so search engines can read it all.",
+    "blog.article.website-development-egypt.section.content-and-ownership.title":
+      "Content you control and own",
+    "blog.article.website-development-egypt.section.content-and-ownership.text":
+      "Make sure your team can update services, projects and articles without a developer for every change, and that you own the domain, hosting account, code and analytics. Agree who handles security updates, backups and fixes after launch, and how new pages get added as the business grows.",
+    "blog.article.website-development-egypt.section.timeline.title": "How long a website takes",
+    "blog.article.website-development-egypt.section.timeline.text":
+      "A focused company site can be designed and launched in a few weeks once content is ready; content, not code, is usually what delays a website. Bilingual sites, online stores, and sites connected to other systems take longer. Start gathering text, project photos and client approvals early.",
+    "blog.article.website-development-egypt.section.choosing-a-team.title":
+      "Questions to ask a web developer in Egypt",
+    "blog.article.website-development-egypt.section.choosing-a-team.text":
+      "Ask to see live sites they built and test them on your own phone, in Arabic and English. Ask how they handle speed, search visibility and right-to-left layouts, who writes and updates content, who owns the code and accounts, and what support looks like after launch.",
+    "blog.article.website-development-egypt.section.how-we-work.title":
+      "How TRAFFODATA builds websites",
+    "blog.article.website-development-egypt.section.how-we-work.text":
+      "We start from the site's main job and the questions your buyers ask, then design and build in Arabic and English with speed and search in mind. Our work includes Al Nasser's storefront for a retail brand with more than 52 branches in Egypt and Kuwait, which scores 100 for performance and SEO in Google Lighthouse; Medad Al Qemam's interactive corporate site for a Saudi contracting company; and Forsa Logistics' bilingual site for a Saudi freight company. We typically build with React, Next.js and TypeScript.",
     "blog.article.custom-erp-development-egypt.title":
       "Custom ERP development in Egypt: when to build, what to include, and how to choose a partner",
     "blog.article.custom-erp-development-egypt.deck":
@@ -3083,6 +3181,7 @@ export const translations: Record<Locale, Record<string, string>> = {
       "مقالات عملية عن ERP والمخزون والمالية والمستودعات ونقاط البيع وCRM وقرارات البرمجيات المتينة.",
     "blog.hero.backdrop": "ملاحظات",
     "blog.featured": "موجز مختار",
+    "blog.readFeatured": "اقرأ المقال",
     "blog.readingList": "قائمة القراءة.",
     "blog.discuss": "ناقش",
     "blog.article.topic.operations": "العمليات",
@@ -3094,6 +3193,102 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.topic.automation": "الأتمتة",
     "blog.article.topic.telephony": "الاتصالات",
     "blog.article.topic.projects": "قصص المشروعات",
+    "blog.article.topic.development": "الويب والموبايل",
+    "blog.article.mobile-app-development-egypt.title":
+      "تطوير تطبيقات الموبايل في مصر: كيف تخطط وتبني وتطلق تطبيقا يعمل",
+    "blog.article.mobile-app-development-egypt.deck":
+      "دليل عملي للشركات المصرية التي تبني تطبيقا لـ iOS وأندرويد: أصلي أم متعدد المنصات، والخلفية، والعربية، والمدفوعات، ومراجعة المتاجر، واختيار الفريق.",
+    "blog.article.mobile-app-development-egypt.topic": "الويب والموبايل",
+    "blog.article.mobile-app-development-egypt.readTime": "قراءة 9 دقائق",
+    "blog.article.mobile-app-development-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.mobile-app-development-egypt.audience": "المؤسسون ومسؤولو المنتج والتسويق في مصر",
+    "blog.article.mobile-app-development-egypt.question":
+      "ماذا تحتاج الشركة المصرية أن تخطط له قبل بناء تطبيق موبايل، وكيف تختار من يبنيه؟",
+    "blog.article.mobile-app-development-egypt.signal.0.label": "المنصات",
+    "blog.article.mobile-app-development-egypt.signal.0.value": "iOS وأندرويد",
+    "blog.article.mobile-app-development-egypt.signal.1.label": "خطط أولا",
+    "blog.article.mobile-app-development-egypt.signal.1.value": "الخلفية والأدوار",
+    "blog.article.mobile-app-development-egypt.signal.2.label": "ضروري",
+    "blog.article.mobile-app-development-egypt.signal.2.value": "العربية والدفع والملكية",
+    "blog.article.mobile-app-development-egypt.section.start-with-the-job.title":
+      "ابدأ بالمهمة التي يؤديها التطبيق",
+    "blog.article.mobile-app-development-egypt.section.start-with-the-job.text":
+      "يستحق التطبيق مكانه على الهاتف عندما يؤدي مهمة متكررة أسرع من الموقع أو المكالمة: الحجز أو الطلب أو تتبع التوصيل أو تسجيل الحضور في فعالية أو الإبلاغ من الميدان. اكتب من يستخدمه، وماذا يفعل فيه كل أسبوع، وماذا يجب أن يحدث في شركتك عندما يفعل ذلك. هذه القائمة تحدد الشاشات والخلفية والإصدار الأول، وتمنع المشروع من أن يصبح كتيبا تعريفيا في متجر التطبيقات.",
+    "blog.article.mobile-app-development-egypt.section.native-or-cross-platform.title":
+      "أصلي أم متعدد المنصات",
+    "blog.article.mobile-app-development-egypt.section.native-or-cross-platform.text":
+      "في أغلب تطبيقات الأعمال في مصر يغطي كود واحد متعدد المنصات بـ React Native أو Flutter نظامي iOS وأندرويد بأداء أصلي وفريق واحد. والتطبيقات الأصلية بالكامل منطقية عندما يعتمد التطبيق بشدة على خصائص الجهاز مثل معالجة الكاميرا المتقدمة أو أجهزة البلوتوث أو الرسوميات الثقيلة. وفي الحالتين خطط للعمل الأصلي الذي يحتاجه التطبيق متعدد المنصات: الإشعارات والروابط المباشرة وتسجيل الدخول بحسابات Apple و Google وإعداد البناء والتوقيع للمتاجر.",
+    "blog.article.mobile-app-development-egypt.section.the-backend.title":
+      "الخلفية هي أغلب المشروع",
+    "blog.article.mobile-app-development-egypt.section.the-backend.text":
+      "خلف كل تطبيق مفيد خلفية: الحسابات والأدوار، والطلبات أو الحجوزات نفسها، والمدفوعات، والإشعارات، ولوحة إدارة، وتقارير. وكثير من التطبيقات لها أكثر من جمهور، مثل تطبيق العميل وتطبيق التاجر أو النشاط وتطبيق التوصيل أو الموظفين، وكلها تعمل من السجلات نفسها. صمم هذه الخلفية وواجهتها البرمجية أولا، فهي التي تحدد بقاء التطبيق موثوقا عندما تصل الطلبات الحقيقية والمرتجعات والحالات الاستثنائية.",
+    "blog.article.mobile-app-development-egypt.section.egypt-requirements.title":
+      "متطلبات خاصة بمصر",
+    "blog.article.mobile-app-development-egypt.section.egypt-requirements.text":
+      "اجعل العربية والإنجليزية كاملتين من الإصدار الأول مع الاتجاه من اليمين إلى اليسار وتبديل اللغة داخل التطبيق. وخطط لوسائل الدفع التي يستخدمها عملاؤك مثل البطاقات عبر بوابات محلية مثل Paymob والمحافظ والدفع عند الاستلام، وكيف يتم الاسترداد. وتوقع تسجيل الدخول برقم الهاتف ورمز OTP، وتنوعا كبيرا في أجهزة أندرويد وظروف الشبكة، وعملاء سيستخدمون التطبيق بالعربية على هاتف متوسط الإمكانات.",
+    "blog.article.mobile-app-development-egypt.section.store-launch.title":
+      "الإطلاق على App Store و Google Play",
+    "blog.article.mobile-app-development-egypt.section.store-launch.text":
+      "يراجع كل متجر التطبيقات وفق سياساته، فخطط لإعداد الحسابات وتفاصيل الخصوصية ولقطات الشاشة وحسابات تجريبية للمراجعين ووقت للرد على ملاحظات المراجعة. وعلى iOS تحتاج التطبيقات التي تتيح الدخول بحساب Google أو Facebook عادة إلى خيار مكافئ يحمي الخصوصية مثل الدخول بحساب Apple. وبعد الإطلاق يمر كل تحديث بالمراجعة نفسها، فاجعل مسار الإصدار وأرقام النسخ وتقارير الأعطال جاهزة من البداية.",
+    "blog.article.mobile-app-development-egypt.section.timeline-and-releases.title":
+      "المدة والإصدارات",
+    "blog.article.mobile-app-development-egypt.section.timeline-and-releases.text":
+      "يمكن أن يصل إصدار أول مركز بمسار رئيسي واحد إلى المتاجر خلال أسابيع قليلة، بينما تأخذ التطبيقات متعددة الأدوار ذات المدفوعات ولوحة الإدارة وقتا أطول. قدر المدة بعد رسم المسارات والأدوار والتكاملات والبيانات، ثم أطلق إصدارا أول يؤدي مهمة واحدة جيدا وطوره من الاستخدام الحقيقي بدلا من بناء كل الخصائص قبل الإطلاق.",
+    "blog.article.mobile-app-development-egypt.section.choosing-a-team.title":
+      "أسئلة تسألها لمطور تطبيقات في مصر",
+    "blog.article.mobile-app-development-egypt.section.choosing-a-team.text":
+      "اطلب رؤية تطبيقات أطلقها على المتجرين وما الذي بناه في كل منها: التطبيق أم الخلفية أم الاثنين. واسأل كيف يتعامل مع العربية والاتجاه من اليمين إلى اليسار والمدفوعات والاسترداد والإشعارات ومراجعة المتاجر ومراقبة الأعطال. واسأل من يملك الكود المصدري وحسابات المطورين واستضافة الخلفية، وكيف يكون الدعم بعد الإطلاق، وكيف تصدر التحديثات.",
+    "blog.article.mobile-app-development-egypt.section.how-we-work.title":
+      "كيف تبني TRAFFODATA تطبيقات الموبايل",
+    "blog.article.mobile-app-development-egypt.section.how-we-work.text":
+      "نصمم الخلفية والأدوار والمدفوعات أولا، ثم نبني تطبيق iOS وأندرويد ولوحة الإدارة والواجهة البرمجية معا بالعربية والإنجليزية. ويشمل عملنا جواد، منصة حجز مبنية بـ React Native لركوب الخيل في مصر بأربعة أدوار وكوبونات ودفع إلكتروني، وتاجز، منصة تصوير فعاليات بالذكاء الاصطناعي لها تطبيق على App Store ورفع قابل للاستئناف واشتراكات، وويكي فود التي تشغل خلفيتها تطبيقات منفصلة للتاجر والعميل والتوصيل. ونبني عادة بـ React Native أو Flutter في الواجهة و Laravel أو Node.js في الخلفية.",
+    "blog.article.website-development-egypt.title":
+      "تطوير المواقع الإلكترونية في مصر: موقع سريع وثنائي اللغة يجلب العملاء",
+    "blog.article.website-development-egypt.deck":
+      "ما تخطط له قبل بناء موقعك في مصر: مهمته الأساسية، والعربية والإنجليزية، والسرعة على الهاتف، والظهور في البحث والذكاء الاصطناعي، والملكية، واختيار الفريق.",
+    "blog.article.website-development-egypt.topic": "الويب والموبايل",
+    "blog.article.website-development-egypt.readTime": "قراءة 8 دقائق",
+    "blog.article.website-development-egypt.publishedAt": "ديسمبر 2026",
+    "blog.article.website-development-egypt.audience":
+      "أصحاب الشركات ومسؤولو التسويق والمبيعات في مصر",
+    "blog.article.website-development-egypt.question":
+      "ما الذي يجب أن تخطط له الشركة المصرية قبل بناء موقعها، وكيف تختار من يبنيه؟",
+    "blog.article.website-development-egypt.signal.0.label": "الهدف",
+    "blog.article.website-development-egypt.signal.0.value": "عملاء أو مبيعات أو ثقة",
+    "blog.article.website-development-egypt.signal.1.label": "ضروري",
+    "blog.article.website-development-egypt.signal.1.value": "عربي وإنجليزي",
+    "blog.article.website-development-egypt.signal.2.label": "القياس",
+    "blog.article.website-development-egypt.signal.2.value": "السرعة والاستفسارات",
+    "blog.article.website-development-egypt.section.one-job.title": "أعط الموقع مهمة أساسية واحدة",
+    "blog.article.website-development-egypt.section.one-job.text":
+      "تحاول أغلب مواقع الشركات قول كل شيء فلا تقنع أحدا. حدد الغرض من الموقع: استفسارات من الشركات أو مبيعات أونلاين أو توظيف أو مصداقية لدى العملاء والشركاء الكبار. ويجب أن تقرب كل صفحة الزائر من هذا الإجراء، وأن يكون مسار التواصل أو الطلب على بعد لمسة واحدة على الهاتف. والمهمة الواضحة تخبرك أيضا بما تقيسه بعد الإطلاق.",
+    "blog.article.website-development-egypt.section.arabic-and-english.title":
+      "العربية والإنجليزية على قدم المساواة",
+    "blog.article.website-development-egypt.section.arabic-and-english.text":
+      "في مصر والخليج يجب أن يكون الموقع العربي كاملا مثل الإنجليزي، مع الاتجاه من اليمين إلى اليسار وخطوط عربية سهلة القراءة وعناوين منفصلة لكل لغة لتفهرس محركات البحث اللغتين. والترجمة التي تضاف في النهاية تكسر التخطيطات عادة وتنسى صفحات، فخطط للغتين من التصميم الأول.",
+    "blog.article.website-development-egypt.section.speed-on-mobile.title":
+      "سريع على هاتف متوسط الإمكانات",
+    "blog.article.website-development-egypt.section.speed-on-mobile.text":
+      "يصل أغلب الزوار من الهاتف وكثيرا عبر شبكة الموبايل. اجعل الصفحات خفيفة، وحمل المؤثرات الثقيلة بعد المحتوى الأساسي، وحسن الصور. وتقيس Google التحميل وسرعة الاستجابة وثبات التخطيط كمؤشرات أداء الويب الأساسية، والصفحات البطيئة تفقد زوارها قبل أن يقرؤوا شيئا. والمؤثرات الغنية مثل الأبعاد الثلاثية والحركة ممكنة، لكن بشرط تحميلها بعناية.",
+    "blog.article.website-development-egypt.section.search-and-ai.title":
+      "مبني ليظهر في البحث وإجابات الذكاء الاصطناعي",
+    "blog.article.website-development-egypt.section.search-and-ai.text":
+      "يسأل الناس اليوم Google و ChatGPT و Copilot وأدوات الذكاء الاصطناعي الأخرى عن الشركة التي يتعاملون معها. وتستشهد هذه الأدوات بالصفحات التي تجيب عن السؤال بوضوح: ماذا تفعل ولمن وأين وبأي دليل. أعط كل خدمة رئيسية صفحتها الخاصة، وأجب عن أسئلة المشترين الشائعة بلغة بسيطة، واعرض مشروعات حقيقية، واستخدم عناوين وأوصاف صفحات وبيانات منظمة وخريطة موقع صحيحة لتقرأ محركات البحث كل ذلك.",
+    "blog.article.website-development-egypt.section.content-and-ownership.title":
+      "محتوى تتحكم فيه وتملكه",
+    "blog.article.website-development-egypt.section.content-and-ownership.text":
+      "تأكد أن فريقك يستطيع تحديث الخدمات والمشروعات والمقالات دون مطور لكل تعديل، وأنك تملك النطاق وحساب الاستضافة والكود والتحليلات. واتفق على من يتولى التحديثات الأمنية والنسخ الاحتياطي والإصلاحات بعد الإطلاق، وكيف تضاف صفحات جديدة مع نمو النشاط.",
+    "blog.article.website-development-egypt.section.timeline.title": "كم يستغرق بناء الموقع",
+    "blog.article.website-development-egypt.section.timeline.text":
+      "يمكن تصميم موقع شركة مركز وإطلاقه خلال أسابيع قليلة بعد جاهزية المحتوى؛ فالمحتوى لا الكود هو ما يؤخر المواقع عادة. وتأخذ المواقع ثنائية اللغة والمتاجر الإلكترونية والمواقع المرتبطة بأنظمة أخرى وقتا أطول. ابدأ مبكرا في جمع النصوص وصور المشروعات وموافقات العملاء.",
+    "blog.article.website-development-egypt.section.choosing-a-team.title":
+      "أسئلة تسألها لمطور مواقع في مصر",
+    "blog.article.website-development-egypt.section.choosing-a-team.text":
+      "اطلب رؤية مواقع حية بناها وجربها على هاتفك بالعربية والإنجليزية. واسأل كيف يتعامل مع السرعة والظهور في البحث والاتجاه من اليمين إلى اليسار، ومن يكتب المحتوى ويحدثه، ومن يملك الكود والحسابات، وكيف يكون الدعم بعد الإطلاق.",
+    "blog.article.website-development-egypt.section.how-we-work.title":
+      "كيف تبني TRAFFODATA المواقع",
+    "blog.article.website-development-egypt.section.how-we-work.text":
+      "نبدأ من المهمة الأساسية للموقع ومن الأسئلة التي يطرحها مشتروك، ثم نصمم ونبني بالعربية والإنجليزية مع مراعاة السرعة والبحث. ويشمل عملنا واجهة متجر النصر لعلامة تجزئة بأكثر من 52 فرعا في مصر والكويت تحقق 100 في الأداء وتحسين محركات البحث في Google Lighthouse، والموقع المؤسسي التفاعلي لمداد القمم لشركة مقاولات سعودية، والموقع ثنائي اللغة لفرصة للخدمات اللوجستية لشركة نقل سعودية. ونبني عادة بـ React و Next.js و TypeScript.",
     "blog.article.custom-erp-development-egypt.title":
       "تطوير نظام ERP مخصص في مصر: متى تبنيه، وماذا يشمل، وكيف تختار الشريك",
     "blog.article.custom-erp-development-egypt.deck":

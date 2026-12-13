@@ -228,6 +228,13 @@ export function BlogPage() {
                     />
                   ))}
                 </div>
+                <a
+                  href={localizedPath(`/blog/${featuredArticle.slug}`, locale)}
+                  className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-[var(--ink)] px-5 py-3 text-[14px] font-semibold text-[var(--background)] transition-transform duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] hover:-translate-y-0.5 active:scale-[0.97]"
+                >
+                  {t("blog.readFeatured")}
+                  <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+                </a>
               </article>
             </Reveal>
           </div>

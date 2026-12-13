@@ -12,6 +12,8 @@ const indexedSlugs = [
   "laravel-rest-api-business-systems",
   "custom-business-software-egypt",
   "custom-erp-development-egypt",
+  "mobile-app-development-egypt",
+  "website-development-egypt",
   "custom-software-vs-off-the-shelf-egypt",
   "software-project-timeline-3-15-weeks",
   "post-launch-software-support-ownership",

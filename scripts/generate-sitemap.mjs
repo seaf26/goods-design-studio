@@ -9,6 +9,8 @@ const HOME_LASTMOD = "2026-12-02";
 const WORK_LASTMOD = "2026-12-02";
 // Guides published after the September batch, with their own dates.
 const GUIDE_LASTMOD = {
+  "mobile-app-development-egypt": "2026-12-13",
+  "website-development-egypt": "2026-12-13",
   "custom-erp-development-egypt": "2026-12-13",
   "ecommerce-website-design-egypt": "2026-12-12",
   "ip-pbx-voip-phone-system-egypt": "2026-12-12",
@@ -78,6 +80,8 @@ const paths = [
         "laravel-rest-api-business-systems",
         "custom-business-software-egypt",
         "custom-erp-development-egypt",
+        "mobile-app-development-egypt",
+        "website-development-egypt",
         "custom-software-vs-off-the-shelf-egypt",
         "software-project-timeline-3-15-weeks",
         "post-launch-software-support-ownership",

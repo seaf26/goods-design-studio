@@ -19,7 +19,8 @@ export type BlogTopic =
   | "POS"
   | "Automation"
   | "Telephony"
-  | "Projects";
+  | "Projects"
+  | "Development";
 
 export type BlogArticle = {
   slug: string;
@@ -41,6 +42,141 @@ export type BlogArticle = {
 };
 
 export const blogArticles: BlogArticle[] = [
+  {
+    slug: "mobile-app-development-egypt",
+    title: "Mobile app development in Egypt: how to plan, build and launch an app that works",
+    deck: "Planning an iOS and Android app in Egypt: native or cross-platform, the backend, Arabic, payments, App Store and Google Play review, and choosing a team.",
+    topic: "Development",
+    readTime: "9 min read",
+    publishedAt: "December 2026",
+    audience: "Founders, product and marketing leads in Egypt",
+    operatingQuestion:
+      "What does an Egyptian business need to plan before building a mobile app, and how should it choose who builds it?",
+    directAnswer: {
+      en: "Plan the backend, roles and payments before the screens: most app problems in Egypt come from orders, bookings, payments and notifications, not design. Build for iOS and Android with a cross-platform framework such as React Native or Flutter unless you need heavy device features, make Arabic and right-to-left complete from the first release, and choose a team that builds and supports the backend and the store releases, and hands you the code.",
+      ar: "خطط للخلفية والأدوار والمدفوعات قبل الشاشات: أغلب مشكلات التطبيقات في مصر تأتي من الطلبات والحجوزات والمدفوعات والإشعارات لا من التصميم. ابن لـ iOS وأندرويد بإطار متعدد المنصات مثل React Native أو Flutter إلا إذا احتجت خصائص جهاز ثقيلة، واجعل العربية والاتجاه من اليمين إلى اليسار كاملين من الإصدار الأول، واختر فريقا يبني الخلفية وإصدارات المتاجر ويدعمها ويسلمك الكود.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "JAWAD booking app for iOS and Android",
+          ar: "تطبيق حجز جواد لـ iOS وأندرويد",
+        },
+        href: "/work/jawad-horse-riding-booking-platform",
+      },
+      {
+        label: {
+          en: "Taggz AI event photography app and platform",
+          ar: "تطبيق ومنصة تاجز لتصوير الفعاليات",
+        },
+        href: "/work/taggz-ai-event-photography-platform",
+      },
+      {
+        label: {
+          en: "WikiFood backend for vendor, customer and delivery apps",
+          ar: "خلفية ويكي فود لتطبيقات التاجر والعميل والتوصيل",
+        },
+        href: "/work/wikifood-commerce-delivery-backend",
+      },
+      {
+        label: {
+          en: "Apple App Store Review Guidelines",
+          ar: "إرشادات مراجعة متجر Apple",
+        },
+        href: "https://developer.apple.com/app-store/review/guidelines/",
+      },
+      {
+        label: {
+          en: "Google Play Developer Policy Center",
+          ar: "مركز سياسات مطوري Google Play",
+        },
+        href: "https://play.google.com/about/developer-content-policy/",
+      },
+    ],
+    visual: "operations-board",
+    icon: Boxes,
+    detailSections: [
+      "start-with-the-job",
+      "native-or-cross-platform",
+      "the-backend",
+      "egypt-requirements",
+      "store-launch",
+      "timeline-and-releases",
+      "choosing-a-team",
+      "how-we-work",
+    ],
+    datePublished: "2026-12-13",
+    dateModified: "2026-12-13",
+    signals: [
+      { label: "Platforms", value: "iOS and Android" },
+      { label: "Plan first", value: "Backend and roles" },
+      { label: "Must have", value: "Arabic, payments, ownership" },
+    ],
+  },
+  {
+    slug: "website-development-egypt",
+    title: "Website development in Egypt: building a fast, bilingual site that brings in business",
+    deck: "What to plan before building a website in Egypt: its main job, Arabic and English, mobile speed, search and AI visibility, ownership, and choosing a team.",
+    topic: "Development",
+    readTime: "8 min read",
+    publishedAt: "December 2026",
+    audience: "Business owners, marketing and sales leads in Egypt",
+    operatingQuestion:
+      "What should an Egyptian company plan before building a website, and how should it choose who builds it?",
+    directAnswer: {
+      en: "Decide the one job the website must do, such as bringing in leads, selling online, or proving credibility to large clients, then build for that. In Egypt that means complete Arabic and English with right-to-left layouts, fast loading on mid-range phones, pages that answer what buyers search for, and a site whose code, domain, hosting and content you own.",
+      ar: "حدد المهمة الأساسية للموقع، مثل جلب العملاء المحتملين أو البيع أونلاين أو إثبات المصداقية لدى العملاء الكبار، ثم ابن من أجلها. وفي مصر يعني ذلك عربية وإنجليزية كاملتين مع الاتجاه من اليمين إلى اليسار، وتحميلا سريعا على الهواتف متوسطة الإمكانات، وصفحات تجيب عما يبحث عنه المشترون، وموقعا تملك كوده ونطاقه واستضافته ومحتواه.",
+    },
+    evidence: [
+      {
+        label: {
+          en: "Al Nasser storefront (Lighthouse 100)",
+          ar: "واجهة متجر النصر (Lighthouse 100)",
+        },
+        href: "/work/alnasser-ecommerce",
+      },
+      {
+        label: {
+          en: "Medad Al Qemam corporate website",
+          ar: "الموقع المؤسسي لمداد القمم",
+        },
+        href: "/work/medad-alqemam",
+      },
+      {
+        label: {
+          en: "Forsa Logistics bilingual website",
+          ar: "موقع فرصة للخدمات اللوجستية ثنائي اللغة",
+        },
+        href: "/work/forsa-logistics-website",
+      },
+      {
+        label: {
+          en: "Google: Core Web Vitals",
+          ar: "Google: مؤشرات أداء الويب الأساسية",
+        },
+        href: "https://web.dev/articles/vitals",
+      },
+    ],
+    visual: "operations-board",
+    icon: LineChart,
+    detailSections: [
+      "one-job",
+      "arabic-and-english",
+      "speed-on-mobile",
+      "search-and-ai",
+      "content-and-ownership",
+      "timeline",
+      "choosing-a-team",
+      "how-we-work",
+    ],
+    datePublished: "2026-12-13",
+    dateModified: "2026-12-13",
+    signals: [
+      { label: "Goal", value: "Leads, sales or trust" },
+      { label: "Must have", value: "Arabic and English" },
+      { label: "Measure", value: "Speed and enquiries" },
+    ],
+  },
   {
     slug: "custom-erp-development-egypt",
     title:
@@ -1265,6 +1401,7 @@ export const blogTopics: BlogTopic[] = [
   "Automation",
   "Telephony",
   "Projects",
+  "Development",
 ];
 
 export function getBlogArticle(slug: string) {
