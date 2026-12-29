@@ -3,7 +3,7 @@
   <url>
     <loc>https://traffodata.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -766,9 +766,9 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://traffodata.com/ar/</loc>
+    <loc>https://traffodata.com/ar</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://traffodata.com/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://traffodata.com/ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://traffodata.com/"/>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>

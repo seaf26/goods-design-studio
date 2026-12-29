@@ -102,7 +102,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             {t("root.error.tryAgain")}
           </button>
           <a
-            href={locale === "ar" ? "/ar/" : "/"}
+            href={locale === "ar" ? "/ar" : "/"}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground hover:bg-accent"
           >
             {t("root.goHome")}

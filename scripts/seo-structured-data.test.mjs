@@ -64,14 +64,21 @@ try {
     "/blog/example?topic=seo#notes",
   );
   assert.equal(localizedPath("/ar/", "en"), "/");
-  assert.equal(localizedPath("/", "ar"), "/ar/");
+  assert.equal(localizedPath("/", "ar"), "/ar", "/ar/ redirects, so links should use /ar");
+  assert.equal(localizedPath("/ar", "en"), "/");
+  assert.equal(localizedPath("/ar", "ar"), "/ar");
+  assert.equal(localizedPath("/ar/", "ar"), "/ar");
+  assert.equal(localizedPath("/#about", "ar"), "/ar#about");
+  assert.equal(localizedPath("/ar#about", "en"), "/#about");
+  assert.equal(localizedPath("/ar?topic=seo", "en"), "/?topic=seo");
+  assert.equal(localizedPath("/article", "en"), "/article");
   assert.equal(
     organizationJsonLd("ar").description,
     "تبني TRAFFODATA وتدعم برمجيات تشغيلية مخصصة للشركات في مصر والخليج والأسواق الدولية التي تجاوزت الجداول والأدوات المنفصلة.",
   );
   assert.equal(
     arabicHome.links.find((link) => link.rel === "canonical").href,
-    "https://traffodata.com/ar/",
+    "https://traffodata.com/ar",
     "Arabic homepage should use an Arabic canonical URL",
   );
   assert.equal(
@@ -85,7 +92,7 @@ try {
       .map(({ hrefLang, href }) => [hrefLang, href]),
     [
       ["en", "https://traffodata.com/"],
-      ["ar", "https://traffodata.com/ar/"],
+      ["ar", "https://traffodata.com/ar"],
       ["x-default", "https://traffodata.com/"],
     ],
     "Arabic homepage should advertise English, Arabic, and x-default alternates",
@@ -102,7 +109,7 @@ try {
   assert.deepEqual(
     arabicNavigation.itemListElement.map((item) => item.url),
     [
-      "https://traffodata.com/ar/",
+      "https://traffodata.com/ar",
       "https://traffodata.com/ar/work",
       "https://traffodata.com/ar/blog",
       "https://traffodata.com/ar/contact",
