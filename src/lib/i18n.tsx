@@ -1709,37 +1709,45 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.digital-storefront-egypt.section.decision.text":
       "Ask whether one person can answer three questions without opening five tools: what did the customer order, where is it now, and what must happen next? If not, the next investment is probably not another storefront feature. It is the connected operational layer underneath it.",
     "blog.article.ecommerce-software-egypt.title":
-      "Ecommerce software in Egypt: connect the storefront to the work behind it",
+      "E-commerce software in Egypt: who can build your online store, and what it should include",
     "blog.article.ecommerce-software-egypt.deck":
-      "A practical guide to ecommerce software in Egypt: catalog, cash on delivery, payments, inventory, delivery, and the operating data that keeps orders moving.",
+      "How to choose between a ready-made platform, a freelancer, and a software company for an online store in Egypt, what the build should cover, and what to ask before you sign.",
     "blog.article.ecommerce-software-egypt.topic": "ERP",
-    "blog.article.ecommerce-software-egypt.readTime": "7 min read",
+    "blog.article.ecommerce-software-egypt.readTime": "5 min read",
     "blog.article.ecommerce-software-egypt.publishedAt": "September 2026",
     "blog.article.ecommerce-software-egypt.audience": "Commerce, founders, operations",
     "blog.article.ecommerce-software-egypt.question":
-      "Does every order create one shared operational record?",
-    "blog.article.ecommerce-software-egypt.signal.0.label": "Demand",
-    "blog.article.ecommerce-software-egypt.signal.0.value": "COD + card",
-    "blog.article.ecommerce-software-egypt.signal.1.label": "Control",
-    "blog.article.ecommerce-software-egypt.signal.1.value": "Live stock",
-    "blog.article.ecommerce-software-egypt.signal.2.label": "Output",
-    "blog.article.ecommerce-software-egypt.signal.2.value": "Fewer handoffs",
-    "blog.article.ecommerce-software-egypt.section.storefront-is-not-system.title":
-      "The storefront is not the operating system",
-    "blog.article.ecommerce-software-egypt.section.storefront-is-not-system.text":
-      "A storefront can collect an order, but the business still needs to reserve stock, confirm payment, assign fulfillment, coordinate delivery, and answer the customer. Ecommerce software becomes useful when those states live in one model instead of being passed between a store, spreadsheet, courier portal, and chat thread.",
+      "Who will be responsible when an order goes wrong: the store, the courier, or the software company?",
+    "blog.article.ecommerce-software-egypt.signal.0.label": "Build",
+    "blog.article.ecommerce-software-egypt.signal.0.value": "Platform or custom",
+    "blog.article.ecommerce-software-egypt.signal.1.label": "Payment",
+    "blog.article.ecommerce-software-egypt.signal.1.value": "COD + card",
+    "blog.article.ecommerce-software-egypt.signal.2.label": "Ownership",
+    "blog.article.ecommerce-software-egypt.signal.2.value": "Code and data",
+    "blog.article.ecommerce-software-egypt.section.who-can-build.title":
+      "Who can build an online store in Egypt?",
+    "blog.article.ecommerce-software-egypt.section.who-can-build.text":
+      "There are three realistic routes. A ready-made platform lets you open quickly with a standard catalog and checkout, and you accept its rules and running fees. A freelancer or small studio can set up that platform, adjust the design, and add a few features, which works while the business is simple and one person can hold all the knowledge. A software company makes sense when the store is part of a larger operation: several branches, shared stock, special pricing, courier and accounting links, or apps for customers and drivers. Start with the simplest route that can handle the orders you expect next year, not only the ones you have today.",
+    "blog.article.ecommerce-software-egypt.section.build-scope.title":
+      "What should the build include?",
+    "blog.article.ecommerce-software-egypt.section.build-scope.text":
+      "Ask for more than pages. A working store needs products with variations and prices, live stock, a cart and checkout, card payment and cash on delivery, delivery zones and fees, order statuses, returns and refunds, customer accounts, discount rules, and Arabic and English content. Behind it, the team needs an order queue, stock adjustments, staff permissions, and reports finance can use. If a proposal describes only the design and the number of pages, the part that runs the business is missing.",
     "blog.article.ecommerce-software-egypt.section.egypt-order-path.title":
-      "Map the order path used in Egypt",
+      "Map the order path before you ask for a price",
     "blog.article.ecommerce-software-egypt.section.egypt-order-path.text":
-      "Start with the real mix of cash on delivery, card payments, bank transfers, WhatsApp follow-up, branch stock, and local delivery partners. The goal is not to add every integration on day one. It is to make the owner of each state clear, from confirmation to failed delivery, return, refund, and reconciliation.",
-    "blog.article.ecommerce-software-egypt.section.integration-checklist.title":
-      "The integration checklist",
-    "blog.article.ecommerce-software-egypt.section.integration-checklist.text":
-      "Validate catalog ownership, stock reservations, price rules, payment status, delivery status, customer history, notifications, permissions, and audit events. A good ecommerce platform should make exceptions visible and recoverable, not hide them behind a green order count.",
-    "blog.article.ecommerce-software-egypt.section.decision.title":
-      "Choose the layer that is missing",
-    "blog.article.ecommerce-software-egypt.section.decision.text":
-      "If the storefront is fine but operations are scattered, improve the connected order layer. If stock and finance are already reliable, focus on the customer-facing experience. The right investment follows the broken handoff rather than the loudest feature request.",
+      "Write down what happens to one order from the moment it is placed. Who confirms it, by phone or WhatsApp? Which branch reserves the stock? When does a cash on delivery order count as paid? What happens when the customer is not at home, or returns one item out of three? These answers decide most of the work. Two companies can only give you comparable quotes if both are pricing the same path.",
+    "blog.article.ecommerce-software-egypt.section.cost-timeline.title":
+      "What affects the cost and the timeline?",
+    "blog.article.ecommerce-software-egypt.section.cost-timeline.text":
+      "The main drivers are the number of integrations, user roles, and apps, not the number of pages. A store on a ready-made platform is the smallest job. Connecting payment, couriers, stock, and accounting adds work for each system, and mobile apps for customers or drivers add more. Moving products and customers from an old system also takes time. Ask each company to split its quote into a first release and later phases, and to list running costs separately: hosting, payment fees, messages, and support.",
+    "blog.article.ecommerce-software-egypt.section.choose-company.title":
+      "Which company should you contact?",
+    "blog.article.ecommerce-software-egypt.section.choose-company.text":
+      "Contact two or three and give them all the same written order path. Ask to see a store or commerce system they built, and which part of it was their work. Ask who will be on your project, how they handle cash on delivery and failed deliveries, and what happens when a payment succeeds but the order does not save. Confirm that you will own the code, the data, and the domain and hosting accounts. Be careful with a company that quotes a fixed price before asking how your orders work. A good one will question your process first.",
+    "blog.article.ecommerce-software-egypt.section.after-launch.title":
+      "Agree on what happens after launch",
+    "blog.article.ecommerce-software-egypt.section.after-launch.text":
+      "A store needs attention every week: payment errors, courier changes, new products, busy seasons, and security updates. Before signing, agree who monitors the store, how quickly problems are answered, what support costs, and how small improvements are requested. Ask for access to the hosting, the code, and a backup of the data from the first day, so you can change supplier later without starting again.",
     "blog.article.laravel-rest-api-business-systems.title":
       "Laravel REST APIs for business systems: what to connect first",
     "blog.article.laravel-rest-api-business-systems.deck":
@@ -4137,35 +4145,44 @@ export const translations: Record<Locale, Record<string, string>> = {
     "blog.article.digital-storefront-egypt.section.decision.text":
       "اسأل هل يستطيع شخص واحد الإجابة عن ثلاثة أسئلة دون فتح خمس أدوات: ماذا طلب العميل، وأين يوجد الطلب الآن، وما الذي يجب أن يحدث بعد ذلك؟ إذا لم يكن ذلك ممكنا، فغالبا لا يحتاج الاستثمار التالي إلى ميزة أخرى في المتجر، بل إلى طبقة تشغيل مترابطة خلفه.",
     "blog.article.ecommerce-software-egypt.title":
-      "برامج التجارة الإلكترونية في مصر: اربط المتجر بالعمل خلفه",
+      "برامج التجارة الإلكترونية في مصر: من ينشئ متجرك الإلكتروني وماذا يجب أن يشمل؟",
     "blog.article.ecommerce-software-egypt.deck":
-      "دليل عملي لبرامج التجارة الإلكترونية في مصر: الكتالوج والدفع عند الاستلام والمدفوعات والمخزون والتوصيل والبيانات التشغيلية التي تحافظ على حركة الطلبات.",
+      "كيف تختار بين منصة جاهزة ومطور مستقل وشركة برمجيات لإنشاء متجر إلكتروني في مصر، وما الذي يجب أن يشمله التنفيذ، وما الأسئلة التي تطرحها قبل التعاقد.",
     "blog.article.ecommerce-software-egypt.topic": "ERP",
-    "blog.article.ecommerce-software-egypt.readTime": "قراءة 7 دقائق",
+    "blog.article.ecommerce-software-egypt.readTime": "قراءة 5 دقائق",
     "blog.article.ecommerce-software-egypt.publishedAt": "سبتمبر 2026",
     "blog.article.ecommerce-software-egypt.audience": "التجارة، المؤسسون، العمليات",
-    "blog.article.ecommerce-software-egypt.question": "هل ينشئ كل طلب سجلا تشغيليا مشتركا واحدا؟",
-    "blog.article.ecommerce-software-egypt.signal.0.label": "الطلب",
-    "blog.article.ecommerce-software-egypt.signal.0.value": "دفع عند الاستلام + بطاقة",
-    "blog.article.ecommerce-software-egypt.signal.1.label": "التحكم",
-    "blog.article.ecommerce-software-egypt.signal.1.value": "مخزون مباشر",
-    "blog.article.ecommerce-software-egypt.signal.2.label": "المخرج",
-    "blog.article.ecommerce-software-egypt.signal.2.value": "نقاط تسليم أقل",
-    "blog.article.ecommerce-software-egypt.section.storefront-is-not-system.title":
-      "المتجر ليس نظام التشغيل",
-    "blog.article.ecommerce-software-egypt.section.storefront-is-not-system.text":
-      "يمكن للمتجر استقبال الطلب، لكن العمل ما زال يحتاج إلى حجز المخزون وتأكيد الدفع وتحديد المسؤول عن التجهيز وتنسيق التوصيل والرد على العميل. تصبح برامج التجارة الإلكترونية مفيدة عندما تعيش هذه الحالات في نموذج واحد بدلا من انتقالها بين متجر وجدول وبوابة توصيل ومحادثة.",
+    "blog.article.ecommerce-software-egypt.question":
+      "من المسؤول عندما يتعثر الطلب: المتجر أم شركة الشحن أم شركة البرمجيات؟",
+    "blog.article.ecommerce-software-egypt.signal.0.label": "التنفيذ",
+    "blog.article.ecommerce-software-egypt.signal.0.value": "منصة أو نظام مخصص",
+    "blog.article.ecommerce-software-egypt.signal.1.label": "الدفع",
+    "blog.article.ecommerce-software-egypt.signal.1.value": "عند الاستلام + بطاقة",
+    "blog.article.ecommerce-software-egypt.signal.2.label": "الملكية",
+    "blog.article.ecommerce-software-egypt.signal.2.value": "الكود والبيانات",
+    "blog.article.ecommerce-software-egypt.section.who-can-build.title":
+      "من يستطيع إنشاء متجر إلكتروني في مصر؟",
+    "blog.article.ecommerce-software-egypt.section.who-can-build.text":
+      "أمامك ثلاث طرق واقعية. المنصة الجاهزة تتيح لك البدء بسرعة بكتالوج وخطوات شراء قياسية، مقابل الالتزام بقواعدها ورسومها المستمرة. والمطور المستقل أو الاستوديو الصغير يمكنه إعداد هذه المنصة وتعديل التصميم وإضافة خصائص قليلة، وهذا مناسب ما دام العمل بسيطا ويمكن لشخص واحد أن يلم بكل تفاصيله. أما شركة البرمجيات فهي الاختيار المنطقي عندما يكون المتجر جزءا من عملية أكبر: عدة فروع، أو مخزون مشترك، أو أسعار خاصة، أو ربط مع الشحن والحسابات، أو تطبيقات للعملاء والمندوبين. ابدأ بأبسط طريقة تستوعب الطلبات التي تتوقعها في العام القادم، لا طلبات اليوم فقط.",
+    "blog.article.ecommerce-software-egypt.section.build-scope.title":
+      "ماذا يجب أن يشمل تنفيذ المتجر؟",
+    "blog.article.ecommerce-software-egypt.section.build-scope.text":
+      "اطلب أكثر من الصفحات. يحتاج المتجر إلى منتجات بخياراتها وأسعارها، ومخزون محدث، وسلة وخطوات شراء، ودفع بالبطاقة وعند الاستلام، ومناطق توصيل ورسومها، وحالات للطلب، ومرتجعات واسترداد، وحسابات للعملاء، وقواعد للخصومات، ومحتوى بالعربية والإنجليزية. وخلف ذلك يحتاج الفريق إلى قائمة طلبات وتسويات مخزون وصلاحيات للموظفين وتقارير تفيد الإدارة المالية. إذا كان العرض يصف التصميم وعدد الصفحات فقط، فالجزء الذي يدير العمل غير موجود.",
     "blog.article.ecommerce-software-egypt.section.egypt-order-path.title":
-      "ارسم مسار الطلب المستخدم في مصر",
+      "ارسم مسار الطلب قبل أن تطلب السعر",
     "blog.article.ecommerce-software-egypt.section.egypt-order-path.text":
-      "ابدأ بالمزيج الحقيقي من الدفع عند الاستلام والبطاقات والتحويلات البنكية والمتابعة عبر واتساب ومخزون الفروع وشركاء التوصيل المحليين. الهدف ليس إضافة كل تكامل في اليوم الأول، بل جعل مالك كل حالة واضحا من التأكيد إلى فشل التوصيل والإرجاع والاسترداد والمطابقة المالية.",
-    "blog.article.ecommerce-software-egypt.section.integration-checklist.title":
-      "قائمة التحقق من التكامل",
-    "blog.article.ecommerce-software-egypt.section.integration-checklist.text":
-      "تحقق من ملكية الكتالوج وحجوزات المخزون وقواعد الأسعار وحالة الدفع وحالة التوصيل وسجل العميل والإشعارات والصلاحيات وأحداث التدقيق. يجب أن تجعل منصة التجارة الاستثناءات واضحة وقابلة للمعالجة، لا أن تخفيها خلف عداد طلبات أخضر.",
-    "blog.article.ecommerce-software-egypt.section.decision.title": "اختر الطبقة الناقصة",
-    "blog.article.ecommerce-software-egypt.section.decision.text":
-      "إذا كان المتجر جيدا لكن العمليات متفرقة، حسّن طبقة الطلب المترابطة. وإذا كان المخزون والمالية موثوقين بالفعل، ركز على تجربة العميل. الاستثمار الصحيح يتبع نقطة التسليم المكسورة لا طلب الميزة الأعلى صوتا.",
+      "اكتب ما يحدث لطلب واحد منذ لحظة تسجيله. من يؤكده، بالهاتف أم عبر واتساب؟ أي فرع يحجز المخزون؟ متى يعتبر طلب الدفع عند الاستلام مدفوعا؟ ماذا يحدث إذا لم يكن العميل في المنزل، أو أعاد منتجا واحدا من ثلاثة؟ هذه الإجابات تحدد معظم العمل. ولا يمكنك مقارنة عرضين من شركتين إلا إذا كانتا تسعران المسار نفسه.",
+    "blog.article.ecommerce-software-egypt.section.cost-timeline.title":
+      "ما الذي يؤثر في التكلفة والمدة؟",
+    "blog.article.ecommerce-software-egypt.section.cost-timeline.text":
+      "العوامل الأساسية هي عدد التكاملات وأدوار المستخدمين والتطبيقات، لا عدد الصفحات. المتجر على منصة جاهزة هو أصغر مشروع. وربط الدفع والشحن والمخزون والحسابات يضيف عملا مع كل نظام، وتطبيقات الموبايل للعملاء أو المندوبين تضيف المزيد. كما يحتاج نقل المنتجات والعملاء من نظام قديم إلى وقت. اطلب من كل شركة تقسيم عرضها إلى إصدار أول ومراحل لاحقة، مع ذكر التكاليف المستمرة منفصلة: الاستضافة ورسوم الدفع والرسائل والدعم.",
+    "blog.article.ecommerce-software-egypt.section.choose-company.title": "أي شركة تتواصل معها؟",
+    "blog.article.ecommerce-software-egypt.section.choose-company.text":
+      "تواصل مع شركتين أو ثلاث وقدم لها جميعا مسار الطلب المكتوب نفسه. اطلب رؤية متجر أو نظام تجارة نفذته الشركة، واسأل عن الجزء الذي تولته منه. اسأل من سيعمل على مشروعك، وكيف تعالج الشركة الدفع عند الاستلام ومحاولات التوصيل الفاشلة، وماذا يحدث إذا نجح الدفع ولم يحفظ الطلب. تأكد من أنك ستملك الكود والبيانات وحسابات النطاق والاستضافة. واحذر من شركة تعطيك سعرا نهائيا قبل أن تسأل كيف تعمل طلباتك. الشركة الجيدة تبدأ بالسؤال عن طريقة عملك.",
+    "blog.article.ecommerce-software-egypt.section.after-launch.title":
+      "اتفق على ما يحدث بعد الإطلاق",
+    "blog.article.ecommerce-software-egypt.section.after-launch.text":
+      "يحتاج المتجر إلى متابعة كل أسبوع: أخطاء الدفع، وتغييرات شركات الشحن، والمنتجات الجديدة، والمواسم المزدحمة، وتحديثات الأمان. قبل التوقيع، اتفق على من يراقب المتجر، وسرعة الرد على المشكلات، وتكلفة الدعم، وطريقة طلب التحسينات الصغيرة. واطلب من اليوم الأول صلاحية الوصول إلى الاستضافة والكود ونسخة احتياطية من البيانات، حتى تستطيع تغيير المورد لاحقا دون البدء من جديد.",
     "blog.article.laravel-rest-api-business-systems.title":
       "واجهات Laravel REST لأنظمة الأعمال: ما الذي يجب ربطه أولا؟",
     "blog.article.laravel-rest-api-business-systems.deck":

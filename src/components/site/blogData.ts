@@ -843,6 +843,13 @@ export const blogArticles: BlogArticle[] = [
         },
         href: "/work/wikifood-commerce-delivery-backend",
       },
+      {
+        label: {
+          en: "Guide: who can build your online store in Egypt",
+          ar: "دليل: من ينشئ متجرك الإلكتروني في مصر",
+        },
+        href: "/blog/ecommerce-software-egypt",
+      },
     ],
     visual: "operations-board",
     icon: ShoppingCart,
@@ -1066,16 +1073,18 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "ecommerce-software-egypt",
-    title: "Ecommerce software in Egypt: connect the storefront to the work behind it",
-    deck: "A practical guide to ecommerce software in Egypt: catalog, cash on delivery, payments, inventory, delivery, and the operating data that keeps orders moving.",
+    title:
+      "E-commerce software in Egypt: who can build your online store, and what it should include",
+    deck: "How to choose between a ready-made platform, a freelancer, and a software company for an online store in Egypt, what the build should cover, and what to ask before you sign.",
     topic: "ERP",
-    readTime: "7 min read",
+    readTime: "5 min read",
     publishedAt: "September 2026",
     audience: "Commerce, founders, operations",
-    operatingQuestion: "Does every order create one shared operational record?",
+    operatingQuestion:
+      "Who will be responsible when an order goes wrong: the store, the courier, or the software company?",
     directAnswer: {
-      en: "For an Egypt ecommerce operation, evaluate software as one order flow: catalog, payment or cash on delivery, stock reservation, fulfillment, delivery, returns, and reconciliation. Connect those states before optimizing the storefront alone.",
-      ar: "قيّم برمجيات التجارة الإلكترونية في مصر كتدفق طلب واحد يشمل الكتالوج والدفع أو الدفع عند الاستلام وحجز المخزون والتجهيز والتوصيل والمرتجعات والتسوية. اربط هذه الحالات قبل تحسين واجهة المتجر وحدها.",
+      en: "A ready-made store platform suits a simple catalog with standard checkout. A freelancer or small studio can set up or customise one. Choose a software company when the store must connect to branch stock, cash on delivery, couriers, accounting, or mobile apps. Whoever builds it, agree in writing on the order flow, the integrations, who owns the code and data, and who supports the store after launch.",
+      ar: "تناسب المنصة الجاهزة متجرا بكتالوج بسيط وخطوات شراء قياسية. ويمكن لمطور مستقل أو استوديو صغير إعدادها أو تعديلها. اختر شركة برمجيات عندما يجب ربط المتجر بمخزون الفروع أو الدفع عند الاستلام أو شركات الشحن أو الحسابات أو تطبيقات الموبايل. وأيا كان المنفذ، اتفق كتابة على مسار الطلب والتكاملات وملكية الكود والبيانات ومن يدعم المتجر بعد الإطلاق.",
     },
     evidence: [
       {
@@ -1085,21 +1094,37 @@ export const blogArticles: BlogArticle[] = [
         },
         href: "/work/wikifood-commerce-delivery-backend",
       },
+      {
+        label: {
+          en: "Elnasser e-commerce and logistics backend",
+          ar: "النظام الخلفي للتجارة الإلكترونية واللوجستيات للناصر",
+        },
+        href: "/work/elnasser-backend-dashboard",
+      },
+      {
+        label: {
+          en: "Guide: e-commerce website design in Egypt",
+          ar: "دليل: تصميم مواقع التجارة الإلكترونية في مصر",
+        },
+        href: "/blog/ecommerce-website-design-egypt",
+      },
     ],
     visual: "operations-board",
     icon: ScanBarcode,
     detailSections: [
-      "storefront-is-not-system",
+      "who-can-build",
+      "build-scope",
       "egypt-order-path",
-      "integration-checklist",
-      "decision",
+      "cost-timeline",
+      "choose-company",
+      "after-launch",
     ],
     datePublished: "2026-09-24",
-    dateModified: "2026-09-26",
+    dateModified: "2026-12-30",
     signals: [
-      { label: "Demand", value: "COD + card" },
-      { label: "Control", value: "Live stock" },
-      { label: "Output", value: "Fewer handoffs" },
+      { label: "Build", value: "Platform or custom" },
+      { label: "Payment", value: "COD + card" },
+      { label: "Ownership", value: "Code and data" },
     ],
   },
   {
