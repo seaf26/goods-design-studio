@@ -9,6 +9,7 @@ const HOME_LASTMOD = "2026-12-02";
 const WORK_LASTMOD = "2026-12-02";
 // Guides published after the September batch, with their own dates.
 const GUIDE_LASTMOD = {
+  "ecommerce-software-egypt": "2026-12-30",
   "mobile-app-development-egypt": "2026-12-13",
   "website-development-egypt": "2026-12-13",
   "custom-erp-development-egypt": "2026-12-13",
