@@ -72,11 +72,9 @@ export function BlurText({
         const content = animateBy === "words" && index < units.length - 1 ? `${unit} ` : unit;
 
         return (
-          <span
-            key={`${unit}-${index}`}
-            aria-hidden
-            className="inline-block overflow-hidden align-top"
-          >
+          // No overflow clipping here: headings use a line height shorter than the
+          // glyphs, so a clipped box cuts off descenders (g, y, p) and Arabic marks.
+          <span key={`${unit}-${index}`} aria-hidden className="inline-block align-top">
             <motion.span
               className={`inline-block whitespace-pre ${
                 isLcpSafe ? "will-change-transform" : "will-change-[transform,filter,opacity]"
