@@ -111,34 +111,6 @@ export const workBannerData = {
         banner: "/work-banners/out-seller-2.webp",
         bannerFamily: "commerce",
     },
-    "hunter": {
-        banner: "/work-banners/hunter.webp",
-        bannerFamily: "specialty",
-    },
-    "gameing": {
-        banner: "/work-banners/gameing.webp",
-        bannerFamily: "specialty",
-    },
-    "spiro": {
-        banner: "/work-banners/spiro.webp",
-        bannerFamily: "specialty",
-    },
-    "halaa-bazaar": {
-        banner: "/work-banners/halaa-bazaar.webp",
-        bannerFamily: "commerce",
-    },
-    "shopwise": {
-        banner: "/work-banners/shopwise.webp",
-        bannerFamily: "commerce",
-    },
-    "e-commerce-gamel": {
-        banner: "/work-banners/e-commerce-gamel.webp",
-        bannerFamily: "commerce",
-    },
-    "kids": {
-        banner: "/work-banners/kids.webp",
-        bannerFamily: "commerce",
-    },
     "behance-sync-gym-app": {
         banner: "/work-banners/behance-sync-gym-app.webp",
         bannerFamily: "mobile",

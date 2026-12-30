@@ -98,13 +98,6 @@ Laravel, PHP and Node.js on the backend; React, Next.js and Flutter for web and 
 - [Seller-tech](https://traffodata.com/work/out-seller)
 - [Edu Chain](https://traffodata.com/work/edu-chain)
 - [Out Seller](https://traffodata.com/work/out-seller-2)
-- [Hunter](https://traffodata.com/work/hunter)
-- [Online Games site](https://traffodata.com/work/gameing)
-- [Spiro Spates](https://traffodata.com/work/spiro)
-- [Halaa-Bazaar](https://traffodata.com/work/halaa-bazaar)
-- [ShopWise](https://traffodata.com/work/shopwise)
-- [E-commerce Laravel](https://traffodata.com/work/e-commerce-gamel)
-- [our kids](https://traffodata.com/work/kids)
 
 ## Contact
 
