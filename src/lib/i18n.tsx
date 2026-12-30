@@ -20,10 +20,12 @@ export function localeFromPathname(pathname: string): Locale {
 
 export function localizedPath(path = "/", locale: Locale = DEFAULT_LOCALE) {
   const normalized = path.startsWith("/") ? path : `/${path}`;
-  const englishPath = normalized === "/ar" ? "/" : normalized.replace(/^\/ar(?=\/|$)/, "");
+  const withoutLocale = normalized.replace(/^\/ar(?=[/?#]|$)/, "");
+  const englishPath = withoutLocale.startsWith("/") ? withoutLocale : `/${withoutLocale}`;
 
-  if (locale === "en") return englishPath || "/";
-  return englishPath === "/" ? "/ar/" : `/ar${englishPath}`;
+  if (locale === "en") return englishPath;
+  // The host redirects /ar/ to /ar, so the Arabic home page has no trailing slash.
+  return `/ar${englishPath.replace(/^\/(?=[?#]|$)/, "")}`;
 }
 
 export const localeLabels: Record<Locale, string> = {

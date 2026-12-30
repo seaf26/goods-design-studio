@@ -49,8 +49,10 @@ assert(
 
 const sitemap = read("public/sitemap.xml");
 assert(
-  sitemap.includes("https://traffodata.com/ar/"),
-  "sitemap should include the Arabic homepage.",
+  sitemap.includes("<loc>https://traffodata.com/ar</loc>") &&
+    !sitemap.includes('https://traffodata.com/ar/"') &&
+    !sitemap.includes("https://traffodata.com/ar/<"),
+  "sitemap should list the Arabic homepage without a trailing slash.",
 );
 assert(
   sitemap.includes("https://traffodata.com/ar/blog/warehouse-management-software-egypt"),
