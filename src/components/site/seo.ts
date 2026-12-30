@@ -116,6 +116,55 @@ export function iconLinks() {
   ];
 }
 
+const MAX_TITLE_LENGTH = 65;
+const MAX_DESCRIPTION_LENGTH = 160;
+const MIN_SENTENCE_LENGTH = 80;
+
+/** Adds the brand to a page title only when the result still fits in search results. */
+export function brandedTitle(title: string) {
+  const branded = `${title} | TRAFFODATA`;
+  return branded.length <= MAX_TITLE_LENGTH ? branded : title;
+}
+
+/** Shortens long page copy for search results, at a sentence end when there is one. */
+export function metaDescription(text: string) {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= MAX_DESCRIPTION_LENGTH) return clean;
+
+  const sentenceEnds = [...clean.matchAll(/[.!?؟](?=\s)/g)]
+    .map((match) => match.index + 1)
+    .filter((end) => end >= MIN_SENTENCE_LENGTH && end <= MAX_DESCRIPTION_LENGTH);
+  const sentenceEnd = sentenceEnds.at(-1);
+  if (sentenceEnd) return clean.slice(0, sentenceEnd);
+
+  const cut = clean.slice(0, MAX_DESCRIPTION_LENGTH);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,،;:.-]+$/, "")}…`;
+}
+
+// Only the brand images have a known size; project screenshots vary.
+const SOCIAL_IMAGE_SIZE = { width: "1200", height: "630" };
+const IMAGE_TYPES: Record<string, string> = {
+  png: "image/png",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  webp: "image/webp",
+};
+
+function socialImageMeta(image: string) {
+  const isBrandImage = [BRAND_ASSETS.ogCairoLight, BRAND_ASSETS.ogCairoDark].includes(image);
+  const type = IMAGE_TYPES[image.split("?")[0].split(".").pop()?.toLowerCase() ?? ""];
+
+  return [
+    ...(isBrandImage
+      ? [
+          { property: "og:image:width", content: SOCIAL_IMAGE_SIZE.width },
+          { property: "og:image:height", content: SOCIAL_IMAGE_SIZE.height },
+        ]
+      : []),
+    ...(type ? [{ property: "og:image:type", content: type }] : []),
+  ];
+}
+
 export function seoHead({
   title,
   description,
@@ -128,6 +177,7 @@ export function seoHead({
 }: SeoOptions): SeoHead {
   const canonical = absoluteUrl(localizedPath(path, locale));
   const socialImage = assetUrl(image);
+  const shortDescription = metaDescription(description);
   const socialImageAlt = imageAlt ?? seoCopy("seo.imageAlt.logo", locale);
   const localeCode = locale === "ar" ? "ar_EG" : "en_US";
   const alternateLocaleCode = locale === "ar" ? "en_US" : "ar_EG";
@@ -135,11 +185,11 @@ export function seoHead({
   return {
     meta: [
       { title },
-      { name: "description", content: description },
+      { name: "description", content: shortDescription },
       { name: "author", content: "TRAFFODATA" },
       { name: "robots", content: "index, follow" },
       { property: "og:title", content: title },
-      { property: "og:description", content: description },
+      { property: "og:description", content: shortDescription },
       { property: "og:type", content: type },
       { property: "og:url", content: canonical },
       { property: "og:locale", content: localeCode },
@@ -147,12 +197,10 @@ export function seoHead({
       { property: "og:site_name", content: SITE_NAME },
       { property: "og:image", content: socialImage },
       { property: "og:image:alt", content: socialImageAlt },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
-      { property: "og:image:type", content: "image/png" },
+      ...socialImageMeta(image),
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
-      { name: "twitter:description", content: description },
+      { name: "twitter:description", content: shortDescription },
       { name: "twitter:image", content: socialImage },
       { name: "twitter:image:alt", content: socialImageAlt },
     ],
@@ -420,7 +468,7 @@ export function blogArticleSeo(article?: BlogArticle | null, locale: Locale = DE
     article.topic,
     locale,
   );
-  const title = `${articleTitle} - TRAFFODATA Software`;
+  const title = brandedTitle(articleTitle);
 
   return seoHead({
     title,
@@ -435,6 +483,7 @@ export function blogArticleSeo(article?: BlogArticle | null, locale: Locale = DE
         "@type": "BlogPosting",
         headline: articleTitle,
         description: articleDescription,
+        image: assetUrl(BRAND_ASSETS.og),
         url: absoluteUrl(localizedPath(path, locale)),
         mainEntityOfPage: {
           "@type": "WebPage",
@@ -554,7 +603,9 @@ export function projectSeo(project?: WorkItem | null, locale: Locale = DEFAULT_L
   const descriptiveTitle = `${projectTitle} - ${descriptor} | TRAFFODATA`;
   // Fall back to the short form when the descriptive title would be truncated in results.
   const title =
-    descriptiveTitle.length <= 70 ? descriptiveTitle : `${projectTitle} - TRAFFODATA Software`;
+    descriptiveTitle.length <= 70
+      ? descriptiveTitle
+      : brandedTitle(locale === "ar" ? `${caseStudyLabel}: ${projectTitle}` : projectTitle);
   const image = project.thumbnail || project.images[0] || BRAND_ASSETS.og;
   const path = `/work/${project.slug}`;
 

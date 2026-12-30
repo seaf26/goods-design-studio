@@ -22,6 +22,8 @@ try {
       navigationJsonLd,
       organizationJsonLd,
       localizedPath,
+      metaDescription,
+      projectSeo,
       webPageJsonLd,
       workSeo
     } from "${root}/src/components/site/seo.ts";
@@ -48,6 +50,8 @@ try {
     navigationJsonLd,
     organizationJsonLd,
     localizedPath,
+    metaDescription,
+    projectSeo,
     webPageJsonLd,
     workSeo,
   } = await import(pathToFileURL(outfile).href);
@@ -147,6 +151,40 @@ try {
     "workSeo should emit WebPage structured data even without collection items",
   );
 
+  const metaValue = (head, key) =>
+    head.meta.find((meta) => meta.property === key || meta.name === key)?.content;
+  assert.equal(metaDescription("Short copy."), "Short copy.");
+  const firstSentence = `${"word ".repeat(20).trim()}.`;
+  assert.equal(metaDescription(`${firstSentence} ${"more ".repeat(30)}`), firstSentence);
+  const unbroken = metaDescription("word ".repeat(80));
+  assert.equal(unbroken.length <= 161 && unbroken.endsWith("word…"), true);
+
+  const project = {
+    slug: "example-project",
+    title: "A Long Example Project Name For Operations Teams",
+    type: "Backend platform",
+    summary: "Example summary.",
+    headline: "Example",
+    thumbnail: "/work-images/example.webp",
+    images: [],
+    modules: [],
+    stack: [],
+  };
+  const projectHeads = ["en", "ar"].map((locale) => projectSeo(project, locale));
+  assert.notEqual(
+    projectHeads[0].meta[0].title,
+    projectHeads[1].meta[0].title,
+    "English and Arabic project pages need different titles",
+  );
+  assert.equal(metaValue(projectHeads[0], "og:image:type"), "image/webp");
+  assert.equal(
+    metaValue(projectHeads[0], "og:image:width"),
+    undefined,
+    "Project screenshots vary in size, so no size should be declared",
+  );
+  assert.equal(metaValue(homeSeo(), "og:image:width"), "1200");
+  assert.equal(metaValue(homeSeo(), "og:image:type"), "image/png");
+
   const contact = contactSeo();
   assert.equal(
     contact.scripts.some((script) => script.children.includes('"@type":"ContactPage"')),
@@ -198,7 +236,7 @@ try {
   );
   assert.equal(
     article.meta.find((meta) => meta.title)?.title,
-    "برامج المستودعات في مصر: كيف تختار نظاما يستخدمه المشغلون - TRAFFODATA Software",
+    "برامج المستودعات في مصر: كيف تختار نظاما يستخدمه المشغلون",
     "Arabic blog articles should use translated title metadata",
   );
   assert.equal(
